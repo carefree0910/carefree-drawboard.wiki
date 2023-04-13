@@ -31,9 +31,9 @@ As we can see, there are only two methods that we need to implement for each plu
 * `w`, `h`: the width and height of the expanded panel.
 > If we need to specify the button's wh, we can use `iconW` and `iconH`.
 * `nodeConstraint`: control whether this plugin will be displayed. By specifying `NodeConstraints.IMAGE`, it means that this plugin will only occur when an `ImageNode` is selected.
-> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`]() for more details.
+> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pivot`, `follow`: positioning settings of this plugin.
-> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`]() for more details.
+> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
 > See [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo) for more details.
 
