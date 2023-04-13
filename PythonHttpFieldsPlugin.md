@@ -26,7 +26,7 @@ class MyFancyPlugin(IHttpFieldsPlugin):
         return self.load_image(data.nodeData.src).convert("L")
 ```
 
-As we can see, there are only two methods that we need to implement for each plugin: the `settings` property (which is used to write styles) and the `process` method (which is used to write logics. Here are some detailed explanations on the `settings` property:
+As we can see, there are only two methods that we need to implement for each plugin: the `settings` property (which is used to write styles) and the `process` method (which is used to write logics). Here are some detailed explanations on the `settings` property:
 
 * `w`, `h`: the width and height of the expanded panel.
 > If we need to specify the button's wh, we can use `iconW` and `iconH`.
