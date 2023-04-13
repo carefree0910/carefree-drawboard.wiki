@@ -3,7 +3,7 @@ Currently, the most commonly used plugin should be the `PythonHttpFieldsPlugin`.
 * After user clicks it, it pops up a panel (or a modal, depends on the `useModal` argument) with several input fields.
 * Each field should be one of the pre-defined fields, so we can render some nice components for you with just a few setups.
 
-> This paradigm is already powerful enough to handle complicated applications such as the famous [Stable Diffusion]()!
+> This paradigm is already powerful enough to handle complicated applications such as the famous [Stable Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion)!
 
 In `Python`, we can access to this plugin with the pre-defined `IHttpFieldsPlugin` binding. Here's a brief template of it:
 
