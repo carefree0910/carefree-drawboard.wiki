@@ -1,4 +1,4 @@
-# 🚨🚨 ALERT: This section requires writing `React` codes! 🚨🚨
+# 🚨🚨 This section requires writing `React` codes! 🚨🚨
 
 # Create plugins for `Python`
 
