@@ -1,3 +1,5 @@
+# Plugins
+
 `carefree-drawboard` 🎨 is able to craft plugins in a super easy way under the following assumptions:
 
 * It is a painful process to spend time thinking and designing the layout of various UIs.
