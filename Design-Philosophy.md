@@ -7,7 +7,7 @@
 * An infinite drawboard is capable of building (almost) all the desired applications.
 * We love `Python`.
 
-Therefore, `carefree-drawboard` 🎨 provides a versatile and powerful infinite drawboard, and added the ability to write plugins, styles, and logics using `Python`. In order to achieve this, `carefree-drawboard` 🎨 designs a universal plugin paradigm that is highly customizable and can be constructed in a simple and declarative way. Specifically, our plugins:
+Therefore, `carefree-drawboard` 🎨 provides a versatile and powerful infinite drawboard, and added the ability to write plugins, styles, and logics using `Python`. In order to achieve this, `carefree-drawboard` 🎨 designs a universal plugin paradigm that is highly customizable and simple to construct. Specifically, our plugins:
 
 1. Will use declarative way to craft itself. More specificly, **EVERY** plugin should be able to be constructed from a **JSON** data.
 
