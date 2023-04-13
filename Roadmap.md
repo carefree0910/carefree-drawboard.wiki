@@ -1,0 +1,45 @@
+> Priorities are from top to bottom, but subject to change (based on your needs!), and suggestions/contributions are truly welcomed!!
+
+# Features
+
+- [ ] Implement a plugin which can add custom key-value pairs to the meta data of each `Node`.
+
+    * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
+    * It is also something that lazy guys (like me) will probably like, because we can ignore all UIs now and dump every data to the meta data, read & process them in the server, and response whatever we want.
+
+- [ ] Finish implementing the `ISocketPlugin`.
+- [ ] Support using ratio (e.g., `"80%"`) for `w` fields and `h` fields.
+- [ ] Implement a cli which can pack/load the images, projects & plugin script files.
+
+    * This can make sharing stuffs much easier.
+
+- [ ] Implement a plugin which can display the sequence of a `Node`.
+
+    * This can help you track your creation history.
+
+- [ ] Add an endpoint and an internal method which can locate local files. This is helpful when we need to load local data, models, etc.
+
+    * I think a special `ISelectField` should be able to achieve this goal.
+
+- [ ] Add sophisticated loading status when tasks are submitted.
+
+    * Should be easy when `ISocketPlugin` is ready
+
+- [ ] Optimize toast logics.
+
+    * Mainly looking for lazy toasting, which only toast when certain seconds have passed.
+
+- [ ] Add a switch which can show/hide all plugins.
+- [ ] Add show/hide controller on each field in a `FieldsPlugin`.
+- [ ] Support saving current project periodically.
+- [ ] Add versioning to projects.
+- [ ] Add some low-level methods that can directly control the `Node`s on the drawboard 🎨.
+- [ ] Support dragging the none-follow plugins and save their positions down.
+
+# Wiki
+
+- [ ] Introduce the design of the `Styles` system (will be added to the [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy) page).
+- [ ] Introduce how to define the fine-grained styles in `FieldsPlugin` with the help of the `props` field in `definition`.
+- [ ] Introduce the design of the `Settings` system (e.g., `pluginInfo` is only used in each plugin) (will be added to the [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy) page).
+- [ ] Introduce the code structure.
+
