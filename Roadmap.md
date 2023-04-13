@@ -5,7 +5,10 @@
 - [ ] Implement a plugin which can add custom key-value pairs to the meta data of each `Node`.
 
     * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
+
     * It is also something that lazy guys (like me) will probably like, because we can ignore all UIs now and dump every data to the meta data, read & process them in the server, and response whatever we want.
+
+    * Once finished, I'll dig out some use cases and put them in a separate Wiki page.
 
 - [ ] Finish implementing the `ISocketPlugin`.
 - [ ] Support using ratio (e.g., `"80%"`) for `w` fields and `h` fields.
