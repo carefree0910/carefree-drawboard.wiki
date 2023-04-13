@@ -24,6 +24,7 @@
 
     * I think a special `ISelectField` should be able to achieve this goal.
 
+- [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`.
 - [ ] Add sophisticated loading status when tasks are submitted.
 
     * Should be easy when `ISocketPlugin` is ready
