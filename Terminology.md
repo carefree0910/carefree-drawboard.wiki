@@ -21,6 +21,6 @@ Every object on the drawboard is a `Node`. Typical `Node`s are:
 
 # Definition
 
-In `carefree-drawboard` 🎨, a 'Definition' is often a key-value pair, which represents a parameter used in a [`PythonHttpFieldsPlugin`]() (or also in `PythonSocketFieldsPlugin` in the future). Its key represents the parameter's name, and its value is an [`IFieldDefinition`]().
+In `carefree-drawboard` 🎨, a 'Definition' is often a key-value pair, which represents a parameter used in a [`PythonHttpFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin) (or also in `PythonSocketFieldsPlugin` in the future). Its key represents the parameter's name, and its value is an [`IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifielddefinition).
 
-> See [`PythonHttpFieldsPlugin`]() for more details.
+> See [`PythonHttpFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin) for more details.
