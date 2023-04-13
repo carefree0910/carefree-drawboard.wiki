@@ -44,8 +44,8 @@ And some detailed explanations on the `process` method:
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
 * The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
 > We will add more build-in methods in the future based on your needs!
-* The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some middleware in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
-> See [Middleware]() for more details.
+* The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
+> See [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) for more details.
 
 # `IHttpFieldsPluginInfo`
 
