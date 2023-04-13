@@ -17,4 +17,4 @@ Therefore, `carefree-drawboard` 🎨 provides a versatile and powerful infinite 
 
 > See [Plugin Positioning]() for more details.
 
-3. Will have a [Middleware]() system that can ease our use. In short, [Middleware]() can convert our 'raw' results (e.g. `str`, `PIL.Image`, or list of them) into data structure we actually need.
+3. Will have a [Middleware]() system that can facilitate our use. In short, [Middleware]() can convert our 'raw' results (e.g. `str`, `PIL.Image`, or list of them) into data structure we actually need.
