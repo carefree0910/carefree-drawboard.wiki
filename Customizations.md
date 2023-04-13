@@ -56,7 +56,9 @@ class IHttpQAPluginInfo(IPluginInfo):
     )
 ```
 
-6. Now you can use a declarative way to apply the corresponding component to the drawboard anywhere you like:
+6. Goto `cfdraw/schema/plugins.py` and add a corresponding enumeration item in the `PluginType` at the beginning of the file.
+7. Goto `cfdraw/plugins/base.py`, define a binding that inherits the corresponding base at the end of the file, and add it to `__all__`.
+8. Now you can use a declarative way to apply the corresponding component to the drawboard anywhere you like:
 
 ```python
 from cfdraw import *
