@@ -1,6 +1,6 @@
 > 🚧🚧 WIP 🚧🚧
 
-# Shortcuts
+# Operations
 
 ## Adjust Global Position (Pan)
 
@@ -27,6 +27,10 @@ Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>C
 > * Group plugin will pop up when multiple `Node`s are selected.
 > * Ungroup plugin will pop up when a `Group` is selected.
 
+## Auto Arrangement
+
+When selecting multiple `Node`s, the Auto Arrangement plugin will pop up (under the Group plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
+
 # ⚡️Lightning Fast
 
 ## Positioning
@@ -38,10 +42,6 @@ We used pure css property (`transform`) to control the positions of every plugin
 ## Text Editor
 
 When a `TextNode` is selected, the Text Editor plugin will pop up on the right of it. You'll find that the changes can be made very fast!
-
-# Auto Arrangement
-
-When selecting multiple `Node`s, the Auto Arrangement plugin will pop up (under the Group plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
 
 # Project Management
 
