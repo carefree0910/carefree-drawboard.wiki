@@ -58,7 +58,7 @@ class IHttpQAPluginInfo(IPluginInfo):
 
 6. Goto `cfdraw/schema/plugins.py` and add a corresponding enumeration item in the `PluginType` at the beginning of the file.
 7. Goto `cfdraw/plugins/base.py`, define a binding that inherits the corresponding base at the end of the file, and add it to `__all__`.
-8. Now you can use a declarative way to apply the corresponding component to the drawboard anywhere you like:
+8. Now you can use a declarative way to apply the corresponding component to the drawboard 🎨 anywhere you like:
 
 ```python
 from cfdraw import *
@@ -85,7 +85,7 @@ class HttpHelloQAPlugin(IHttpPlugin):
 
 # Create plugins in `React`
 
-Sometimes we want more control on the drawboard, and that's where (internal) `React` plugins come to rescue. Here's a brief introduction on how you can build your own `React` plugin:
+Sometimes we want more control on the drawboard 🎨, and that's where (internal) `React` plugins come to rescue. Here's a brief introduction on how you can build your own `React` plugin:
 
 1. Define types. In `src/schema/plugins.ts`:
     * In `allAvailablePlugins`, add the name of the new component `{name}`.
@@ -133,4 +133,4 @@ export * from "./{file}";
 ```
 
 > * Although plugins can be created repeatedly, as mentioned earlier, internal plugins in `React` usually do one specific thing. Therefore, there is generally no need to create them repeatedly.
-> * However, in some special cases, such as using this drawboard-plugin system to build a game, some repetitive logics (such as the NPC logics) can be managed in the corresponding plugins.
+> * However, in some special cases, such as using this drawboard-plugin 🎨 system to build a game, some repetitive logics (such as the NPC logics) can be managed in the corresponding plugins.
