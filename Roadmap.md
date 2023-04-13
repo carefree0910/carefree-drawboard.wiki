@@ -33,6 +33,7 @@
 
     * Mainly looking for lazy toasting, which only toast when certain seconds have passed.
 
+- [ ] Make `carefree-drawboard` 🎨 production ready.
 - [ ] Add a switch which can show/hide all plugins.
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
 - [ ] Support saving current project periodically.
