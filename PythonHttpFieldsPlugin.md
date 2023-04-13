@@ -49,7 +49,61 @@ And some detailed explanations on the `process` method:
 
 # `IHttpFieldsPluginInfo`
 
+## Common `IPluginInfo` Fields
+
+* `updateInterval`: If > 0, the plugin will be called every `updateInterval` ms.
+* `closeOnSubmit`: Whether close the expanded panel when the submit button is clicked.
+* `toastOnSubmit`: Whether trigger a toast message when the submit button is clicked.
+* `submitToastMessage`: The message of the toast, only take effect when `toastOnSubmit` is `True`.
+
+## Specific Fields
+
+* `header`: Header of the plugin.
+* `definitions`: Field definitions, it is a `Dict[str, IFieldDefinition]`, and is what we customize most.
+> See [`IFieldDefinition`](#IFieldDefinition) for more details.
+* `numColumns`: Number of columns.
+
 # `IFieldDefinition`
+
+In `carefree-drawboard` 🎨, we pre-defined many input fields so you can utilize them easily by setting up corresponding Definitions. For instance, we can use:
+
+```python
+definitions=dict(
+    size=INumberField(
+        default=3,
+        min=1,
+        max=10,
+        step=1,
+        isInt=True,
+        label="Size",
+    )
+)
+```
+
+To declare that:
+
+* We need a parameter called `size`, it is a number (`INumberField`).
+* Its min value is `1` and its max value is `10`.
+* Its default value is `3` and its slider step is `1`. It should also be an integer.
+* Let's use `"Size"` as the slider's label.
+
+After which, in the `process` method, we can access to this parameter in the `extraData` field:
+
+```python
+def process(self, data):
+    size = data.extraData["size"]
+    ...
+```
+
+> See [Stable Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion) example for more details.
+
+## Supported `IFieldDefinition`
+
+* `ITextField`
+* `INumberField`
+* `ISelectField`
+
+> More Fields may be supported in the future, see [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap#features).
 
 # `INodeData`
 
