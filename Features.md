@@ -48,7 +48,7 @@ As you can see, now the header of the Download plugin shows `1` as the total num
     * Notice that we are not converting images to svgs on the fly, but are embedding images into svgs, so they are 'fake' svgs if we export `ImageNode`/`Group` in `SVG` format.
     * Currently only `TextNode` can benefit from downloading in `SVG` format.
 * `NOLI`, will download a `.noli` file which contains the internal data structure used by `carefree-drawboard` 🎨.
-    * The `.noli` file can be further imported to any existing project via the [Project Management](#project-management) plugin (using the `Import Local` button).
+    * The `.noli` file can be further imported to any existing project via the [Project Management](#project-management) plugin (using the `Import` button).
 
 ### Size
 
@@ -100,7 +100,8 @@ By clicking the Project plugin at the `rt` corner of the drawboard 🎨, we can:
 * Save project, by clicking the `Save` button.
 * Load existing project, by selecting the desired project and clicking the `Load` button.
 * Download project, by clicking the `Download` button. /save/load/download/import projects easily.
-* Import local project, by clicking the `Import Local` button.
+* Import project, by clicking the `Import` button.
+    * This can also be used to import the `.noli` data structure!
 
 # Show/Hide Plugins
 
