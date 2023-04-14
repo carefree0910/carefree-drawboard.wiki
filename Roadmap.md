@@ -2,6 +2,8 @@
 
 # Features
 
+- [ ] Support Google Colab.
+
 - [ ] Implement a plugin which can add custom key-value pairs to the meta data of each `Node`.
 
     * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
@@ -16,7 +18,7 @@
 
     * This can make sharing stuffs much easier.
 
-- [ ] Implement a plugin which can display the sequence of a `Node`.
+- [ ] Implement a plugin which can display the generation sequence of a `Node`.
 
     * This can help you track your creation history.
 
@@ -24,6 +26,7 @@
 
     * I think a special `ISelectField` should be able to achieve this goal.
 
+- [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
 - [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`.
 - [ ] Add sophisticated loading status when tasks are submitted.
 
