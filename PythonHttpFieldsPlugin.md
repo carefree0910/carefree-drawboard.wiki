@@ -41,6 +41,8 @@ And some detailed explanations on the `process` method:
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
     * `nodeData`, it is an [`INodeData`](#INodeData) instance.
+    * `nodeMeta`, it is the `meta` `dict` of the selecting `Node`.
+        * if no selecting `Node`/selecting `Node` is `Group`, this will be an empty `dict` (`{}`).
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
 * The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
 > We will add more build-in methods in the future based on your needs!
