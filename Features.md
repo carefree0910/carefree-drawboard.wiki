@@ -56,7 +56,7 @@ By default, we use `Original Size` as the Size setting, which means:
 * If the target `Node` is an `ImageNode`, the size of the downloaded image will be the same as the original size of the image, no matter the size of the `ImageNode` in the drawboard 🎨.
 * Otherwise, `Original Size` behaves the same as the `Drawboard Size`, which means the size of the downloaded image will be the same as the size of the `Node` in the drawboard 🎨.
 
-We provide a nice caption above the `Download` button to show the expected download size of the selected `Node`, so if you find it ridiculously large, you can adjust the size of the `Node` in the drawboard 🎨 to make it reasonable!
+We provide a nice caption above the `Download` button to show the expected download size of the selected `Node`, so if you find it ridiculously large, you can adjust the size of the `Node` in the drawboard 🎨 to make it reasonable.
 
 It's also worth mentioning that the size-caption will be rendered in real time ([Demo Video](https://user-images.githubusercontent.com/15677328/231965157-1922dc73-89b0-4a44-82cd-58e46f2da642.mp4))!
 
