@@ -5,6 +5,14 @@ Every object on the drawboard is a `Node`. Typical `Node`s are:
 * `TextNode`, which represents a piece of text.
 * `Group`, which represents a group of `Node`.
 
+## `SingleNode`
+
+In the context of `carefree-drawboard` 🎨, a `SingleNode` represents one single `Node` which is not a `Group`. Which means:
+* Multiple `Node`s is NOT `SingleNode`.
+* `ImageNode` is `SingleNode`.
+* `TextNode` is `SingleNode`.
+* `Group` is NOT `SingleNode`.
+
 # `Pivot`
 
 `Pivot` is an important concept when we need to position our plugins. All supported `Pivot`s are:
