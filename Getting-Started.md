@@ -22,7 +22,7 @@ Create a folder (e.g., `my_fancy_app`) wherever you like, get into it, and run
 cfdraw init
 ```
 
-> When you run this command for the first time, we will use `yarn` to install the javascript dependencies for you.
+> When you run this command for the first time, we will use `yarn` to install the JavaScript dependencies for you, which may be quite slow!
 
 This command will write two files to your folder (`my_fancy_app`). After which you can run the app in development mode:
 
