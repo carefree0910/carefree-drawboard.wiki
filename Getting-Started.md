@@ -98,6 +98,7 @@ def settings(self) -> IPluginSettings:
         src="...",
         w=300,
         h=180,
+        ...
 ```
 
 Here, the `src` should be a url of the desired image. If you don't have one in hand, you may try use [this one](https://ailab-huawei-cdn.nolibox.com/upload/images/c60613dcaf514975a211a75535a5b81b.png).
