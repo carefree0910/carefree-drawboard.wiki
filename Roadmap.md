@@ -12,7 +12,7 @@
 
 - [ ] Finish implementing the `ISocketPlugin`.
 - [ ] Support using ratio (e.g., `"80%"`) for `w` fields and `h` fields.
-- [ ] Implement a cli which can pack/load the images, projects & plugin script files.
+- [ ] Implement CLI which can pack/publish and download/install the images, projects & plugin script files.
 
     * This can make sharing stuffs much easier.
 
