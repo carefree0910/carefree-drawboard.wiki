@@ -14,6 +14,52 @@ Zooming can be achieved either by pressing <kbd>Command</kbd> and scroll with yo
 
 Zooming can also be achieved by clicking the Settings plugin at the `rt` corner of the drawboard 🎨, where there's a slider for us to adjust global scale.
 
+## Download
+
+Whenever you select a (some) `Node`(s), a Download plugin will appear at the `rb` corner:
+
+![image](https://user-images.githubusercontent.com/15677328/231956431-bdc815f1-b6c6-45ed-957a-4f83b61c3855.png)
+
+The green box corresponds to the Download plugin, and the red lines are interaction fields we may be interested in when downloading `Node`(s), which will be explained in the following sections.
+
+### Download Multiple `Node`s
+
+When multiple nodes are selected, the header of the Download plugin will show the total number of the selected node, and the caption label above the `Download` button will show `Multiple`, as the above image illustrated.
+
+In this case, `carefree-drawboard` 🎨 will download a `zip` for you containing every (exported) single `Node`.
+
+> For example, an `exported.zip` file containing two images will be downloaded in the above image's case.
+
+### Merge Multiple `Node`s
+
+In order to download one single image, we can utilize the Group plugin at the `rt` corner (the red box in the above image) to 'group' multiple `Node`s together. Once clicked, the above image should become:
+
+![image](https://user-images.githubusercontent.com/15677328/231959993-9eb4b538-37ef-4107-b533-fe916d058543.png)
+
+As you can see, now the header of the Download plugin shows `1` as the total number of the selected node, and the caption label above the `Download` button will show exactly the size of the selected `Group`. If we click `Download` now, one single image will be downloaded.
+
+### Format
+
+`carefree-drawboard` 🎨 aims to provide full fledged power to creations, so we support 4 download formats:
+
+* `PNG` (default), will download a standard image (with alpha channel).
+* `JPG`, will use `jpeg` compression (with the help of the `PIL` library).
+* `SVG`, will convert the `Node` to vector graphics.
+    * Notice that we are not converting images to svgs on the fly, but are embedding images into svgs, so they are 'fake' svgs if we export `ImageNode`/`Group` in `SVG` format.
+    * Currently only `TextNode` can benefit from downloading in `SVG` format.
+* `NOLI`, will download a `.noli` file which contains the internal data structure used by `carefree-drawboard` 🎨.
+    * The `.noli` file can be further imported to any existing project via the [Project Management](#project-management) plugin (using the `Import Local` button).
+
+### Size
+
+By default, we use `Original Size` as the Size setting, which means:
+* If the target `Node` is an `ImageNode`, the size of the downloaded image will be the same as the original size of the image, no matter the size of the `ImageNode` in the drawboard 🎨.
+* Otherwise, `Original Size` behaves the same as the `Drawboard Size`, which means the size of the downloaded image will be the same as the size of the `Node` in the drawboard 🎨.
+
+We provide a nice caption above the `Download` button to show the expected download size of the selected `Node`, so if you find it ridiculously large, you can adjust the size of the `Node` in the drawboard 🎨 to make it reasonable!
+
+It's also worth mentioning that the size-caption will be rendered in real time ([Demo Video](https://user-images.githubusercontent.com/15677328/231965157-1922dc73-89b0-4a44-82cd-58e46f2da642.mp4))!
+
 ## Undo/Redo
 
 Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the Undo/Redo plugins at the `top` edge of the drawboard 🎨.
@@ -43,9 +89,18 @@ We used pure css property (`transform`) to control the positions of every plugin
 
 When a `TextNode` is selected, the Text Editor plugin will pop up on the right of it. You'll find that the changes can be made very fast!
 
+## Reactive
+
+The Text Editor of `TextNode` is just one case of how reactive `carefree-drawboard` 🎨 is. In fact, every plugin is reactive, and every interaction is reactive as well!
+
 # Project Management
 
-By clicking the Project plugin at the `rt` corner of the drawboard 🎨, we can rename/save/load projects easily.
+By clicking the Project plugin at the `rt` corner of the drawboard 🎨, we can:
+* Rename project, by typing in your desired project name at the top input field and click the `Save` button.
+* Save project, by clicking the `Save` button.
+* Load existing project, by selecting the desired project and clicking the `Load` button.
+* Download project, by clicking the `Download` button. /save/load/download/import projects easily.
+* Import local project, by clicking the `Import Local` button.
 
 # Show/Hide Plugins
 
