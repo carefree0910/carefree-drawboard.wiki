@@ -41,8 +41,10 @@ And some detailed explanations on the `process` method:
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
     * `nodeData`, it is an [`INodeData`](#INodeData) instance.
-    * `nodeMeta`, it is the `meta` `dict` of the selecting `Node`.
-        * If no selecting `Node`/selecting `Node` is `Group`, this will be an empty `dict` (`{}`).
+        * If the selecting node is not a [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode), this field will be empty and please use `nodeDataList` instead.
+    * `nodeDataList`, it is a list of [`INodeData`](#INodeData) instance.
+        * Please use this field if multiple nodes are selected.
+        * If only one node is selected, this field will be empty and please use `nodeData` instead.
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
 * The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
 > We will add more build-in methods in the future based on your needs!
@@ -113,6 +115,9 @@ def process(self, data):
 
 ```python
 class INodeData(BaseModel):
+    """This should align with `INodeData` at `src/schema/_python.ts`"""
+
+    type: Optional[INodeType] = Field(None, description="Type of the node")
     x: Optional[float] = Field(None, description="X of the node")
     y: Optional[float] = Field(None, description="Y of the node")
     w: Optional[float] = Field(None, description="Width of the node")
@@ -128,5 +133,10 @@ class INodeData(BaseModel):
     src: Optional[str] = Field(
         None,
         description="Image url of the node, will be `None` if the node is not an image node",
+    )
+    meta: Optional[Dict[str, Any]] = Field(None, description="Meta of the node")
+    children: Optional[List["INodeData"]] = Field(
+        None,
+        "Will be as list of `INodeData` if and only if the node is a `Group` (i.e. `type` == 'group')",
     )
 ```
