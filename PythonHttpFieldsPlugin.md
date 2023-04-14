@@ -41,8 +41,10 @@ And some detailed explanations on the `process` method:
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
     * `nodeData`, it is an [`INodeData`](#INodeData) instance.
-        * If the selecting node is not a [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode), this field will be empty and please use `nodeDataList` instead.
+        * If no nodes are selected, this field will be empty.
+        * If multiple nodes are selected, this field will be empty and please use `nodeDataList` instead.
     * `nodeDataList`, it is a list of [`INodeData`](#INodeData) instance.
+        * If no nodes are selected, this field will be empty.
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
