@@ -27,6 +27,7 @@
         * [`process`](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#process)
 * [Terminology](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology)
     * [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)
+        * [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode)
     * [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot)
     * [Definition](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#definition)
 * [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy)
