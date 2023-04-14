@@ -42,7 +42,7 @@ Although the `PythonHttpFieldsPlugin` can handle most of the situations, we may 
 
 ```ts
 export interface IPythonHttpQAPlugin extends IPythonPlugin {
-  pluginInfo: IPythonPlugin["pluginInfo"] & {
+  pluginInfo: IPythonPluginInfo & {
     initialText: string;
   };
 }
