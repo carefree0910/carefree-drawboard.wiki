@@ -117,8 +117,10 @@ def process(self, data: IHttpPluginRequest) -> Image.Image:
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
     * `nodeData`, it is an [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#inodedata) instance.
-    * `nodeMeta`, it is the `meta` `dict` of the selecting `Node`.
-        * If no selecting `Node`/selecting `Node` is `Group`, this will be an empty `dict` (`{}`).
+        * If the selecting node is not a [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode), this field will be empty and please use `nodeDataList` instead.
+    * `nodeDataList`, it is a list of [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#inodedata) instance.
+        * Please use this field if multiple nodes are selected.
+        * If only one node is selected, this field will be empty and please use `nodeData` instead.
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo).
 * The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
 > We will add more build-in methods in the future based on your needs!
