@@ -1,5 +1,39 @@
 # 🚨🚨 This section requires writing `React` codes! 🚨🚨
 
+# IGNORE TWO FILES
+
+Before jumping into the codes, unfortunately we have to tell you that two files should be ignored, and their changes should not be submitted:
+
+* `./src/board/_python.ts`
+* `./src/utils/_pythonConstants.ts`
+
+They should be ignored because we will dynamically replace them with the codes generated from `Python` (this is in fact how we inject `Python` changes to `React`, pretty wild 🤣!
+
+Running the following commands (from the root directory) will save your time:
+
+```bash
+git update-index --skip-worktree ./src/board/_python.ts
+git update-index --skip-worktree ./src/utils/_pythonConstants.ts
+```
+
+However, they will also complain and stop you from pulling if the latest codes change these files. In this case, run:
+
+```bash
+git update-index --no-skip-worktree ./src/board/_python.ts
+git update-index --no-skip-worktree ./src/utils/_pythonConstants.ts
+```
+
+to pull the codes, and rerun
+
+```bash
+git update-index --skip-worktree ./src/board/_python.ts
+git update-index --skip-worktree ./src/utils/_pythonConstants.ts
+```
+
+to ignore them again.
+
+> I know this is a bad experience so if you have any advice, feel free to open an issue / a discussion!
+
 # Create plugins for `Python`
 
 Although the `PythonHttpFieldsPlugin` can handle most of the situations, we may still need to customize some plugins for special needs (e.g., a `PythonSocketFieldsPlugin` that I'm planning to introduce in the future). Here's a brief introduction on how you can build your own `Python` accessible plugin:
