@@ -20,7 +20,7 @@ And since:
 
 * We love `Python`.
 
-So (currently) we provide a binding, the `cfdraw` python package, for you to write plugins (both styles and logics) using `Python`.
+So (currently) we provide a python binding, the `cfdraw` package, for you to write plugins (both styles and logics) using `Python`.
 
 We'll dive into the details of these principles in the following sections.
 
