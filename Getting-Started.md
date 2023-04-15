@@ -112,8 +112,8 @@ After saving the modifications, you should be able to see the icon of your plugi
 ## `process`
 
 ```python
-def process(self, data: IPluginRequest) -> Image.Image:
-    image = self.load_image(data.nodeData.src)
+async def process(self, data: IPluginRequest) -> Image.Image:
+    image = await self.load_image(data.nodeData.src)
     return image.filter(ImageFilter.GaussianBlur(data.extraData["size"]))
 ```
 
@@ -126,7 +126,7 @@ def process(self, data: IPluginRequest) -> Image.Image:
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo).
-* The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
+* The `load_image` is a build-in async method that can load a `PIL.Image` from `src` for further processing.
 > We will add more build-in methods in the future based on your needs!
 * The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
 > See [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) for more details.

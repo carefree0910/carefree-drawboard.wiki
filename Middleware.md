@@ -13,13 +13,13 @@ class IMiddleWare(ABC):
         """ Specify what kinds of plugins will this middleware apply to """
 
     @abstractmethod
-    def process(self, response: Any) -> Any:
+    async def process(self, response: Any) -> IPluginResponse:
         """ Postprocess the response """
 
-    def before(self, request: Any) -> None:
+    async def before(self, request: IPluginRequest) -> None:
         """ Prepare something, if needed """
 
-    def __call__(self, plugin: IPlugin, response: Any) -> Any:
+    async def __call__(self, plugin: IPlugin, response: IPluginResponse) -> IPluginResponse:
         if plugin.type not in self.subscriptions:
             return response
         return self.process(response)
@@ -28,13 +28,13 @@ class IMiddleWare(ABC):
 And here's an example of how we use it:
 
 ```python
-def __call__(self, data):
+async def __call__(self, data):
     middlewares = [...]
     for middleware in middlewares:
-        middleware.before(data)
+        await middleware.before(data)
     response = ...
     for middleware in middlewares:
-        response = middleware(self, response)
+        await response = middleware(self, response)
     return response
 ```
 

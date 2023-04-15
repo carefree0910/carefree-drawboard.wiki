@@ -22,8 +22,9 @@ class MyFancyPlugin(IHttpFieldsPlugin):
             pluginInfo=IHttpFieldsPluginInfo(definitions={}),
         )
 
-    def process(self, data: IPluginRequest) -> Image.Image:
-        return self.load_image(data.nodeData.src).convert("L")
+    async def process(self, data: IPluginRequest) -> Image.Image:
+        image = await self.load_image(data.nodeData.src)
+        return image.convert("L")
 ```
 
 As we can see, there are only two methods that we need to implement for each plugin: the `settings` property (which is used to write styles) and the `process` method (which is used to write logics). Here are some detailed explanations on the `settings` property:
@@ -48,7 +49,7 @@ And some detailed explanations on the `process` method:
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
     * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
-* The `load_image` is a build-in method that can load a `PIL.Image` for further processing.
+* The `load_image` is a build-in async method that can load a `PIL.Image` from `src` for further processing.
 > We will add more build-in methods in the future based on your needs!
 * The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
 > See [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) for more details.
@@ -96,7 +97,7 @@ To declare that:
 After which, in the `process` method, we can access to this parameter in the `extraData` field:
 
 ```python
-def process(self, data):
+async def process(self, data):
     size = data.extraData["size"]
     ...
 ```
