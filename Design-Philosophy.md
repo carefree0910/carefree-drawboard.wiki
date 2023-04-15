@@ -4,6 +4,7 @@
 
 * It is a painful process to spend time thinking and designing the layout of various UIs.
 * Most user interactions can be abstracted into "send something to server" & "receive something to server".
+* A completely decoupled system is what we dreamed of, because it can be easily customized, extended and maintained.
 * An infinite drawboard is capable of building (almost) all the desired applications.
 
 So we derived the following design principles:
