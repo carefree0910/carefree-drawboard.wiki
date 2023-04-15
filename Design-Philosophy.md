@@ -9,7 +9,7 @@
 So we derived the following design principles:
 
 * Everything is a plugin on an infinite drawboard.
-* Plugin Styles should be fully declarative, along with a smart layout system (which should also be declarative).
+* Plugin Styles should be fully declarative and should contain a smart layout system (which should also be declarative).
 * Plugin Logics should only have access to the data from:
     * Itself (e.g., some input fields declared by the Styles).
     * The selecting [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)(s).
