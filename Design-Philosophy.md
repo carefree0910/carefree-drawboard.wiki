@@ -1,23 +1,42 @@
-# Plugins
+> 🚧🚧 WIP 🚧🚧
 
-`carefree-drawboard` 🎨 is able to craft plugins in a super easy way under the following assumptions:
+`carefree-drawboard` 🎨 made assumptions that:
 
 * It is a painful process to spend time thinking and designing the layout of various UIs.
 * Most user interactions can be abstracted into "send something to server" & "receive something to server".
 * An infinite drawboard is capable of building (almost) all the desired applications.
+
+So we derived the following design principles:
+
+* Everything is a plugin on an infinite drawboard.
+* Plugin Styles should be fully declarative, along with a smart layout system (which should also be declarative).
+* Plugin Logics should only have access to the data from:
+    * Itself (e.g., some input fields declared by the Styles).
+    * The selecting [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)(s).
+
+Under these principles, no matter what programming languages (even **JSON**, if your plugins contain no logics) you are using, you can easily extend the functionality of `carefree-drawboard` 🎨 by writing plugins.
+
+And since:
+
 * We love `Python`.
 
-Therefore, `carefree-drawboard` 🎨 provides a versatile and powerful infinite drawboard, and added the ability to write plugins, styles, and logics using `Python`. In order to achieve this, `carefree-drawboard` 🎨 designs a universal plugin paradigm that is highly customizable and simple to construct. Specifically, our plugins:
+So (currently) we provide a binding, the `cfdraw` python package, for you to write plugins (both styles and logics) using `Python`.
 
-1. Will use declarative way to craft itself. More specificly, **EVERY** plugin should be able to be constructed from a **JSON** data.
+We'll dive into the details of these principles in the following sections.
 
-> In this case, not only `Python`, but any programming languages can also access to `carefree-drawboard` 🎨!
+# Plugins
 
-2. Will be presented on the drawboard 🎨 in the form of an icon button (or text button, if necessary). When we click on it, it will either trigger an event directly or expand a panel for further interactions.
+In order to achieve the principles, `carefree-drawboard` 🎨 designs a universal plugin paradigm which balanced functionality and flexibility. Specifically, our plugins will:
 
-> Typically, the panel expanded here will be a form used to send some data to `Python`.
+1. Use declarative way to craft itself. More specificly, **EVERY** plugin should be able to be constructed from a **JSON** data.
 
-3. Will control their own position and determine whether they need to be displayed based on [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node). Here are two typical examples:
+> In this case, not only `Python`, but also any programming languages can access to `carefree-drawboard` 🎨!
+
+2. Be presented on the drawboard 🎨 in the form of an icon button (or text button, if necessary). When we click on it, it will either trigger an event directly or expand a panel for further interactions.
+
+> Typically, the panel expanded here will be contain some input fields used to send some data to `Python`.
+
+3. Control their own position and determine whether they need to be displayed based on [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node). Here are two typical examples:
 * For some "global" plugins (such as the "Settings" plugin), we will anchor it in a corner [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) of the drawboard 🎨 (such as the upper right corner, `rt`) and keep it displayed no matter what.
 * For some "specific" plugins (such as plugins that can perform image processing), we want it to be displayed only when an `ImageNode` is selected, and we want it to `follow` a corner of the `ImageNode` (such as the upper right corner, `rt`).
 
