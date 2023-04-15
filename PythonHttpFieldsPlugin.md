@@ -22,7 +22,7 @@ class MyFancyPlugin(IHttpFieldsPlugin):
             pluginInfo=IHttpFieldsPluginInfo(definitions={}),
         )
 
-    def process(self, data: IHttpPluginRequest) -> Image.Image:
+    def process(self, data: IPluginRequest) -> Image.Image:
         return self.load_image(data.nodeData.src).convert("L")
 ```
 

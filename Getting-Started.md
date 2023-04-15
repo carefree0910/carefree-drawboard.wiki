@@ -112,7 +112,7 @@ After saving the modifications, you should be able to see the icon of your plugi
 ## `process`
 
 ```python
-def process(self, data: IHttpPluginRequest) -> Image.Image:
+def process(self, data: IPluginRequest) -> Image.Image:
     image = self.load_image(data.nodeData.src)
     return image.filter(ImageFilter.GaussianBlur(data.extraData["size"]))
 ```
