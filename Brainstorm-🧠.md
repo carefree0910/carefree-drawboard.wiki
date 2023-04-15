@@ -2,7 +2,7 @@ The reason why I create this project is that I believe the Infinite Drawboard ca
 
 # The 'AI Operation System'
 
-> The [Caption & Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion) example may demonstrate this idea to some extent, which combines the `Image Captioning` model and the `Stable Diffusion` model together.
+> The [Caption & Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion) example may demonstrate this idea to some extent, which combines the `Image Captioning` model and the `Stable Diffusion` model.
 
 AI is making progress RAPIDLY recently. Hundreds of Thousands of models are being released every day. How can we enjoy these models in a comfotable way?
 
