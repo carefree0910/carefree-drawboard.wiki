@@ -10,7 +10,7 @@ Yes, we can make WebUIs to interact with every single model, but what if we want
 
 Since `carefree-drawboard` 🎨 itself is a browser-based infinite space, we can integrate multiple models at the backend and put their responses together in the frontend. In this way, we can treat the `carefree-drawboard` 🎨 as the 'AI Operation System', and the AI models are the 'softwares' we may want to use.
 
-You may ask: what about the awesome projects like [`JARVIS`](https://github.com/microsoft/JARVIS) (or [`HuggingGPT`](https://huggingface.co/spaces/microsoft/HuggingGPT) if you would like to try it online)? They can integrate AI models on its own.
+You may ask: what about the awesome projects like [`JARVIS`](https://github.com/microsoft/JARVIS) (or [`HuggingGPT`](https://huggingface.co/spaces/microsoft/HuggingGPT)) and [`AutoGPT`](https://github.com/Torantulino/Auto-GPT)? They can integrate AI models on its own.
 
 Yes indeed, but what if we want to keep track on the whole generation process?
 
