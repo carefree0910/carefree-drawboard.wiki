@@ -27,9 +27,9 @@ In the context of `carefree-drawboard` 🎨, a `SingleNode` represents one singl
 * `bottom`: bottom center.
 * `rb`: right bottom corner.
 
-# Meta
+# `meta`
 
-Meta is an important design in `carefree-drawboard` 🎨. It not only contains the necessary parameters to construct every `Node`, but also records where did every `Node` 'comes from'. Typical meta looks like:
+`meta` is an important design in `carefree-drawboard` 🎨. It not only contains the necessary parameters to construct every `Node`, but also records where did every `Node` 'comes from'. Typical meta looks like:
 
 ```json
 {
