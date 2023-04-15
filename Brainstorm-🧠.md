@@ -21,8 +21,9 @@ That's where `carefree-drawboard` 🎨 can also come to rescue. In `carefree-dra
 The first 'impossible' idea that comes into my head is that: can `carefree-drawboard` 🎨 make games? Currently the answer is surely NO, but what if:
 * We can control the `Node`s on the drawboard 🎨 directly with `Python` logics.
 * We can use WebSocket to communicate with the drawboard 🎨 in (almost) real time.
-* We can transfer ANY key-value data by modifying the meta of every `Node`.
+* We can transfer ANY key-value data by modifying the `meta` of every `Node`.
+* We can keep track of every `Node`'s history by inspecting the `meta`.
 
-Then maybe, just maybe, at least we can write some simple games with it!
+Then maybe, just maybe, we at least can write some simple games with it!
 
 > These features are all on my [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap), but the priority is not high though. 🤣
