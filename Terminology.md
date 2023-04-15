@@ -67,7 +67,7 @@ As you can see, there's a `from` field in `data`, which represents the `Node`'s 
 
 > The ability to trace every `Node`'s history is essential for:
 > * Knowing exactly how a beautiful creation is generated step by step, thus make it possible to re-use some of them.
-> * potential possibilities, such as making [Games](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#games) with it.
+> * Much more potential possibilities, such as making [Games](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#games) with it.
 
 # Definition
 
