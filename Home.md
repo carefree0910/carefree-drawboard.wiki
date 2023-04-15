@@ -1,7 +1,7 @@
 **carefree-drawboard** 🎨 is a full-stack Python framework for effortlessly crafting plugins on an infinite drawboard.
 
 * [Features](https://github.com/carefree0910/carefree-drawboard/wiki/Features)
-    * [Keyboard Shortcuts)(https://github.com/carefree0910/carefree-drawboard/wiki/Features#keyboard-shortcuts)
+    * [Keyboard Shortcuts](https://github.com/carefree0910/carefree-drawboard/wiki/Features#keyboard-shortcuts)
     * [Operations](https://github.com/carefree0910/carefree-drawboard/wiki/Features#operations)
         * [Pan](https://github.com/carefree0910/carefree-drawboard/wiki/Features#adjust-global-position-pan)
         * [Zoom](https://github.com/carefree0910/carefree-drawboard/wiki/Features#adjust-global-scale-zoom)
