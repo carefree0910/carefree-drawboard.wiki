@@ -1,5 +1,19 @@
 > 🚧🚧 WIP 🚧🚧
 
+# Keyboard Shortcuts
+
+* Copy/Paste can be achieved by <kbd>Command</kbd>+<kbd>C</kbd> / <kbd>Command</kbd>+<kbd>V</kbd>.
+* Adjusting layer can be achieved by <kbd>Command</kbd>+<kbd>[</kbd> (move one layer backward) / <kbd>Command</kbd>+<kbd>]</kbd> (move one layer forward), or by <kbd>[</kbd> (move to the bottom) / <kbd>]</kbd> (move to the top).
+* Delete can be achieved either by <kbd>Delete</kbd>, or by clicking the Delete plugin at the `lb` corner of the selecting `Node`(s).
+* Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>, or by clicking the Group/Ungroup plugins at the `rt` corner of the selecting `Node`(s).
+
+> * Group plugin will pop up when multiple `Node`s are selected.
+> * Ungroup plugin will pop up when a `Group` is selected.
+
+* Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the Undo/Redo plugins at the `top` edge of the drawboard 🎨.
+
+> Notice that they will and only will appear when Undo/Redo is available!
+
 # Operations
 
 ## Adjust Global Position (Pan)
@@ -13,6 +27,10 @@ Panning can also be achieved by Mac users easily (just pan as you always did)!
 Zooming can be achieved either by pressing <kbd>Command</kbd> and scroll with your mouse, or pinch-to-zoom (Mac users).
 
 Zooming can also be achieved by clicking the Settings plugin at the `rt` corner of the drawboard 🎨, where there's a slider for us to adjust global scale.
+
+## Auto Arrangement
+
+When selecting multiple `Node`s, the Auto Arrangement plugin will pop up (under the Group plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
 
 ## Download
 
@@ -60,23 +78,6 @@ We provide a nice caption above the `Download` button to show the expected downl
 
 It's also worth mentioning that the size-caption will be rendered in real time ([Demo Video](https://user-images.githubusercontent.com/15677328/231965157-1922dc73-89b0-4a44-82cd-58e46f2da642.mp4))!
 
-## Undo/Redo
-
-Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the Undo/Redo plugins at the `top` edge of the drawboard 🎨.
-
-> Notice that they will and only will appear when Undo/Redo is available!
-
-## Group/Ungroup
-
-Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>, or by clicking the Group/Ungroup plugins at the `rt` corner of the corresponding selecting `Node`(s).
-
-> * Group plugin will pop up when multiple `Node`s are selected.
-> * Ungroup plugin will pop up when a `Group` is selected.
-
-## Auto Arrangement
-
-When selecting multiple `Node`s, the Auto Arrangement plugin will pop up (under the Group plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
-
 # ⚡️Lightning Fast
 
 ## Positioning
@@ -110,3 +111,7 @@ By clicking the Settings plugin at the `rt` corner of the drawboard 🎨, we can
 # Grid Lines
 
 `carefree-drawboard` 🎨 has a nice Grid Lines system as the background, kind of like the famous `miro` product.
+
+# Guide Lines
+
+`carefree-drawboard` 🎨 has a built-in guideline system (it is kind of buggy though).
