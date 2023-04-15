@@ -112,6 +112,6 @@ By clicking the Settings plugin at the `rt` corner of the drawboard 🎨, we can
 
 `carefree-drawboard` 🎨 has a nice Grid Lines system as the background, kind of like the famous `miro` product.
 
-# Guide Lines
+# Guideline
 
-`carefree-drawboard` 🎨 has a built-in guideline system (it is kind of buggy though).
+`carefree-drawboard` 🎨 has a built-in Guideline system (it is kind of buggy though).
