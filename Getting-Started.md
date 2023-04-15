@@ -34,6 +34,8 @@ And you should see your app running at http://localhost:5123. Now you can play w
 
 > Notice that the generated template implements a Gaussian Blur plugin, which requires an image to pop up. You can upload an image either by dropping on directly to the drawboard 🎨, or by clicking the `Plus` button at the top right corner and select `Upload Image`.
 
+[Demo Video](https://user-images.githubusercontent.com/15677328/232184276-9ce93a31-a187-4dc2-9ab5-f6c20774372f.mp4)
+
 # Explanations
 
 In this section we'll break down the codes in `app.py` to show you what's going on under the hood.
