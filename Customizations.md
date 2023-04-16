@@ -115,7 +115,7 @@ export * from "./{file}";
 
 > Feel free to use both Chinese / both English!
 
-4. Use a declarative way to create the corresponding plugin in `src/board/_react.ts`:
+4. Use a declarative way to create the corresponding plugin in `reactPluginSettings` (locates at `src/_settings.ts`):
 
 ```ts
 {
