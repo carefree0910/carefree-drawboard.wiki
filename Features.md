@@ -104,6 +104,12 @@ By clicking the `Project` plugin at the `rt` corner of the drawboard 🎨, we ca
 * Import project, by clicking the `Import` button.
     * This can also be used to import the `.noli` data structure!
 
+# Sketch
+
+We can sketch on `carefree-drawboard` 🎨 by using the `Brush` plugin at the `rt` corner of the drawboard 🎨. Here's a demo video of how to utilize it and implement a [`StableDiffusionInpainting`](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_inpainting) plugin:
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/232319706-d3f10faa-7222-4de6-9c41-0c1933a1a8b3.mp4)
+
 # Show/Hide Plugins
 
 By clicking the `Settings` plugin at the `rt` corner of the drawboard 🎨, we can choose which plugins to show/hide easily.
