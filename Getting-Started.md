@@ -1,6 +1,6 @@
 > 🚧🚧 WIP 🚧🚧. If you encountered any problems, feel free to open an issue/a discussion!
 
-The best way to get started is probably going for the [examples](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples), especially the [Stable Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion) example. However, if you want a step-by-step guidance, this is the right place to go!
+The best way to get started is probably going for the [examples](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples), especially the `StableDiffusion` examples (see [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_controlnet) and [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_inpainting)). However, if you want a step-by-step guidance, this is the right place to go!
 
 # Installation
 
