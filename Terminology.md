@@ -3,6 +3,7 @@
 Every object on the drawboard is a `Node`. Typical `Node`s are:
 * `ImageNode`, which represents an image.
 * `TextNode`, which represents a piece of text.
+* `PathNode`, which represents the path you draw (with the help of the [`Brush`](https://github.com/carefree0910/carefree-drawboard/wiki/Features#sketch) plugin) on the drawboard 🎨.
 * `Group`, which represents a group of `Node`.
 
 ## `SingleNode`
