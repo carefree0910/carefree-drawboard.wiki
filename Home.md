@@ -32,6 +32,8 @@
     * [Definition](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#definition)
 * [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy)
     * [Plugins](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#plugins)
+    * [Extensibility](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#extensibility)
+    * [Sync](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#sync)
 * [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning)
 * [PythonHttpFieldsPlugin](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin)
     * [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo)

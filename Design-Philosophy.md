@@ -15,7 +15,7 @@ So we derived the following design principles:
     * Itself (e.g., some input fields declared by the Styles).
     * The selecting [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)(s).
 
-Under these principles, no matter what programming languages (even **JSON**, if your plugins contain no logics) you are using, you can easily extend the functionality of `carefree-drawboard` 🎨 by writing plugins.
+Under these principles, no matter what programming languages (even **JSON**, if your plugins contain no logics) you are using, you can easily extend the functionality of `carefree-drawboard` 🎨 by writing plugins (see [Extensibility](#Extensibility) for more details).
 
 And since:
 
@@ -31,7 +31,7 @@ In order to achieve the principles, `carefree-drawboard` 🎨 designs a universa
 
 1. Use declarative way to craft itself. More specificly, **EVERY** plugin should be able to be constructed from a **JSON** data.
 
-> In this case, not only `Python`, but also any programming languages can access to `carefree-drawboard` 🎨!
+> In this case, not only `Python`, but also any programming languages can access to `carefree-drawboard` 🎨 (see [Extensibility](#Extensibility) for more details)!
 
 2. Be presented on the drawboard 🎨 in the form of an icon button (or text button, if necessary). When we click on it, it will either trigger an event directly or expand a panel for further interactions.
 
@@ -44,3 +44,19 @@ In order to achieve the principles, `carefree-drawboard` 🎨 designs a universa
 > See [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 
 4. Will have a [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) system that can facilitate our use. In short, [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) can convert our 'raw' results (e.g., `str`, `PIL.Image`, or list of them) into data structure we actually need.
+
+# Extensibility
+
+`carefree-drawboard` 🎨 is designed to be extensible. It should be easy to migrate from `Python` to other (backend) programming languages, because all communications between frontend and backend are based on a static set of APIs. Here are some references:
+* The OpenAPI specification can be found at `http://localhost:8123/openapi.json`, if you start this project locally at `8123` port.
+* The [websocket](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/websocket.py) source codes and the [`SyncSocketPlugin`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/plugins/sync.py) source codes. You can also see [Sync](#Sync) for a brief introduction of the underlying mechanism.
+* The plugin endpoints are maintained at [`cfdraw/app/endpoints/plugins.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/plugins.py). In short, we'll wrap some business logics around the `__call__` method of each plugin and register a `POST` endpoint under the plugin's `identifier`.
+
+# Sync
+
+One of the main difficulties of building `Python` (or, other backend programming languages) based web frameworks is the communication between frontend and backend. `carefree-drawboard` 🎨 tackles this problem by using WebSocket to communicate:
+
+1. The frontend will maintain a WebSocket connection to the backend, and poll for the settings. If the backend is dead, the frontend will also poll until the backend is alive again.
+2. Once the settings are fetched, the frontend will check the hash of the settings. If the hash is different from the current one, the frontend will update the settings and re-render the drawboard 🎨.
+
+> I have to admit: Until 2023-04-15, I was using file system for the communication. It can start up fast but it was a terrible development experience.
