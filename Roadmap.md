@@ -39,11 +39,22 @@
 
 - [ ] Make `carefree-drawboard` 🎨 production ready.
 - [x] Add a switch which can show/hide all plugins ([516b0f3](https://github.com/carefree0910/carefree-drawboard/commit/516b0f3e937042f8e3754adaddc5a31a105d6a6d)).
+- [ ] Support Union of `nodeConstraints`.
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
 - [ ] Support saving current project periodically.
 - [ ] Add versioning to projects.
 - [ ] Add some low-level methods that can directly control the `Node`s on the drawboard 🎨.
 - [ ] Support dragging the none-follow plugins and save their positions down.
+
+# Demos
+
+- [ ] Add demo for [SAM](https://github.com/facebookresearch/segment-anything).
+> This may need to wait for the `ISocketPlugin` to be finished.
+> Or, design a special event system that can trigger http requests.
+> It is possible to implement the demo with current http plugins, though. Just not that fancy.
+- [ ] Add demo for GPT-ish models.
+> Apart from waiting for the `ISocketPlugin` to be finished, this may also need a special type of component - the 'Chat' component.
+> Again, it is possible to implement the demo with current http plugins. Just not that fancy.
 
 # Wiki
 
