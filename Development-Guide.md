@@ -4,7 +4,7 @@ Here's a brief guide to help you contribute to `carefree-drawboard` 🎨.
 
 # `Python` Developers
 
-`carefree-drawboard` 🎨 abstracted out a powerful plugin paradigm that allows you to craft plugins in a declarative way. So, if you are a `Python` developer, the fastest way to contribute is to write specific plugins in a single file `app.py` (e.g., some fancy Stable Diffusion plugins, see [Example](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion)).
+`carefree-drawboard` 🎨 abstracted out a powerful plugin paradigm that allows you to craft plugins in a declarative way. So, if you are a `Python` developer, the fastest way to contribute is to write specific plugins in a single file `app.py` (e.g., some fancy `StableDiffusion` plugins, see [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_controlnet) and [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_inpainting)).
 
 After you are satisfied with your plugins, (currently) you can publish them only by submit a PR to place your `Python` file in the `cfdraw\plugins\community` folder. Notice that:
 * You may need to change the name from `app.py` to another name (your username might be a good choice so others can immediately recognize it's your work!)
