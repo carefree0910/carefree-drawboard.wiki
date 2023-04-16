@@ -64,7 +64,7 @@ As you can see, now the header of the `DownloadPlugin` shows `1` as the total nu
 * `JPG`, will use `jpeg` compression (with the help of the `PIL` library).
 * `SVG`, will convert the `Node` to vector graphics.
     * Notice that we are not converting images to svgs on the fly, but are embedding images into svgs, so they are 'fake' svgs if we export `ImageNode`/`Group` in `SVG` format.
-    * Currently only `TextNode` can benefit from downloading in `SVG` format.
+    * Currently only `TextNode`/`PathNode` can benefit from downloading in `SVG` format.
 * `NOLI`, will download a `.noli` file which contains the internal data structure used by `carefree-drawboard` 🎨.
     * The `.noli` file can be further imported to any existing project via the [`Project`](#project-management) plugin (using the `Import` button).
 
