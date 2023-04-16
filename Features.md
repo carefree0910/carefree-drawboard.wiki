@@ -5,12 +5,12 @@
 * Copy/Paste can be achieved by <kbd>Command</kbd>+<kbd>C</kbd> / <kbd>Command</kbd>+<kbd>V</kbd>.
 * Adjusting layer can be achieved by <kbd>Command</kbd>+<kbd>[</kbd> (move one layer backward) / <kbd>Command</kbd>+<kbd>]</kbd> (move one layer forward), or by <kbd>[</kbd> (move to the bottom) / <kbd>]</kbd> (move to the top).
 * Delete can be achieved either by <kbd>Delete</kbd>, or by clicking the Delete plugin at the `lb` corner of the selecting `Node`(s).
-* Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>, or by clicking the Group/Ungroup plugins at the `rt` corner of the selecting `Node`(s).
+* Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>, or by clicking the `Group`/`Ungroup` plugins at the `rt` corner of the selecting `Node`(s).
 
-> * Group plugin will pop up when multiple `Node`s are selected.
-> * Ungroup plugin will pop up when a `Group` is selected.
+> * `Group` plugin will pop up when multiple `Node`s are selected.
+> * `Ungroup` plugin will pop up when a `Group` is selected.
 
-* Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the Undo/Redo plugins at the `top` edge of the drawboard 🎨.
+* Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the `Undo`/`Redo` plugins at the `top` edge of the drawboard 🎨.
 
 > Notice that they will and only will appear when Undo/Redo is available!
 
@@ -26,23 +26,23 @@ Panning can also be achieved by Mac users easily (just pan as you always did)!
 
 Zooming can be achieved either by pressing <kbd>Command</kbd> and scroll with your mouse, or pinch-to-zoom (Mac users).
 
-Zooming can also be achieved by clicking the Settings plugin at the `rt` corner of the drawboard 🎨, where there's a slider for us to adjust global scale.
+Zooming can also be achieved by clicking the `Settings` plugin at the `rt` corner of the drawboard 🎨, where there's a slider for us to adjust global scale.
 
 ## Auto Arrangement
 
-When selecting multiple `Node`s, the Auto Arrangement plugin will pop up (under the Group plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
+When selecting multiple `Node`s, the `AutoArrangement` plugin will pop up (under the `Group` plugin). by clicking it, a nice animation will be played and the `Node`s will be arranged properly!
 
 ## Download
 
-Whenever you select a (some) `Node`(s), a Download plugin will appear at the `rb` corner:
+Whenever you select a (some) `Node`(s), a `Download` plugin will appear at the `rb` corner:
 
 ![image](https://user-images.githubusercontent.com/15677328/231956431-bdc815f1-b6c6-45ed-957a-4f83b61c3855.png)
 
-The green box corresponds to the Download plugin, and the red lines are interaction fields we may be interested in when downloading `Node`(s), which will be explained in the following sections.
+The green box corresponds to the `Download` plugin, and the red lines are interaction fields we may be interested in when downloading `Node`(s), which will be explained in the following sections.
 
 ### Download Multiple `Node`s
 
-When multiple nodes are selected, the header of the Download plugin will show the total number of the selected node, and the caption label above the `Download` button will show `Multiple`, as the above image illustrated.
+When multiple nodes are selected, the header of the `Download` plugin will show the total number of the selected node, and the caption label above the `Download` button will show `Multiple`, as the above image illustrated.
 
 In this case, `carefree-drawboard` 🎨 will download a `zip` for you containing every (exported) single `Node`.
 
@@ -50,11 +50,11 @@ In this case, `carefree-drawboard` 🎨 will download a `zip` for you containing
 
 ### Merge Multiple `Node`s
 
-In order to download one single image, we can utilize the Group plugin at the `rt` corner (the red box in the above image) to 'group' multiple `Node`s together. Once clicked, the above image should become:
+In order to download one single image, we can utilize the `Group` plugin at the `rt` corner (the red box in the above image) to 'group' multiple `Node`s together. Once clicked, the above image should become:
 
 ![image](https://user-images.githubusercontent.com/15677328/231959993-9eb4b538-37ef-4107-b533-fe916d058543.png)
 
-As you can see, now the header of the Download plugin shows `1` as the total number of the selected node, and the caption label above the `Download` button will show exactly the size of the selected `Group`. If we click `Download` now, one single image will be downloaded.
+As you can see, now the header of the `DownloadPlugin` shows `1` as the total number of the selected node, and the caption label above the `Download` button will show exactly the size of the selected `Group`. If we click `Download` now, one single image will be downloaded.
 
 ### Format
 
@@ -66,7 +66,7 @@ As you can see, now the header of the Download plugin shows `1` as the total num
     * Notice that we are not converting images to svgs on the fly, but are embedding images into svgs, so they are 'fake' svgs if we export `ImageNode`/`Group` in `SVG` format.
     * Currently only `TextNode` can benefit from downloading in `SVG` format.
 * `NOLI`, will download a `.noli` file which contains the internal data structure used by `carefree-drawboard` 🎨.
-    * The `.noli` file can be further imported to any existing project via the [Project Management](#project-management) plugin (using the `Import` button).
+    * The `.noli` file can be further imported to any existing project via the [`Project`](#project-management) plugin (using the `Import` button).
 
 ### Size
 
@@ -88,7 +88,7 @@ We used pure css property (`transform`) to control the positions of every plugin
 
 ## Text Editor
 
-When a `TextNode` is selected, the Text Editor plugin will pop up on the right of it. You'll find that the changes can be made very fast!
+When a `TextNode` is selected, the `TextEditor` plugin will pop up on the right of it. You'll find that the changes can be made very fast!
 
 ## Reactive
 
@@ -96,7 +96,7 @@ The Text Editor of `TextNode` is just one case of how reactive `carefree-drawboa
 
 # Project Management
 
-By clicking the Project plugin at the `rt` corner of the drawboard 🎨, we can:
+By clicking the `Project` plugin at the `rt` corner of the drawboard 🎨, we can:
 * Rename project, by typing in your desired project name at the top input field and click the `Save` button.
 * Save project, by clicking the `Save` button.
 * Load existing project, by selecting the desired project and clicking the `Load` button.
@@ -106,7 +106,7 @@ By clicking the Project plugin at the `rt` corner of the drawboard 🎨, we can:
 
 # Show/Hide Plugins
 
-By clicking the Settings plugin at the `rt` corner of the drawboard 🎨, we can choose which plugins to show/hide easily.
+By clicking the `Settings` plugin at the `rt` corner of the drawboard 🎨, we can choose which plugins to show/hide easily.
 
 # Grid Lines
 
