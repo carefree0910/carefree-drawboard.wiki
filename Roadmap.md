@@ -28,7 +28,8 @@
     * I think a special `ISelectField` should be able to achieve this goal.
 
 - [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
-- [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`.
+- [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField`.
+> `ISelectField` should be already usable, but I haven't tested it yet.
 - [ ] Add sophisticated loading status when tasks are submitted.
 
     * Should be easy when `ISocketPlugin` is ready
