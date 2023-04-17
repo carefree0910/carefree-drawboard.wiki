@@ -20,6 +20,14 @@ Although we'll always try to help you install the frontend packages, it is recom
 cfdraw install
 ```
 
+If you are interested in the latest features, you may use `pip` to install from source as well:
+
+```bash
+git clone https://github.com/carefree0910/carefree-drawboard.git
+cd carefree-drawboard
+pip install -e .
+```
+
 # Your first `carefree-drawboard` 🎨 App
 
 Create a folder (e.g., `my_fancy_app`) wherever you like, get into it, and run
