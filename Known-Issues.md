@@ -7,3 +7,8 @@
 - [ ] On M1 Mac, anything related to the `input` HTML tag with `type="file"` may not work.
 
     * Therefore the `Upload Image` button may not response. In this case, you can directly drag images to drawboard 🎨.
+
+- [ ] The interactions on the drawboard 🎨 will be interrupted if the mouse slipped pass any plugin.
+
+    * This is intended, as we want the plugins' interactions to be prioritized.
+    * But this will also lead to unexpected user experiences, so maybe it need to be somehow optimized in the future.
