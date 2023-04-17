@@ -7,7 +7,7 @@ The best way to get started is probably going for the [examples](https://github.
 `carefree-drawboard` 🎨 requires the following to get started:
 
 * Python 3.8+
-* [Node.js 12.22.0+](https://nodejs.org/en/)
+* [Node.js 18+](https://nodejs.org/en/)
 
 ```bash
 pip install carefree-drawboard
