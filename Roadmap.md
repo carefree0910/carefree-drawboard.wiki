@@ -14,6 +14,9 @@
     * Once finished, I'll dig out some use cases and put them in [Brainstorm 🧠](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0).
 
 - [ ] Finish implementing the `ISocketPlugin`.
+> Which is the fundamental of many cool plugins (e.g., chat plugin, stable diffusion with callbacks, etc.).
+- [ ] Support more kinds of `Node` (e.g. `AudioNode`, `VideoNode` or even `StickerNode`).
+> Which can make `carefree-drawboard` 🎨 more like an '[AI Operation System](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#the-ai-operation-system)'.
 - [ ] Support using ratio (e.g., `"80%"`) for `w` fields and `h` fields.
 - [ ] Implement CLI which can pack/publish and download/install the images, projects & plugin script files.
 
