@@ -47,6 +47,7 @@
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
 - [ ] Support saving current project periodically.
 - [ ] Add versioning to projects.
+- [ ] Support direct copy-paste images to the drawboard 🎨.
 - [ ] Add some low-level methods that can directly control the `Node`s on the drawboard 🎨.
 - [ ] Support dragging the none-follow plugins and save their positions down.
 
