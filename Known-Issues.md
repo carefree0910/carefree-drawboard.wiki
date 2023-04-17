@@ -12,3 +12,5 @@
 
     * This is intended, as we want the plugins' interactions to be prioritized.
     * But this will also lead to unexpected user experiences, so maybe it need to be somehow optimized in the future.
+
+- [ ] The displayed `CURRENT VERSION` in browser console is one version behind.
