@@ -38,13 +38,13 @@ Create a folder (e.g., `my_fancy_app`) wherever you like, get into it, and run
 cfdraw init
 ```
 
-> When you run this command for the first time, we will use `yarn` to install the JavaScript dependencies for you, which may be quite slow!
-
 This command will write two files to your folder (`my_fancy_app`). After which you can run the app in development mode:
 
 ```bash
 cfdraw run
 ```
+
+> When you run this command for the first time and have not called `cfdraw install` before, we will use `yarn` to install the JavaScript dependencies for you, which may be quite slow!
 
 And you should see your app running at http://localhost:5123. Now you can play with the generated `app.py` file and see warm reload (yeah, not hot enough because we rely on the `reload` provided by `uvicorn` 🤣).
 
