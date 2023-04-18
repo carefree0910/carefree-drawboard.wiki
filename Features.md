@@ -2,6 +2,7 @@
 
 # Keyboard Shortcuts
 
+* You can select all `Node`s by <kbd>Command</kbd>+<kbd>A</kbd>.
 * Copy/Paste can be achieved by <kbd>Command</kbd>+<kbd>C</kbd> / <kbd>Command</kbd>+<kbd>V</kbd>.
 * Adjusting layer can be achieved by <kbd>Command</kbd>+<kbd>[</kbd> (move one layer backward) / <kbd>Command</kbd>+<kbd>]</kbd> (move one layer forward), or by <kbd>[</kbd> (move to the bottom) / <kbd>]</kbd> (move to the top).
 * Delete can be achieved either by <kbd>Delete</kbd>, or by clicking the Delete plugin at the `lb` corner of the selecting `Node`(s).
