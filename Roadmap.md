@@ -5,8 +5,9 @@
 - [x] Support Hosting ([767422c](https://github.com/carefree0910/carefree-drawboard/commit/767422c4475e6fff4d23085af2acb928a11315ad), [4e9a0c6](https://github.com/carefree0910/carefree-drawboard/commit/4e9a0c6b8641a28bec0eef3b14a8f978b1cffe0e), [00135fc](https://github.com/carefree0910/carefree-drawboard/commit/00135fccf555fdfa6e832015f587fdabee7a8432)).
 > Currently `carefree-drawboard` 🎨 can only run on `localhost` and cannot be accessed by others
 - [x] Support [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) ([3c40ddc](https://github.com/carefree0910/carefree-drawboard/commit/3c40ddc438ead7299dcd0c9b1b07832f321f9234)).
-- [ ] Try to use [`tornado`](https://github.com/tornadoweb/tornado) to unify the servers.
+- [x] Try to use [`tornado`](https://github.com/tornadoweb/tornado) to unify the servers ([0d27bbc](https://github.com/carefree0910/carefree-drawboard/commit/0d27bbc11fd831ca6cb45c589d658ef77514e7fa)).
 > This plan is subject to remove (if I'm not capable of doing it). 🤣
+> Fortunately I did it. 😄
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
     * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
