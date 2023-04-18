@@ -7,6 +7,7 @@
 - [x] Support [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) ([3c40ddc](https://github.com/carefree0910/carefree-drawboard/commit/3c40ddc438ead7299dcd0c9b1b07832f321f9234)).
 - [x] Try to use [`tornado`](https://github.com/tornadoweb/tornado) to unify the servers ([0d27bbc](https://github.com/carefree0910/carefree-drawboard/commit/0d27bbc11fd831ca6cb45c589d658ef77514e7fa)).
 > This plan is subject to remove (if I'm not capable of doing it). 🤣
+> 
 > Fortunately I did it. 😄
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
