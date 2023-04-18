@@ -1,5 +1,10 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-04-23
+
+* [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting) is now supported!
+* [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) example is now provided!
+
 # 2023-04-16
 
 * Implemented `SyncSocketPlugin` &  `useSyncPython` ([4c06392](https://github.com/carefree0910/carefree-drawboard/commit/4c063924e7e5e3d82c241488edde92091fe2347c)).
