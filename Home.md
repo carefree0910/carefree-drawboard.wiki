@@ -26,6 +26,7 @@
     * [Explanations](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#explanations)
         * [`settings`](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#settings)
         * [`process`](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#process)
+* [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting)
 * [Terminology](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology)
     * [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)
         * [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode)
