@@ -14,3 +14,4 @@
     * But this will also lead to unexpected user experiences, so maybe it need to be somehow optimized in the future.
 
 - [ ] The displayed `CURRENT VERSION` in browser console is one version behind.
+- [ ] When 'magnet effects' take place, the plugins cannot be dragged to the correct position.
