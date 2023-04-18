@@ -2,7 +2,7 @@
 
 # Features
 
-- [x] Support Hosting ([767422c](https://github.com/carefree0910/carefree-drawboard/commit/767422c4475e6fff4d23085af2acb928a11315ad), [4e9a0c6](https://github.com/carefree0910/carefree-drawboard/commit/4e9a0c6b8641a28bec0eef3b14a8f978b1cffe0e), [24e7088](https://github.com/carefree0910/carefree-drawboard/commit/24e70885ac35ec53e014afe0036f865ef211788e)).
+- [x] Support Hosting ([767422c](https://github.com/carefree0910/carefree-drawboard/commit/767422c4475e6fff4d23085af2acb928a11315ad), [4e9a0c6](https://github.com/carefree0910/carefree-drawboard/commit/4e9a0c6b8641a28bec0eef3b14a8f978b1cffe0e), [00135fc](https://github.com/carefree0910/carefree-drawboard/commit/00135fccf555fdfa6e832015f587fdabee7a8432)).
 > Currently `carefree-drawboard` 🎨 can only run on `localhost` and cannot be accessed by others
 - [x] Support Google Colab ([3c40ddc](https://github.com/carefree0910/carefree-drawboard/commit/3c40ddc438ead7299dcd0c9b1b07832f321f9234)).
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
