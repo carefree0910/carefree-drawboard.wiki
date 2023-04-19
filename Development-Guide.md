@@ -17,7 +17,9 @@ register_plugin("blur")(Plugin)
 register_all_available_plugins()
 app = App()
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Remove them before submitting a PR, otherwise unpredictable errors may occur!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Remove them before submitting a PR, otherwise unpredictable errors may occur.
+
+* It will be better to have a detailed docstring in your plugins to indicate what models do they use, what do they do, how to use them, why you build them, etc. The more you described them, the better other can understand them and make use of them!
 
 > * In the future, `carefree-drawboard` 🎨 will provide you CLIs to pack/publish them, and other users can also use CLIs to download/install them, see [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap).
 > * The CLI stuffs is pretty engineering-heavy which I'm not super familiar with, so I'll be very grateful if you can help me out!
