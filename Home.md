@@ -56,7 +56,6 @@
     * [`Python` Developers](https://github.com/carefree0910/carefree-drawboard/wiki/Development-Guide#python-developers)
     * [`React` Developers](https://github.com/carefree0910/carefree-drawboard/wiki/Development-Guide#react-developers)
 * [Customizations](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations) (🚨Requires writing `React` codes!)
-    * [IGNORE TWO FILES](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations#ignore-two-files)
     * [Create plugins for `Python`](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations#create-plugins-for-python)
     * [Create plugins in `React`](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations#create-plugins-in-react)
 * [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware)
