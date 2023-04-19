@@ -47,6 +47,7 @@
 
 - [x] Make `carefree-drawboard` 🎨 production ready.
 > `carefree-drawboard` 🎨 is not designed to be production ready, because Infinite Drawboard is so powerful that it contains many business logics which may vary from project to project. Good news is we already abstracted the core interfaces into a single folder - `cfdraw/app/endpoints`, and each logic is implemented in a single file, so your modifications can be organized easily.
+> 
 > See [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production) for more details.
 - [x] Add a switch which can show/hide all plugins ([516b0f3](https://github.com/carefree0910/carefree-drawboard/commit/516b0f3e937042f8e3754adaddc5a31a105d6a6d)).
 - [ ] Support deleting projects.
