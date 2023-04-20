@@ -1,3 +1,7 @@
+- [ ] `carefree-drawboard` 🎨 is not smartphone friendly.
+
+> I think it's a bit too heavy for mobile devices, but if many people want it, I will try to support it.
+
 - [ ] The item from a select box will blur under some combinations of system & hardware.
 
     * This seems to be a `chakra`/`popover.js` issue.
