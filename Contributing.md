@@ -2,6 +2,16 @@
 
 Here's a brief guide to help you contribute to `carefree-drawboard` 🎨.
 
+# Installation
+
+It might be necessary to install `carefree-drawboard` 🎨 from source for development purposes. You can do this by cloning the repository and running `pip install -e .` in the root directory of the repository:
+
+```bash
+git clone https://github.com/carefree0910/carefree-drawboard.git
+cd carefree-drawboard
+pip install -e .
+```
+
 # `Python` Developers
 
 `carefree-drawboard` 🎨 abstracted out a powerful plugin paradigm that allows you to craft plugins in a declarative way. So, if you are a `Python` developer, the fastest way to contribute is to write specific plugins in a single file `app.py` (e.g., some fancy `StableDiffusion` plugins, see [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_controlnet) and [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_inpainting)).
