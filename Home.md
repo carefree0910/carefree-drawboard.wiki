@@ -7,6 +7,7 @@
         * [`settings`](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#settings)
         * [`process`](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#process)
 * [Contributing](https://github.com/carefree0910/carefree-drawboard/wiki/Contributing)
+    * [Installation](https://github.com/carefree0910/carefree-drawboard/wiki/Contributing#installation)
     * [`Python` Developers](https://github.com/carefree0910/carefree-drawboard/wiki/Contributing#python-developers)
     * [`React` Developers](https://github.com/carefree0910/carefree-drawboard/wiki/Contributing#react-developers)
 * [Features](https://github.com/carefree0910/carefree-drawboard/wiki/Features)
