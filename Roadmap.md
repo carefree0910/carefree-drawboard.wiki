@@ -10,7 +10,7 @@
 > 
 > Fortunately I did it. 😄
 
-- [x] Remove the `tornado` proxy and use `FastAPI` to serve static files directly.
+- [x] Remove the `tornado` proxy and use `FastAPI` to serve static files directly [2ba60c9](https://github.com/carefree0910/carefree-drawboard/commit/2ba60c92c555b83e6aee9bf9f81cde111c815955).
 
 > Damn I don't know why I introduced an extra proxy layer, maybe because I wanted to learn something new?
 
