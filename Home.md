@@ -37,7 +37,7 @@
         * [Preview](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#preview)
         * [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#production)
             * [`--prod`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--prod)
-            * [`--tornado`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--tornado)
+            * [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified)
     * [Supplementary](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#supplementary)
 * [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production)
     * [`upload`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#upload)
