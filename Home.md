@@ -55,7 +55,7 @@
     * [Sync](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#sync)
 * [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning)
 * [PythonHttpFieldsPlugin](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin)
-    * [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo)
+    * [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifieldsplugininfo)
         * [Common `IPluginInfo` Fields](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#common-iplugininfo-fields)
         * [Specific Fields](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#specific-fields)
     * [`IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifielddefinition)
