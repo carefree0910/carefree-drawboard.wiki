@@ -19,7 +19,7 @@ class MyFancyPlugin(IHttpFieldsPlugin):
             nodeConstraint=NodeConstraints.IMAGE,
             pivot=PivotType.RT,
             follow=True,
-            pluginInfo=IHttpFieldsPluginInfo(definitions={}),
+            pluginInfo=IFieldsPluginInfo(definitions={}),
         )
 
     async def process(self, data: IPluginRequest) -> Image.Image:
@@ -36,7 +36,7 @@ As we can see, there are only two methods that we need to implement for each plu
 * `pivot`, `follow`: positioning settings of this plugin.
 > See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
-> See [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo) for more details.
+> See [`IFieldsPluginInfo`](#IFieldsPluginInfo) for more details.
 
 And some detailed explanations on the `process` method:
 
@@ -48,13 +48,13 @@ And some detailed explanations on the `process` method:
         * If no nodes are selected, this field will be empty.
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
-    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](#IHttpFieldsPluginInfo).
+    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IFieldsPluginInfo`](#IFieldsPluginInfo).
 * The `load_image` is a build-in async method that can load a `PIL.Image` from `src` for further processing.
 > We will add more build-in methods in the future based on your needs!
 * The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
 > See [Middleware](https://github.com/carefree0910/carefree-drawboard/wiki/Middleware) for more details.
 
-# `IHttpFieldsPluginInfo`
+# `IFieldsPluginInfo`
 
 ## Common `IPluginInfo` Fields
 
