@@ -12,7 +12,7 @@
 
 - [ ] Remove the `tornado` proxy and use `FastAPI` to serve static files directly.
 
-> Damn I don't know why I introduced an extra proxy layer, maybe because it's easier?
+> Damn I don't know why I introduced an extra proxy layer, maybe because I wanted to learn something new?
 
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
