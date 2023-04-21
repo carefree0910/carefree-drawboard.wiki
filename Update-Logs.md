@@ -5,6 +5,8 @@
 * [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting) is now supported!
 * [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) example is now provided!
 * [Tornado](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--tornado) integration is now supported!
+* Removed `tornado` stuffs and replaced them with `FastAPI`!
+> Rapid changes, huh?
 
 # 2023-04-16
 
