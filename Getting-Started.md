@@ -83,7 +83,7 @@ def settings(self) -> IPluginSettings:
         nodeConstraint=NodeConstraints.IMAGE,
         pivot=PivotType.RT,
         follow=True,
-        pluginInfo=IHttpFieldsPluginInfo(
+        pluginInfo=IFieldsPluginInfo(
             definitions=dict(
                 size=INumberField(
                     default=3,
@@ -105,7 +105,7 @@ def settings(self) -> IPluginSettings:
 * `pivot`, `follow`: positioning settings of this plugin.
 > See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
-> See [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo) for more details.
+> See [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifieldsplugininfo) for more details.
 
 Apart from these, the easiest and (maybe) also the most important thing we need to do is assigning a nice-looking icon to our plugin. We can achieve this by specifying an `src` argument to the returned `IPluginSettings` instance:
 
@@ -141,7 +141,7 @@ async def process(self, data: IPluginRequest) -> Image.Image:
         * If no nodes are selected, this field will be empty.
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
-    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IHttpFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ihttpfieldsplugininfo).
+    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifieldsplugininfo).
 * The `load_image` is a build-in async method that can load a `PIL.Image` from `src` for further processing.
 > We will add more build-in methods in the future based on your needs!
 * The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
