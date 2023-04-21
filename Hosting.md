@@ -4,7 +4,7 @@
 
 ```bash
 export CFDRAW_API_URL=https://your-url.com
-cfdraw run --tornado
+cfdraw run --unified
 ```
 
 And you can visit `https://your-url.com` to see your app.
@@ -47,7 +47,7 @@ When using `--prod` for hosting, the behaviour will be exactly the same as the [
 However it is not very convenient, because you'll need to prepare two public URLs to finish hosting: one for the backend and one for the frontend. Here's a brief introduction of how to do it (suppose using the default ports):
 
 1. bind the frontend url to `5123` port of your frontend server.
-2. bind the backend url to `8123` port of your frontend server.
+2. bind the backend url to `8123` port of your backend server.
 3. launch your server with the following commands:
 
 ```bash
@@ -57,21 +57,23 @@ cfdraw run --prod
 
 Again, after a bunch of urls are printed, you will be able to visit your app publicly at the configured `https://your-frontend-url`.
 
-### `--tornado`
+### `--unified`
 
-In order to make hosting more convenient, `carefree-drawboard` 🎨 also implements a proxy server based on [`tornado`](https://github.com/tornadoweb/tornado). It will send the frontend assets to the web browser and also proxy the `FastAPI` backend server. By doing so, we can now prepare only one public URL and bind it to the `tornado` server and everything will be OK:
+In order to make hosting more convenient, `carefree-drawboard` 🎨 also introduced `AssetsEndpoint`, which can send the frontend assets to the web browser, to the `FastAPI` backend server. By doing so, we can now prepare only one public URL and bind it to the `FastAPI` server and everything will be OK:
 
-1. bind your url to `8234` (the default `tornado` port) port of your server.
+1. bind your url to `8123` (the default backend port) port of your server.
 2. launch your server with the following commands:
 
 ```bash
 export CFDRAW_API_URL=https://your-url.com
-cfdraw run --tornado
+cfdraw run --unified
 ```
 
 And you can visit `https://your-url.com` to see your app.
 
-> Beware that there are drawbacks: since `tornado` serves as a proxy, it will not be as performant as the `--prod` approach.
+> **Beware that there are drawbacks**: in a production environment, it's generally recommended to serve static assets using a dedicated web server like Nginx or a Content Delivery Network (CDN) for better performance and scalability. That's why we still provide the `--prod` mode, which separate frontend and backend completely.
+> 
+> However, the `--unified` mode is still a good choice for small projects or quick demos, so you can choose the mode that suits you best.
 
 # Supplementary
 
@@ -86,8 +88,6 @@ config = Config(
     backend_hosting_url="https://your-backend-url.com",
 )
 ```
-
-* Beware that the `CFDRAW_API_URL` in `--tornado` mode should bind to the `tornado_port` (default: `8234`) and not the `backend_port`.
 
 * The [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) example demonstrates all the concepts mentioned in this page. It utilizes `ngrok` to get public URLs. Here are the core codes:
 
@@ -124,13 +124,13 @@ os.system("cfdraw run --prod")
 ---
 
 ```python
-# --tornado mode
+# --unified mode
 
 import os
 from pyngrok import ngrok
 
-url = ngrok.connect(8234, bind_tls=True).public_url
+url = ngrok.connect(8123, bind_tls=True).public_url
 print(f"You app will be running at: {url}")
 os.environ["CFDRAW_API_URL"] = url
-os.system("cfdraw run --tornado")
+os.system("cfdraw run --unified")
 ```
