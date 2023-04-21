@@ -68,9 +68,13 @@ Typical meta looks like:
 
 As you can see, there's a `from` field in `data`, which represents the `Node`'s 'origin'. In this case, the `Node` is blurred from an image uploaded by the user.
 
-> The ability to trace every `Node`'s history is essential for:
-> * Knowing exactly how a beautiful creation is generated step by step, thus make it possible to re-use some of them.
-> * Much more potential possibilities, such as making [Games](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#games) with it.
+It's worth mentioning that the ability to trace every `Node`'s history is essential for:
+* Knowing exactly how every beautiful creation is generated step by step, thus make it possible to re-use some of the steps to create new ones.
+* Much more potential possibilities, such as making [Games](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#games) with it.
+
+To illustrate the most basic usage of `meta`, our internal `meta` plugin (locates at `cfdraw/plugins/meta.py`) can show you the simplified 'history' of each `Node`:
+
+
 
 # Definition
 
