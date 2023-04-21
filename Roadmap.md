@@ -10,7 +10,7 @@
 > 
 > Fortunately I did it. 😄
 
-- [ ] Remove the `tornado` proxy and use `FastAPI` to serve static files directly.
+- [x] Remove the `tornado` proxy and use `FastAPI` to serve static files directly.
 
 > Damn I don't know why I introduced an extra proxy layer, maybe because I wanted to learn something new?
 
