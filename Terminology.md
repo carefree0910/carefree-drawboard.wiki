@@ -74,7 +74,7 @@ It's worth mentioning that the ability to trace every `Node`'s history is essent
 
 To illustrate the most basic usage of `meta`, our internal `meta` plugin (locates at `cfdraw/plugins/meta.py`) can show you the simplified 'history' of each `Node`:
 
-
+![image](https://user-images.githubusercontent.com/15677328/233593425-61f3ee3d-0148-4cf9-960d-6676e76576ac.png)
 
 # Definition
 
