@@ -16,13 +16,19 @@ class IMiddleWare(ABC):
     async def process(self, response: Any) -> IPluginResponse:
         """ Postprocess the response """
 
+    @property
+    def can_inject_response(self) -> bool:
+        return False
+
     async def before(self, request: IPluginRequest) -> None:
         """ Prepare something, if needed """
 
     async def __call__(self, plugin: IPlugin, response: IPluginResponse) -> IPluginResponse:
         if plugin.type not in self.subscriptions:
             return response
-        return self.process(response)
+        if isinstance(response, IPluginResponse) and not self.can_inject_response:
+            return response
+        return await self.process(response)
 ```
 
 And here's an example of how we use it:
