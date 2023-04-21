@@ -61,7 +61,7 @@ And some detailed explanations on the `process` method:
 * `updateInterval`: If > 0, the plugin will be called every `updateInterval` ms.
 * `closeOnSubmit`: Whether close the expanded panel when the submit button is clicked.
 * `toastOnSubmit`: Whether trigger a toast message when the submit button is clicked.
-* `submitToastMessage`: The message of the toast, only take effect when `toastOnSubmit` is `True`.
+* `toastMessageOnSubmit`: The message of the toast, only take effect when `toastOnSubmit` is `True`.
 
 ## Specific Fields
 
