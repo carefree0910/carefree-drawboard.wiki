@@ -9,6 +9,11 @@
 > This plan is subject to remove (if I'm not capable of doing it). 🤣
 > 
 > Fortunately I did it. 😄
+
+- [ ] Remove the `tornado` proxy and use `FastAPI` to serve static files directly.
+
+> Damn I don't know why I introduced an extra proxy layer, maybe because it's easier?
+
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
     * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
