@@ -18,7 +18,9 @@
 - [ ] Support removing all tasks when corresponding user disconnected.
 - [ ] Deprecate `http` stuffs
 
-> They are for fast start ups. Once the socket stuffs are ready, we can remove them.
+> * They are for fast start ups. Once the socket stuffs are ready, we can remove them.
+>
+> * But don't worry: the interfaces will be exactly the same, and BC will be ensured!
 
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
