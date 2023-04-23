@@ -63,3 +63,37 @@ def run_backend(module: str, *, log_level: constants.LogLevel) -> None:
 Unfortunately, as the comment says, I'm not familiar with production stuffs of `uvicorn`. So if you are an expert, you can modify these codes based on the `config.prod` flag.
 
 > Also see [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting) for more details.
+
+# User Management
+
+`carefree-drawboard` 🎨 supports user management by putting all user-related information into the `userStore` (locates at `cfdraw/.web/src/stores/user.ts`), which is a `mobx` store. If you would like to use your own user system, you may align your user information to the [Properties](#properties) of this store (e.g., set the `userId` as your own user ID).
+
+After that, you may need to further adjust the endpoints mentioned above to make them work with your user system.
+
+## Properties
+
+> `carefree-drawboard` 🎨 provides a hook (`useUserInitialization`, locates at `cfdraw/.web/src/stores/user.ts`) for you to initialize the properties.
+
+### `userId`
+
+In `carefree-drawboard` 🎨, each user should have a unique `userId`, and it is used to assign a unique `UserRequestQueue` to each user (see [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details).
+
+Ideally, you should send the `userId` to the `upload` endpoints and `project` endpoints for better assets management.
+
+### `canAlwaysSubmit`
+
+By default, each task behind a plugin can only be submitted once, and the plugin will be disabled until the task is finished. However, if you want to debug or want to allow the user to submit multiple times, you can set this property to `true`.
+
+It's worth mentioning that thanks to the great [queueing mechanism](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) of `carefree-drawboard` 🎨, even if a user submitted hundreds of tasks at the same time, the server will still manage to queue the tasks properly and will not affect other users' experience. In other words, the experience of user `B` when:
+
+* `A` submitted 100 tasks + `B` submitted 1 task
+
+will be the same as:
+
+* `A` submitted 1 task + `B` submitted 1 task
+
+if we assume the tasks consume same amount of time.
+
+> See [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details.
+
+In this case, setting `canAlwaysSubmit` to `true` will not affect the user experience too much, but it will indeed apply much more potential pressure to the server because the WebSocket will have to send hundreds of messages around if hundreds of tasks are submitted.
