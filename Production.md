@@ -68,11 +68,11 @@ Unfortunately, as the comment says, I'm not familiar with production stuffs of `
 
 `carefree-drawboard` 🎨 supports user management by putting all user-related information into the `userStore` (locates at `cfdraw/.web/src/stores/user.ts`), which is a `mobx` store. If you would like to use your own user system, you may align your user information to the [Properties](#properties) of this store (e.g., set the `userId` as your own user ID).
 
+> We provide a hook (`useUserInitialization`, locates at `cfdraw/.web/src/stores/user.ts`) for you to initialize the properties, if needed.
+
 After that, you may need to further adjust the endpoints mentioned above to make them work with your user system.
 
 ## Properties
-
-> `carefree-drawboard` 🎨 provides a hook (`useUserInitialization`, locates at `cfdraw/.web/src/stores/user.ts`) for you to initialize the properties.
 
 ### `userId`
 
