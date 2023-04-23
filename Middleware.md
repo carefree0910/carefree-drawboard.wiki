@@ -7,28 +7,47 @@ And `Middleware` is designed to be the bridge between these two targets. Here's 
 
 ```python
 class IMiddleWare(ABC):
+    hash: str
+    send_text: ISendSocketText
+
+    # abstract
+
     @property
     @abstractmethod
     def subscriptions(self) -> List[PluginType]:
-        """ Specify what kinds of plugins will this middleware apply to """
+        pass
 
     @abstractmethod
-    async def process(self, response: Any) -> IPluginResponse:
-        """ Postprocess the response """
+    async def process(self, response: Any) -> ISocketMessage:
+        """
+        If `can_handle_message` is `False`, the `response` here could be anything except
+        `ISocketMessage`, because in this case if `response` is already an `ISocketMessage`,
+        it will be returned directly in the `__call__` method.
+        """
+
+    # optional callbacks
 
     @property
-    def can_inject_response(self) -> bool:
+    def can_handle_message(self) -> bool:
         return False
 
-    async def before(self, request: IPluginRequest) -> None:
-        """ Prepare something, if needed """
+    async def before(self, request: ISocketRequest) -> None:
+        self.hash = request.hash
 
-    async def __call__(self, plugin: IPlugin, response: IPluginResponse) -> IPluginResponse:
+    # api
+
+    def __init__(self, send_text: ISendSocketText) -> None:
+        self.send_text = send_text
+
+    async def __call__(self, plugin: IPlugin, response: Any) -> ISocketMessage:
         if plugin.type not in self.subscriptions:
             return response
-        if isinstance(response, IPluginResponse) and not self.can_inject_response:
+        if isinstance(response, ISocketMessage) and not self.can_handle_message:
             return response
         return await self.process(response)
+
+    def make_success(self, final: Dict[str, Any]) -> ISocketMessage:
+        return ISocketMessage.make_success(self.hash, final)
 ```
 
 And here's an example of how we use it:
@@ -44,4 +63,4 @@ async def __call__(self, data):
     return response
 ```
 
-To define your own middleware, you can goto `cfdraw/plugins/middlewares` and create a file to implement it. After which, you may goto `cfdraw/plugins/base.py` and add your middleware to the `middlewares` property of the `IHttpPlugin`.
+To define your own middleware, you can goto `cfdraw/plugins/middlewares` and create a file to implement it. After which, you may goto `cfdraw/plugins/base.py` and add your middleware to the `middlewares` property of the `ISocketPlugin`.
