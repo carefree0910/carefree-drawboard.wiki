@@ -14,9 +14,9 @@
 
 > Damn I don't know why I introduced an extra proxy layer, maybe because I wanted to learn something new?
 
-- [ ] Introduce a queueing system for `WebsocketEndpoint`.
+- [x] Introduce a queueing system for `WebsocketEndpoint` ([`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue)).
 - [ ] Support removing all tasks when corresponding user disconnected.
-- [ ] Deprecate `http` stuffs
+- [x] Deprecate `http` stuffs
 
 > * They are for fast start ups. Once the socket stuffs are ready, we can remove them.
 >
@@ -30,7 +30,7 @@
 
     * Once finished, I'll dig out some use cases and put them in [Brainstorm 🧠](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0).
 
-- [ ] Finish implementing the `ISocketPlugin`.
+- [x] Finish implementing the `ISocketPlugin`.
 > Which is the fundamental of many cool plugins (e.g., chat plugin, stable diffusion with callbacks, etc.).
 - [ ] Support more kinds of `Node` (e.g. `AudioNode`, `VideoNode` or even `StickerNode`).
 > Which can make `carefree-drawboard` 🎨 more like an '[AI Operation System](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#the-ai-operation-system)'.
