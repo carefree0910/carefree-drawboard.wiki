@@ -76,12 +76,8 @@
 # Demos
 
 - [ ] Add demo for [SAM](https://github.com/facebookresearch/segment-anything).
-> This may need to wait for the `ISocketPlugin` to be finished.
-> Or, design a special event system that can trigger http requests.
-> It is possible to implement the demo with current http plugins, though. Just not that fancy.
 - [ ] Add demo for GPT-ish models.
-> Apart from waiting for the `ISocketPlugin` to be finished, this may also need a special type of component - the 'Chat' component.
-> Again, it is possible to implement the demo with current http plugins. Just not that fancy.
+> This may also need a special type of component - the 'Chat' component.
 
 # Wiki
 
