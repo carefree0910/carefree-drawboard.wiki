@@ -1,16 +1,16 @@
-Currently, the most commonly used plugin should be the `PythonHttpFieldsPlugin`. It assumes that:
+Currently, the most commonly used plugin should be the `PythonFieldsPlugin`. It assumes that:
 
 * After user clicks it, it pops up a panel (or a modal, depends on the `useModal` argument) with several input fields.
 * Each field should be one of the pre-defined fields, so we can render some nice components for you with just a few setups.
 
 > This paradigm is already powerful enough to handle complicated applications such as the famous [Stable Diffusion](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion)!
 
-In `Python`, we can access to this plugin with the pre-defined `IHttpFieldsPlugin` binding. Here's a brief template of it:
+In `Python`, we can access to this plugin with the pre-defined `IFieldsPlugin` binding. Here's a brief template of it:
 
 ```python
 from cfdraw import *
 
-class MyFancyPlugin(IHttpFieldsPlugin):
+class MyFancyPlugin(IFieldsPlugin):
     @property
     def settings(self) -> IPluginSettings:
         return IPluginSettings(
@@ -22,7 +22,7 @@ class MyFancyPlugin(IHttpFieldsPlugin):
             pluginInfo=IFieldsPluginInfo(definitions={}),
         )
 
-    async def process(self, data: IPluginRequest) -> Image.Image:
+    async def process(self, data: ISocketRequest) -> Image.Image:
         image = await self.load_image(data.nodeData.src)
         return image.convert("L")
 ```
