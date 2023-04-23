@@ -2,12 +2,12 @@
 
 # Create plugins for `Python`
 
-Although the `PythonHttpFieldsPlugin` can handle most of the situations, we may still need to customize some plugins for special needs (e.g., a `PythonSocketFieldsPlugin` that I'm planning to introduce in the future). Here's a brief introduction on how you can build your own `Python` accessible plugin:
+Although the `PythonFieldsPlugin` can handle most of the situations, we may still need to customize some plugins for special needs. Here's a brief introduction on how you can build your own `Python` accessible plugin:
 
-1. Define data interface. It is generally recommended to add it to the end of the `// plugin` section in the `src/schema/_python.ts` file, and the data interface must `extends IPythonPlugin`, and only fields in `pluginInfo` are allowed to be added. Taking `IPythonHttpQAPlugin` in that file as an example:
+1. Define data interface. It is generally recommended to add it to the end of the `// plugin` section in the `src/schema/_python.ts` file, and the data interface must `extends IPythonPlugin`, and only fields in `pluginInfo` are allowed to be added. Taking `IPythonQAPlugin` in that file as an example:
 
 ```ts
-export interface IPythonHttpQAPlugin extends IPythonPlugin {
+export interface IPythonQAPlugin extends IPythonPlugin {
   pluginInfo: IPythonPluginInfo & {
     initialText: string;
   };
@@ -22,7 +22,7 @@ export interface IPythonHttpQAPlugin extends IPythonPlugin {
 export interface IPluginProps {
   // python plugins
   ...;
-  "_python.httpQA": IPythonHttpQAPlugin;
+  "_python.QA": IPythonQAPlugin;
 }
 ```
 
@@ -56,7 +56,7 @@ export * from "./_python/{file}";
 * Define an interface that inherits from `IPluginInfo` at the end of the file (better with a short comment) to align with the fields added in step 1. Here's an example:
 
 ```python
-class IHttpQAPluginInfo(IPluginInfo):
+class IQAPluginInfo(IPluginInfo):
     initialText: str = Field(
         ...,
         description="The initial text to be displayed in the text area",
@@ -70,10 +70,10 @@ class IHttpQAPluginInfo(IPluginInfo):
 ```python
 from cfdraw import *
 
-class HttpHelloQAPlugin(IHttpPlugin):
+class HelloQAPlugin(ISocketPlugin):
     @property
     def type(self) -> PluginType:
-        return PluginType.HTTP_QA
+        return PluginType.QA
 
     @property
     def settings(self) -> IPluginSettings:
@@ -82,10 +82,10 @@ class HttpHelloQAPlugin(IHttpPlugin):
             h=200,
             nodeConstraint=NodeConstraints.NONE,
             pivot=PivotType.CENTER,
-            pluginInfo=IHttpQAPluginInfo(initialText="Hello, world!"),
+            pluginInfo=IQAPluginInfo(initialText="Hello, world!"),
         )
 
-    async def process(self, data: IPluginRequest) -> str:
+    async def process(self, data: ISocketRequest) -> str:
         return f"Hello, {data.extraData['text']}!"
 ```
 
