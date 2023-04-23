@@ -7,6 +7,7 @@
 * [Tornado](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--tornado) integration is now supported!
 * Removed `tornado` stuffs and replaced them with `FastAPI`!
 > Rapid changes, huh?
+* `http` stuffs are deprecated, `socket` stuffs are ready!
 
 # 2023-04-16
 
