@@ -29,7 +29,12 @@ export interface IPluginProps {
 3. Create a new file (`{file}`) in `.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
 
 ```ts
-drawboardPluginFactory.registerPython({name}, true)(_);
+import { observer } from "mobx-react-lite";
+
+const MyPlugin = (props) => {...}
+
+// `false` here will help you check whether the `name` is duplicated
+drawboardPluginFactory.registerPython({name}, false)(observer(MyPlugin));
 ```
 
 > Note that the `{name}` here must match the `{name}` defined in step 2.
@@ -98,7 +103,12 @@ Sometimes we want more control on the drawboard 🎨, and that's where (internal
 2. Create a new file (`{file}`) in `.web/src/plugins` to write the component. Once done, register it with the `factory`:
 
 ```ts
-drawboardPluginFactory.registerPython({name}, true)(_);
+import { observer } from "mobx-react-lite";
+
+const MyPlugin = (props) => {...}
+
+// `false` here will help you check whether the `name` is duplicated
+drawboardPluginFactory.registerPython({name}, false)(observer(MyPlugin));
 ```
 
 > Note that the `{name}` here must match the `{name}` added in step 1.
