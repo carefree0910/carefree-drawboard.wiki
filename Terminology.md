@@ -72,7 +72,7 @@ It's worth mentioning that the ability to trace every `Node`'s history is essent
 * Knowing exactly how every beautiful creation is generated step by step, thus make it possible to re-use some of the steps to create new ones.
 * Much more potential possibilities, such as making [Games](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#games) with it.
 
-To illustrate the most basic usage of `meta`, our internal `meta` plugin (locates at `cfdraw/plugins/meta.py`) can show you the simplified 'history' of each `Node`:
+To illustrate the most basic usage of `meta`, our internal `Meta` plugin (locates at `cfdraw/.web/src/plugins/MetaPlugin.tsx`) can show you the simplified 'history' of each `Node`:
 
 ![image](https://user-images.githubusercontent.com/15677328/233593425-61f3ee3d-0148-4cf9-960d-6676e76576ac.png)
 
