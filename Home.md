@@ -54,7 +54,7 @@
     * [Extensibility](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#extensibility)
     * [Sync](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#sync)
 * [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning)
-* [PythonFieldsPlugin](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin)
+* [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin)
     * [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifieldsplugininfo)
         * [Common `IPluginInfo` Fields](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#common-iplugininfo-fields)
         * [Specific Fields](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#specific-fields)
