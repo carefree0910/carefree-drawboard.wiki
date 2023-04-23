@@ -57,15 +57,15 @@ And you should see your app running at http://localhost:5123. Now you can play w
 In this section we'll break down the codes in `app.py` to show you what's going on under the hood.
 
 ```python
-class Plugin(IHttpFieldsPlugin):
+class Plugin(IFieldsPlugin):
     ...
 ```
 
-This line shows that we are utilizing the `IHttpFieldsPlugin` binding to define our plugin. An `IHttpFieldsPlugin` is a convenient interface that allows you to create a plugin with multiple input fields (e.g., text inputs, number inputs) in a declarative way.
+This line shows that we are utilizing the `IFieldsPlugin` binding to define our plugin. An `IFieldsPlugin` is a convenient interface that allows you to create a plugin with multiple input fields (e.g., text inputs, number inputs) in a declarative way.
 
-> See [PythonHttpFieldsPlugin](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin) for more details.
+> See [PythonFieldsPlugin](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) for more details.
 
-Every `IHttpFieldsPlugin` only needs to define two stuffs:
+Every `IFieldsPlugin` only needs to define two stuffs:
 
 * The `settings` property, which is used for defining Styles.
 * The `process` method, which is used to define logics (algorithms).
@@ -105,7 +105,7 @@ def settings(self) -> IPluginSettings:
 * `pivot`, `follow`: positioning settings of this plugin.
 > See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
-> See [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifieldsplugininfo) for more details.
+> See [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifieldsplugininfo) for more details.
 
 Apart from these, the easiest and (maybe) also the most important thing we need to do is assigning a nice-looking icon to our plugin. We can achieve this by specifying an `src` argument to the returned `IPluginSettings` instance:
 
@@ -128,20 +128,20 @@ After saving the modifications, you should be able to see the icon of your plugi
 ## `process`
 
 ```python
-async def process(self, data: IPluginRequest) -> Image.Image:
+async def process(self, data: ISocketRequest) -> Image.Image:
     image = await self.load_image(data.nodeData.src)
     return image.filter(ImageFilter.GaussianBlur(data.extraData["size"]))
 ```
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
-    * `nodeData`, it is an [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#inodedata) instance.
+    * `nodeData`, it is an [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#inodedata) instance.
         * If no nodes are selected, this field will be empty.
         * If multiple nodes are selected, this field will be empty and please use `nodeDataList` instead.
-    * `nodeDataList`, it is a list of [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#inodedata) instance.
+    * `nodeDataList`, it is a list of [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#inodedata) instance.
         * If no nodes are selected, this field will be empty.
         * Please use this field if multiple nodes are selected.
         * If only one node is selected, this field will be empty and please use `nodeData` instead.
-    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifieldsplugininfo).
+    * `extraData`, it is a `dict` that aligns to the `definitions` field defined in the [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifieldsplugininfo).
 * The `load_image` is a build-in async method that can load a `PIL.Image` from `src` for further processing.
 > We will add more build-in methods in the future based on your needs!
 * The `process` method can directly return an `str`, or a `PIL.Image`, or a `list` of them. This is because some `Middleware` in `carefree-drawboard` 🎨 will convert them to the data structure we actually need.
