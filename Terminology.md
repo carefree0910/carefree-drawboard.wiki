@@ -36,7 +36,7 @@ Typical meta looks like:
 
 ```json
 {
-  "type": "python.httpFields",
+  "type": "python.fields",
   "data": {
     "identifier": "blur",
     "parameters": {
@@ -78,6 +78,6 @@ To illustrate the most basic usage of `meta`, our internal `Meta` plugin (locate
 
 # Definition
 
-In `carefree-drawboard` 🎨, a 'Definition' is often a key-value pair, which represents a parameter used in a [`PythonHttpFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin) (or also in `PythonSocketFieldsPlugin` in the future). Its key represents the parameter's name, and its value is an [`IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin#ifielddefinition).
+In `carefree-drawboard` 🎨, a 'Definition' is often a key-value pair, which represents a parameter used in a [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin). Its key represents the parameter's name, and its value is an [`IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifielddefinition).
 
-> See [`PythonHttpFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonHttpFieldsPlugin) for more details.
+> See [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) for more details.
