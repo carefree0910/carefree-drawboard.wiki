@@ -24,7 +24,6 @@ After you are satisfied with your plugins, (currently) you can publish them only
 
 ```python
 register_plugin("blur")(Plugin)
-register_all_available_plugins()
 app = App()
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Remove them before submitting a PR, otherwise unpredictable errors may occur.
