@@ -50,9 +50,9 @@
 - [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
 - [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField`.
 > `ISelectField` should be already usable, but I haven't tested it yet.
-- [ ] Add sophisticated loading status when tasks are submitted.
+- [x] Add sophisticated loading status when tasks are submitted ([6899641](https://github.com/carefree0910/carefree-drawboard/commit/68996415503d5d34273731e162c3696287b825bd)).
 
-    * Should be easy when `ISocketPlugin` is ready
+    * Should be easy when `ISocketPlugin` is ready.
 
 - [ ] Optimize toast logics.
 
