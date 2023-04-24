@@ -77,7 +77,31 @@ By default, we use `Original Size` as the Size setting, which means:
 
 We provide a nice caption above the `Download` button to show the expected download size of the selected `Node`, so if you find it ridiculously large, you can adjust the size of the `Node` in the drawboard 🎨 to make it reasonable.
 
-It's also worth mentioning that the size-caption will be rendered in real time ([Demo Video](https://user-images.githubusercontent.com/15677328/231965157-1922dc73-89b0-4a44-82cd-58e46f2da642.mp4))!
+It's also worth mentioning that the size-caption will be rendered in real time!
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/231965157-1922dc73-89b0-4a44-82cd-58e46f2da642.mp4)
+
+# Queueing System
+
+`carefree-drawboard` 🎨 provides a powerful queueing system to manage submitted tasks, it can assign resources to each user in a fair way.
+
+> See [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details.
+
+## Single User
+
+> Test codes: `tests/test_statuses.py`
+
+When there's only one user, the queueing system is simple: the tasks will be executed in the order of submission.
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/234001789-1c276a00-bfda-4689-9527-9cee6d1e5bce.mp4)
+
+## Multiple Users
+
+> Test codes: `tests/test_statuses.py`
+
+When it comes to multiple users, the queueing system will become more complicated. In this case, the tasks will be executed in the order of submission, but the tasks submitted by different users will be executed in a round-robin way.
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/234005484-0aaded9f-77d4-4dbf-9ace-803216bedc8f.mp4)
 
 # ⚡️Lightning Fast
 
