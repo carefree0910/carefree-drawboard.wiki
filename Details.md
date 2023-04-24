@@ -36,3 +36,7 @@ def next(self) -> Task | None:
 ```
 
 As you can see, even if a `UserRequestQueue` holds hundreds of tasks, only the first task will be executed, and the `cursor` will move to the next `UserRequestQueue`. This indicates that users can get their tasks done in a more 'even' way.
+
+> * Yes, this is the round-robin scheduling.
+>
+> * You may also check [this section](https://github.com/carefree0910/carefree-drawboard/wiki/Features#queueing-system) for some demo videos.
