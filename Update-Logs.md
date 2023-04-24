@@ -1,13 +1,19 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-04-30
+
+* Some nice `CircularProgress` are introduced at `pending` status & `working` status ([6899641](https://github.com/carefree0910/carefree-drawboard/commit/68996415503d5d34273731e162c3696287b825bd)).
+* Internal plugins (e.g., `sync`) can now bypass the [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) and be executed immediately ([5f60042](https://github.com/carefree0910/carefree-drawboard/commit/5f6004267d9e293d8b7ec54a670f9772f2ad77c8)).
+
 # 2023-04-23
 
-* [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting) is now supported!
-* [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) example is now provided!
-* [Tornado](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--tornado) integration is now supported!
-* Removed `tornado` stuffs and replaced them with `FastAPI`!
+* [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting) is now supported.
+* [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) example is now provided.
+* [Tornado](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--tornado) integration is now supported.
+* Removed `tornado` stuffs and replaced them with `FastAPI`.
 > Rapid changes, huh?
-* `http` stuffs are deprecated, `socket` stuffs are ready!
+* `http` stuffs are deprecated, `socket` stuffs are ready.
+* [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) is implemented (pretty nicely).
 
 # 2023-04-16
 
