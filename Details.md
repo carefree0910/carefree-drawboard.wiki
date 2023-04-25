@@ -2,7 +2,7 @@ This page will explain some of the implementation details of `carefree-drawboard
 
 # `RequestQueue`
 
-> `cfdraw/app/endpoints/queue.py`
+> Source codes: [`cfdraw/app/endpoints/queue.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/queue.py)
 
 In order to manage the tasks submitted by users properly, `carefree-drawboard` 🎨 implements `RequestQueue`, which can assign resources to each user in a fair way. In short:
 
