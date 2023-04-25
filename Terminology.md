@@ -113,6 +113,8 @@ If you are using the [`PythonFieldsPlugin`](https://github.com/carefree0910/care
 * `executing`: the executing duration, should be `endTime - startTime`.
 * `total`: total times spend on the task, should be `endTime - createTime`.
 
+With the help of `elapsedTimes`, we can analyze the performance of the plugin, the server, or even analyze the user experience, if needed.
+
 # Definition
 
 In `carefree-drawboard` 🎨, a 'Definition' is often a key-value pair, which represents a parameter used in a [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin). Its key represents the parameter's name, and its value is an [`IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifielddefinition).
