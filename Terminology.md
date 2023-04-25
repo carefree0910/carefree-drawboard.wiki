@@ -47,21 +47,31 @@ Typical meta looks like:
       "value": {
         "w": 512,
         "h": 512,
-        "url": "http://localhost:8123/.images/7a0c03ee49826346d8a14d286a47bec4.png"
+        "url": "http://localhost:8123/.images/23570666906718eeb8c1fa2da20275de.png"
       }
     },
-    "duration": 0.255584716796875,
+    "elapsedTimes": {
+      "createTime": 1682397542.9439876,
+      "startTime": 1682397542.9439876,
+      "endTime": 1682397543.0616572,
+      "pending": 0,
+      "executing": 0.11766958236694336,
+      "total": 0.11766958236694336
+    },
     "from": {
       "type": "upload",
       "data": {
         "w": 512,
         "h": 512,
-        "url": "http://localhost:8123/.images/15f6953b5392bd6970bafd1e7a30641e.png",
+        "url": "http://localhost:8123/.images/9da5f2d8137b42a943213c99dd1a1411.png",
         "isDrag": false,
-        "timestamp": 1681536118280
+        "alias": "upload.233880267",
+        "elapsedTimes": {
+          "endTime": 1682397540616
+        }
       }
     },
-    "timestamp": 1681536121263
+    "alias": "python.fields.blur.-363986496"
   }
 }
 ```
@@ -75,6 +85,34 @@ It's worth mentioning that the ability to trace every `Node`'s history is essent
 To illustrate the most basic usage of `meta`, our internal `Meta` plugin (locates at `cfdraw/.web/src/plugins/MetaPlugin.tsx`) can show you the simplified 'history' of each `Node`:
 
 ![image](https://user-images.githubusercontent.com/15677328/233593425-61f3ee3d-0148-4cf9-960d-6676e76576ac.png)
+
+## `elapsedTimes`
+
+If you are using the [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) or its derivatives, you will find an `elapsedTimes` field in the `meta` data of the result `Node`s:
+
+```json
+{
+  "type": "python.fields",
+  "data": {
+    "elapsedTimes": {
+      "createTime": 1682397542.9439876,
+      "startTime": 1682397542.9439876,
+      "endTime": 1682397543.0616572,
+      "pending": 0,
+      "executing": 0.11766958236694336,
+      "total": 0.11766958236694336
+    },
+    ...
+  }
+}
+```
+
+* `createTime`: timestamp that you create/submit the task.
+* `startTime`: timestamp that the task starts.
+* `endTime`: timestamp that the task ends.
+* `pending`: the pending/waiting duration, should be `startTime - createTime`.
+* `executing`: the executing duration, should be `endTime - startTime`.
+* `total`: total times spend on the task, should be `endTime - createTime`.
 
 # Definition
 
