@@ -3,9 +3,12 @@
 # Features
 
 - [x] Support Hosting ([767422c](https://github.com/carefree0910/carefree-drawboard/commit/767422c4475e6fff4d23085af2acb928a11315ad), [4e9a0c6](https://github.com/carefree0910/carefree-drawboard/commit/4e9a0c6b8641a28bec0eef3b14a8f978b1cffe0e), [00135fc](https://github.com/carefree0910/carefree-drawboard/commit/00135fccf555fdfa6e832015f587fdabee7a8432)).
+
 > Currently `carefree-drawboard` 🎨 can only run on `localhost` and cannot be accessed by others
+
 - [x] Support [Google Colab](https://colab.research.google.com/github/carefree0910/carefree-drawboard/blob/dev/examples/server.ipynb) ([3c40ddc](https://github.com/carefree0910/carefree-drawboard/commit/3c40ddc438ead7299dcd0c9b1b07832f321f9234)).
 - [x] Try to use [`tornado`](https://github.com/tornadoweb/tornado) to unify the servers ([0d27bbc](https://github.com/carefree0910/carefree-drawboard/commit/0d27bbc11fd831ca6cb45c589d658ef77514e7fa)).
+
 > This plan is subject to remove (if I'm not capable of doing it). 🤣
 > 
 > Fortunately I did it. 😄
@@ -34,9 +37,13 @@
     * Once finished, I'll dig out some use cases and put them in [Brainstorm 🧠](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0).
 
 - [x] Finish implementing the `ISocketPlugin`.
+
 > Which is the fundamental of many cool plugins (e.g., chat plugin, stable diffusion with callbacks, etc.).
+
 - [ ] Support more kinds of `Node` (e.g. `AudioNode`, `VideoNode` or even `StickerNode`).
+
 > Which can make `carefree-drawboard` 🎨 more like an '[AI Operation System](https://github.com/carefree0910/carefree-drawboard/wiki/Brainstorm-%F0%9F%A7%A0#the-ai-operation-system)'.
+
 - [ ] Support using ratio (e.g., `"80%"`) for `w` fields and `h` fields.
 - [ ] Implement CLI which can pack/publish and download/install the images, projects & plugin script files.
 
@@ -52,7 +59,9 @@
 
 - [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
 - [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField`.
+
 > `ISelectField` should be already usable, but I haven't tested it yet.
+
 - [x] Add sophisticated loading status when tasks are submitted ([6899641](https://github.com/carefree0910/carefree-drawboard/commit/68996415503d5d34273731e162c3696287b825bd)).
 
     * Should be easy when `ISocketPlugin` is ready.
@@ -62,9 +71,11 @@
     * Mainly looking for lazy toasting, which only toast when certain seconds have passed.
 
 - [x] Make `carefree-drawboard` 🎨 production ready.
+
 > `carefree-drawboard` 🎨 is not designed to be production ready out of the box, because Infinite Drawboard is so powerful that it contains many business logics which may vary from project to project. Good news is we already abstracted the core interfaces into a single folder - `cfdraw/app/endpoints`, and each logic is implemented in a single file, so your modifications can be organized easily.
 > 
 > See [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production) for more details.
+
 - [x] Add a switch which can show/hide all plugins ([516b0f3](https://github.com/carefree0910/carefree-drawboard/commit/516b0f3e937042f8e3754adaddc5a31a105d6a6d)).
 - [ ] Support deleting projects.
 - [ ] Support saving/loading UI settings.
@@ -79,8 +90,16 @@
 # Demos
 
 - [ ] Add demo for [SAM](https://github.com/facebookresearch/segment-anything).
+
+> * This may need a special type of component to generate images interactively.
+> 
+> * It is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) by submitting a segment task to the backend everytime by hand. Just not that fancy.
+
 - [ ] Add demo for GPT-ish models.
-> This may also need a special type of component - the 'Chat' component.
+
+> * This may need a special type of component to stream the outputs of LLMs.
+>
+> * Again, it is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin). Just not that fancy.
 
 # Wiki
 
