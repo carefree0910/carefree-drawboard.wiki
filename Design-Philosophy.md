@@ -50,7 +50,10 @@ In order to achieve the principles, `carefree-drawboard` 🎨 designs a universa
 `carefree-drawboard` 🎨 is designed to be extensible. It should be easy to migrate from `Python` to other (backend) programming languages, because all communications between frontend and backend are based on a static set of APIs. Here are some references:
 * The OpenAPI specification can be found at `http://localhost:8123/openapi.json`, if you start this project locally at `8123` port.
 * The [websocket](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/websocket.py) source codes and the [`SyncSocketPlugin`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/plugins/sync.py) source codes. You can also see [Sync](#Sync) for a brief introduction of the underlying mechanism.
-* The plugin endpoints are maintained at [`cfdraw/app/endpoints/plugins.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/plugins.py). In short, we'll wrap some business logics around the `__call__` method of each plugin and register a `POST` endpoint under the plugin's `identifier`.
+* The plugins are designed to use `ISocketMessage` to communicate between frontend and backend through an everlasting WebSocket connection, so once your backend can return such (JSON) data structure to the frontend it should be all fine.
+    * [Here](https://github.com/carefree0910/carefree-drawboard/blob/ceab3d4ac45e866df17571821e60e043b7b15779/cfdraw/schema/plugins.py#L261)'s the `Python` source codes and [Here](https://github.com/carefree0910/carefree-drawboard/blob/ceab3d4ac45e866df17571821e60e043b7b15779/cfdraw/.web/src/schema/_python.ts#L127)'s the `React` source codes of the schema definition of the `ISocketMessage`.
+    * [Here](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) introduces the important `PythonFieldsPlugin`, which we find it powerful and flexible enough for most use cases. It might be a good choice to migrate it first.
+    * [Here](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) explains how `carefree-drawboard` 🎨 implements its queueing system, but maybe a simple FIFO queue is already adequate.
 
 # Sync
 
