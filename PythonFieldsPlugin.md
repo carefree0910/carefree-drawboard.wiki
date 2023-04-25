@@ -58,7 +58,8 @@ And some detailed explanations on the `process` method:
 
 ## Common `IPluginInfo` Fields
 
-* `updateInterval`: If > 0, the plugin will be called every `updateInterval` ms.
+* `retryInterval`: If not None, the plugin will retry in `retryInterval` ms when exception occurred.
+* `updateInterval`: If not None, the plugin will be called every `updateInterval` ms.
 * `closeOnSubmit`: Whether close the expanded panel when the submit button is clicked.
 * `toastOnSubmit`: Whether trigger a toast message when the submit button is clicked.
 * `toastMessageOnSubmit`: The message of the toast, only take effect when `toastOnSubmit` is `True`.
