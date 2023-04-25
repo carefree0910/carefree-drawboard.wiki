@@ -101,8 +101,7 @@ If you are using the [`PythonFieldsPlugin`](https://github.com/carefree0910/care
       "pending": 0,
       "executing": 0.11766958236694336,
       "total": 0.11766958236694336
-    },
-    ...
+    }
   }
 }
 ```
