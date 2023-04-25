@@ -118,7 +118,7 @@ async def process(self, data):
 
 ```python
 class INodeData(BaseModel):
-    """This should align with `INodeData` at `.web/src/schema/_python.ts`"""
+    """This should align with `INodeData` at `cfdraw/.web/src/schema/_python.ts`"""
 
     type: Optional[INodeType] = Field(None, description="Type of the node")
     x: Optional[float] = Field(None, description="X of the node")
