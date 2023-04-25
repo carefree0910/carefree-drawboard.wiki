@@ -8,7 +8,7 @@ And `Middleware` is designed to be the bridge between these two targets. Here's 
 ```python
 class IMiddleWare(ABC):
     hash: str
-    send_text: ISendSocketText
+    plugin: IPlugin
 
     # abstract
 
@@ -36,11 +36,11 @@ class IMiddleWare(ABC):
 
     # api
 
-    def __init__(self, send_text: ISendSocketText) -> None:
-        self.send_text = send_text
+    def __init__(self, plugin: IPlugin) -> None:
+        self.plugin = plugin
 
-    async def __call__(self, plugin: IPlugin, response: Any) -> ISocketMessage:
-        if plugin.type not in self.subscriptions:
+    async def __call__(self, response: Any) -> ISocketMessage:
+        if self.plugin.type not in self.subscriptions:
             return response
         if isinstance(response, ISocketMessage) and not self.can_handle_message:
             return response
@@ -59,7 +59,7 @@ async def __call__(self, data):
         await middleware.before(data)
     response = ...
     for middleware in middlewares:
-        await response = middleware(self, response)
+        await response = middleware(response)
     return response
 ```
 
