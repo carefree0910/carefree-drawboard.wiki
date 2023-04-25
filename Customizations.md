@@ -14,7 +14,7 @@ export interface IPythonQAPlugin extends IPythonPlugin {
 }
 ```
 
-2. Complete the types in the `.web/src/schema/plugins.ts` file:
+2. Complete the types in the `cfdraw/.web/src/schema/plugins.ts` file:
 * In `allAvailablePythonPlugins`, add the name of the new component `{name}`.
 * In `IPluginProps`, add a key-value pair, where the key is the `{name}` defined above, and the value is the data interface defined in step 1. Here's an example:
 
@@ -26,7 +26,7 @@ export interface IPluginProps {
 }
 ```
 
-3. Create a new file (`{file}`) in `.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
+3. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
 
 ```ts
 import { observer } from "mobx-react-lite";
@@ -39,7 +39,7 @@ drawboardPluginFactory.registerPython({name}, false)(observer(MyPlugin));
 
 > Note that the `{name}` here must match the `{name}` defined in step 2.
 
-Also, `export` the corresponding component in `.web/src/plugins/index.tsx`:
+Also, `export` the corresponding component in `cfdraw/.web/src/plugins/index.tsx`:
 
 ```ts
 export * from "./_python/{file}";
@@ -47,7 +47,7 @@ export * from "./_python/{file}";
 
 > If not `export`ed, the `register` logic will not be triggered.
 
-4. Provide the Chinese and English names of the plugin in `.web/src/lang/plugins.ts`.
+4. Provide the Chinese and English names of the plugin in `cfdraw/.web/src/lang/plugins.ts`.
 
 > Feel free to use both Chinese / both English!
 
@@ -94,13 +94,13 @@ class HelloQAPlugin(ISocketPlugin):
 
 Sometimes we want more control on the drawboard 🎨, and that's where (internal) `React` plugins come to rescue. Here's a brief introduction on how you can build your own `React` plugin:
 
-1. Define types. In `.web/src/schema/plugins.ts`:
+1. Define types. In `cfdraw/.web/src/schema/plugins.ts`:
 * In `allAvailablePlugins`, add the name of the new component `{name}`.
 * In `IPluginProps`, add the data interface corresponding to the new component. The data interface must `extends IPlugin`, and only fields in `pluginInfo` are allowed to be added.
 
 > Generally speaking, internal plugins in `React` do not need additional data interfaces because these plugins usually do one specific thing. Therefore, it may be more reasonable to manage data directly using things like store.
 
-2. Create a new file (`{file}`) in `.web/src/plugins` to write the component. Once done, register it with the `factory`:
+2. Create a new file (`{file}`) in `cfdraw/.web/src/plugins` to write the component. Once done, register it with the `factory`:
 
 ```ts
 import { observer } from "mobx-react-lite";
@@ -113,7 +113,7 @@ drawboardPluginFactory.registerPython({name}, false)(observer(MyPlugin));
 
 > Note that the `{name}` here must match the `{name}` added in step 1.
 
-Also, `export` the corresponding component in `.web/src/plugins/index.tsx`:
+Also, `export` the corresponding component in `cfdraw/.web/src/plugins/index.tsx`:
 
 ```ts
 export * from "./{file}";
@@ -121,11 +121,11 @@ export * from "./{file}";
 
 > If not `export`ed, the `register` logic will not be triggered.
 
-3. Provide the Chinese and English names of the plugin in `.web/src/lang/plugins.ts`.
+3. Provide the Chinese and English names of the plugin in `cfdraw/.web/src/lang/plugins.ts`.
 
 > Feel free to use both Chinese / both English!
 
-4. Use a declarative way to create the corresponding plugin in `reactPluginSettings` (locates at `.web/src/_settings.ts`):
+4. Use a declarative way to create the corresponding plugin in `reactPluginSettings` (locates at `cfdraw/.web/src/_settings.ts`):
 
 ```ts
 {
