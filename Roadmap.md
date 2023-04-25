@@ -15,7 +15,10 @@
 > Damn I don't know why I introduced an extra proxy layer, maybe because I wanted to learn something new?
 
 - [x] Introduce a queueing system for `WebsocketEndpoint` ([`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue)).
-- [ ] Support removing all tasks when corresponding user disconnected.
+- [x] Support removing all tasks when corresponding user disconnected.
+
+> This is somehow done automatically by the connection checking / exception handling system in `carefree-drawboard` 🎨 (it will indeed have a small fraction of overhead, but it can be ignored).
+
 - [x] Deprecate `http` stuffs
 
 > * They are for fast start ups. Once the socket stuffs are ready, we can remove them.
