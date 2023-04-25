@@ -55,6 +55,8 @@
     * [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)
         * [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode)
     * [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot)
+    * [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta)
+        * [`elapsedTimes`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#elapsedtimes)
     * [Definition](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#definition)
 * [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy)
     * [Plugins](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#plugins)
