@@ -12,7 +12,7 @@
 
     * Therefore the `Upload Image` button may not response. In this case, you can directly drag images to drawboard 🎨.
 
-- [ ] The interactions on the drawboard 🎨 will be interrupted if the mouse slipped pass any plugin.
+- [x] The interactions on the drawboard 🎨 will be interrupted if the mouse slipped pass any plugin ([be1b433](https://github.com/carefree0910/carefree-drawboard/commit/be1b43389e5db24b1ade3d973c45b24a3d944d30)).
 
     * This is intended, as we want the plugins' interactions to be prioritized.
     * But this will also lead to unexpected user experiences, so maybe it need to be somehow optimized in the future.
