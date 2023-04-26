@@ -28,7 +28,7 @@
 >
 > * But don't worry: the interfaces will be exactly the same, and BC will be ensured!
 
-- [ ] Support adding tooltip to each plugin.
+- [x] Support adding tooltip to each plugin ([ae5d114](https://github.com/carefree0910/carefree-drawboard/commit/ae5d114ff055cce9a04fd17286932b1e6c72b0ff)).
 
 > So users can know what each plugin does better (a single icon might not be enough). 🤣
 
