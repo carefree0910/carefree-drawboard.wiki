@@ -202,6 +202,8 @@ We used pure css property (`transform`) to control the positions of every plugin
 
 When a `TextNode` is selected, the `TextEditor` plugin will pop up on the right of it. You'll find that the changes can be made very fast!
 
+[Demo Video](https://user-images.githubusercontent.com/15677328/234516789-c5931b29-e71c-4f94-9f48-b4a574eca17b.mp4)
+
 ## Reactive
 
 The Text Editor of `TextNode` is just one case of how reactive `carefree-drawboard` 🎨 is. In fact, every plugin is reactive, and every interaction is reactive as well!
