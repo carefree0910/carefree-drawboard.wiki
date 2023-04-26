@@ -100,7 +100,7 @@ Sometimes we want more control on the drawboard 🎨, and that's where (internal
 
 > Generally speaking, internal plugins in `React` do not need additional data interfaces because these plugins usually do one specific thing. Therefore, it may be more reasonable to manage data directly using things like store.
 
-2. Create a new file (`{file}`) in `cfdraw/.web/src/plugins` to write the component. Once done, register it with the `factory`:
+2. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_react` to write the component. Once done, register it with the `factory`:
 
 ```ts
 import { observer } from "mobx-react-lite";
