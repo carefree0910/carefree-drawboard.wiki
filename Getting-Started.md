@@ -50,7 +50,7 @@ And you should see your app running at http://localhost:5123. Now you can play w
 
 > Notice that the generated template implements a `GaussianBlur` plugin, which requires an image to pop up. You can upload an image either by dragging it directly to the drawboard 🎨, or by clicking the `Plus` button at the top right corner and select `Upload Image`.
 
-[Demo Video](https://user-images.githubusercontent.com/15677328/232184463-627c2cd7-728a-49ce-93c6-7c878edc27b9.mp4)
+[Demo Video](https://user-images.githubusercontent.com/15677328/234529497-8d7f5b61-9154-4211-8d99-ec09fca0dc2d.mp4)
 
 # Explanations
 
@@ -80,6 +80,7 @@ def settings(self) -> IPluginSettings:
     return IPluginSettings(
         w=300,
         h=180,
+        tooltip="Apply Gaussian Blur to the image",
         nodeConstraint=NodeConstraints.IMAGE,
         pivot=PivotType.RT,
         follow=True,
@@ -100,6 +101,7 @@ def settings(self) -> IPluginSettings:
 
 * `w`, `h`: the width and height of the expanded panel.
 > If we need to specify the button's wh, we can use `iconW` and `iconH`.
+* `tooltip`: the tooltip of the plugin, see below for more explanations.
 * `nodeConstraint`: control whether this plugin will be displayed. By specifying `NodeConstraints.IMAGE`, it means that this plugin will only occur when an `ImageNode` is selected.
 > See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
 * `pivot`, `follow`: positioning settings of this plugin.
@@ -107,7 +109,11 @@ def settings(self) -> IPluginSettings:
 * `pluginInfo`: specify some behaviors of the expanded panel.
 > See [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin#ifieldsplugininfo) for more details.
 
-Apart from these, the easiest and (maybe) also the most important thing we need to do is assigning a nice-looking icon to our plugin. We can achieve this by specifying an `src` argument to the returned `IPluginSettings` instance:
+Apart from these, the easiest and (maybe) also the most important things we need to do are:
+1. explain what this plugin is doing.
+2. assigning a nice-looking icon to our plugin.
+
+We can achieve this by specifying `tooltip` & `src` argument to the returned `IPluginSettings` instance:
 
 ```python
 @property
@@ -116,12 +122,14 @@ def settings(self) -> IPluginSettings:
         src="...",
         w=300,
         h=180,
+        tooltip="...",
         ...
 ```
 
-Here, the `src` should be a url of the desired image. If you don't have one in hand, you may try use [this one](https://ailab-huawei-cdn.nolibox.com/upload/images/c60613dcaf514975a211a75535a5b81b.png).
+* the `tooltip` should be a short description of your plugin.
+* the `src` should be a url of the desired image/svg. If you don't have one in hand, you may try using [this one](https://ailab-huawei-cdn.nolibox.com/upload/images/c60613dcaf514975a211a75535a5b81b.png).
 
-After saving the modifications, you should be able to see the icon of your plugin changes, cool!
+After saving the modifications, you should be able to see a tooltip when you hover your mouse over the plugin button, and the icon of your plugin should be changed as well, cool!
 
 > You can play with other fields in `IPluginSettings` to see what will happen!
 
