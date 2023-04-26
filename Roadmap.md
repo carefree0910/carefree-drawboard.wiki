@@ -28,6 +28,10 @@
 >
 > * But don't worry: the interfaces will be exactly the same, and BC will be ensured!
 
+- [ ] Support `PluginGroup` (which is also a plugin), so we can manage plugins better.
+
+> A common use case is putting all your customized plugins into one `PluginGroup`, so users can enable/disable them in one click/one line of code.
+
 - [ ] Implement a plugin that can interact with the [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#meta) of each `Node`.
 
     * Mainly used for labelling, hence unleash much more possibilities (e.g., allow users to add some key-value pair and validate them in the server, and choose which reaction should be made. Somehow this can serve as the event system in games).
