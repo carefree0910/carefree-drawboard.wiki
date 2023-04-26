@@ -38,6 +38,13 @@ As we can see, there are only two methods that we need to implement for each plu
 * `pluginInfo`: specify some behaviors of the expanded panel.
 > See [`IFieldsPluginInfo`](#IFieldsPluginInfo) for more details.
 
+Apart from the above fields, there are also some other useful fields that we can use to customize the styles:
+
+* `src`: should be a url of the icon's image/svg, which will be displayed on the plugin button.
+* `tooltip`: should be a short description of your plugin, it will be displayed when user hovers on the plugin button.
+
+> See source codes of [`IPluginSettings`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/schema/plugins.py#L77) for more details.
+
 And some detailed explanations on the `process` method:
 
 * The incoming argument, `data`, contains all necessary information from the drawboard 🎨. There are two common properties that you may need:
