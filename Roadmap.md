@@ -28,6 +28,10 @@
 >
 > * But don't worry: the interfaces will be exactly the same, and BC will be ensured!
 
+- [ ] Support adding tooltip to each plugin.
+
+> So users can know what each plugin does better (a single icon might not be enough). 🤣
+
 - [ ] Support `PluginGroup` (which is also a plugin), so we can manage plugins better.
 
 > A common use case is putting all your customized plugins into one `PluginGroup`, so users can enable/disable them in one click/one line of code.
