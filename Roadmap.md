@@ -74,7 +74,7 @@
 
     * Should be easy when `ISocketPlugin` is ready.
 
-- [ ] Optimize toast logics.
+- [x] Optimize toast logics ([f5c125a](https://github.com/carefree0910/carefree-drawboard/commit/f5c125a590a7f41a2b4f38c590b0effaf1b38279)).
 
     * Mainly looking for lazy toasting, which only toast when certain seconds have passed.
 
