@@ -1,4 +1,4 @@
-**carefree-drawboard** 🎨 is a full-stack Python framework for effortlessly crafting plugins on an infinite drawboard.
+**carefree-drawboard** 🎨 is a full-stack Python framework for effortlessly building Infinite Drawboard based web apps.
 
 * [Getting Started](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started)
     * [Installation](https://github.com/carefree0910/carefree-drawboard/wiki/Getting-Started#installation)
