@@ -4,11 +4,17 @@
 
 # `upload`
 
-> Source codes: [`cfdraw/app/endpoints/upload.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/upload.py)
+> Source codes: [`cfdraw/app/endpoints/upload.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/upload.py).
 
 This is a good starting point, because it is important, not complicated, and you often have already implemented the related SDKs already.
 
 ## `upload_image`
+
+### tl;dr
+
+Modify the [`ImageUploader`](https://github.com/carefree0910/carefree-drawboard/blob/1f59e518e856061e6aeef86b460e13a045072e14/cfdraw/app/endpoints/upload.py#L37) class locates at [`cfdraw/app/endpoints/upload.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/upload.py).
+
+### Details
 
 The default `add_upload_image` function implements three endpoints:
 
@@ -18,16 +24,13 @@ The default `add_upload_image` function implements three endpoints:
 
 If you want to put it into production, you can:
 
-1. Choose your cloud storage service, and implement the `/upload_image` endpoint based on the SDKs.
-2. Based on the corresponding SDKs, implement the `/fetch_image` endpoint.
-> You can also simply download the image from the given image URL and returns it directly.
-1. **Ignore** the `GET` request (`get_image`), because the image URL will now point to the cloud storage, so you don't need to parse it yourself.
-
-> The input/output schema of each endpoint is defined in the `Python` file with `pydantic`.
+1. Choose your cloud storage service, and implement the `upload_image` method of `ImageUploader` based on the SDKs.
+2. Based on the corresponding SDKs, implement the `fetch_image` method of `ImageUploader`.
+3. **Ignore** the `GET` request (`get_image`), because the image URL will now point to the cloud storage, so you don't need to parse it yourself.
 
 # `project`
 
-> Source codes: [`cfdraw/app/endpoints/project.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/project.py)
+> Source codes: [`cfdraw/app/endpoints/project.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/project.py).
 
 `carefree-drawboard` 🎨 supports project management, which makes it easy to save/load/share/rename your projects. The default implementations are again based on the local file system, so in order to put it into production, you may need to replace it with a database based one.
 
@@ -68,7 +71,7 @@ Unfortunately, as the comment says, I'm not familiar with production stuffs of `
 
 `carefree-drawboard` 🎨 supports user management by putting all user-related information into the `userStore` (locates at [`cfdraw/.web/src/stores/user.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/stores/user.ts)), which is a `mobx` store. If you would like to use your own user system, you may align your user information to the [Properties](#properties) of this store (e.g., set the `userId` as your own user ID).
 
-> We provide a hook (`useUserInitialization`, locates at [`cfdraw/.web/src/stores/user.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/stores/user.ts)) for you to initialize the properties, if needed.
+> We provide a hook (`useUserInitialization`, locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts)) for you to initialize the properties, if needed.
 
 After that, you may need to further adjust the endpoints mentioned above to make them work with your user system.
 
@@ -76,9 +79,11 @@ After that, you may need to further adjust the endpoints mentioned above to make
 
 ### `userId`
 
-In `carefree-drawboard` 🎨, each user should have a unique `userId`, and it is used to assign a unique `UserRequestQueue` to each user (see [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details).
+In `carefree-drawboard` 🎨, each user should have a unique `userId`, which is used to:
 
-Ideally, you should send the `userId` to the `upload` endpoints and `project` endpoints for better assets management.
+* Manage projects.
+* Manage uploaded images.
+* Assign a unique `UserRequestQueue` to each user (see [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details).
 
 ### `canAlwaysSubmit`
 
