@@ -71,8 +71,6 @@ Unfortunately, as the comment says, I'm not familiar with production stuffs of `
 
 `carefree-drawboard` 🎨 supports user management by putting all user-related information into the `userStore` (locates at [`cfdraw/.web/src/stores/user.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/stores/user.ts)), which is a `mobx` store. If you would like to use your own user system, you may align your user information to the [Properties](#properties) of this store (e.g., set the `userId` as your own user ID).
 
-> We provide a hook (`useUserInitialization`, locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts)) for you to initialize the properties, if needed.
-
 After that, you may need to further adjust the endpoints mentioned above to make them work with your user system.
 
 ## Properties
@@ -84,6 +82,10 @@ In `carefree-drawboard` 🎨, each user should have a unique `userId`, which is 
 * Manage projects.
 * Manage uploaded images.
 * Assign a unique `UserRequestQueue` to each user (see [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details).
+
+If you want to use your own `userId`, you may use an `iframe` which points to `carefree-drawboard` 🎨, and then use `postMessage` to send the `userId` to the `iframe`.
+
+We provided an example of the above process: the [`postPseduoUserId`](https://github.com/carefree0910/carefree-drawboard/blob/19bfaf89cb9c9b284a0633b674888f01fb5ac3bf/cfdraw/.web/src/hooks/useSetup.ts#L38) function, which locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts).
 
 ### `canAlwaysSubmit`
 
