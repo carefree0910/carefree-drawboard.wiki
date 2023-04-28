@@ -47,6 +47,8 @@
 * [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production)
     * [`upload`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#upload)
         * [`upload_image`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#upload_image)
+            * [tl;dr](https://github.com/carefree0910/carefree-drawboard/wiki/Production#tldr)
+            * [Details](https://github.com/carefree0910/carefree-drawboard/wiki/Production#details)
     * [`project`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#project)
     * [Hosting](https://github.com/carefree0910/carefree-drawboard/wiki/Production#hosting)
     * [User Management](https://github.com/carefree0910/carefree-drawboard/wiki/Production#user-management)
