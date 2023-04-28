@@ -15,7 +15,7 @@ export interface IPythonQAPlugin extends IPythonPlugin {
 ```
 
 2. Complete the types in the `cfdraw/.web/src/schema/plugins.ts` file:
-* In `allAvailablePythonPlugins`, add the name of the new component `{name}`.
+* In `allAvailablePythonPlugins`, add the name of the new component `{name}`. Generally speaking, the `{name}` should be related to the data interface defined in step 1, and it is better to have it start with `_python.` (e.g., `_python.QA`).
 * In `IPluginProps`, add a key-value pair, where the key is the `{name}` defined above, and the value is the data interface defined in step 1. Here's an example:
 
 ```ts
@@ -26,7 +26,7 @@ export interface IPluginProps {
 }
 ```
 
-3. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
+1. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
 
 ```ts
 import { observer } from "mobx-react-lite";
@@ -52,7 +52,7 @@ export * from "./_python/{file}";
 > Feel free to use both Chinese / both English!
 
 5. Goto `cfdraw/schema/plugins.py` and:
-* Add an enumeration item in the `PluginType` at the beginning of the file.
+* Add an enumeration item in the `PluginType` at the beginning of the file, the value of the enumeration item should be the same as the `{name}` defined in step 2.
 * Define an interface that inherits from `IPluginInfo` at the end of the file (better with a short comment) to align with the fields added in step 1. Here's an example:
 
 ```python
@@ -63,9 +63,8 @@ class IQAPluginInfo(IPluginInfo):
     )
 ```
 
-6. Goto `cfdraw/schema/plugins.py` and add a corresponding enumeration item in the `PluginType` at the beginning of the file.
-7. Goto `cfdraw/plugins/base.py`, define a binding that inherits the corresponding base at the end of the file, and add it to `__all__`.
-8. Now you can use a declarative way to apply the corresponding component to the drawboard 🎨 anywhere you like:
+6. Goto `cfdraw/plugins/base.py`, define a binding that inherits the corresponding base at the end of the file, and add it to `__all__`.
+7. Now you can use a declarative way to apply the corresponding component to the drawboard 🎨 anywhere you like:
 
 ```python
 from cfdraw import *
