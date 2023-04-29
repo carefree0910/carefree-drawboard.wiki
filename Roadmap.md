@@ -85,12 +85,15 @@
 > See [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production) for more details.
 
 - [x] Add a switch which can show/hide all plugins ([516b0f3](https://github.com/carefree0910/carefree-drawboard/commit/516b0f3e937042f8e3754adaddc5a31a105d6a6d)).
-- [ ] Support deleting projects.
+- [x] Support deleting projects ([56edbe5](https://github.com/carefree0910/carefree-drawboard/commit/56edbe53f595ce5708d01b6ae8df3ab657f1920a)).
 - [ ] Support saving/loading UI settings.
 - [ ] Support Union of `nodeConstraints`.
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
 - [ ] Support saving current project periodically.
-- [ ] Add versioning to projects.
+- [x] Add versioning to projects.
+
+> This is not directly implemented, but the auto save system might be a better alternative.
+
 - [ ] Support direct copy-paste images to the drawboard 🎨.
 - [ ] Add some low-level methods that can directly control the `Node`s on the drawboard 🎨.
 - [ ] Support dragging the none-follow plugins and save their positions down.
