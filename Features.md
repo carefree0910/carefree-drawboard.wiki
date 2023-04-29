@@ -2,18 +2,20 @@
 
 # Keyboard Shortcuts
 
-* You can select all `Node`s by <kbd>Command</kbd>+<kbd>A</kbd>.
-* Copy/Paste can be achieved by <kbd>Command</kbd>+<kbd>C</kbd> / <kbd>Command</kbd>+<kbd>V</kbd>.
-* Adjusting layer can be achieved by <kbd>Command</kbd>+<kbd>[</kbd> (move one layer backward) / <kbd>Command</kbd>+<kbd>]</kbd> (move one layer forward), or by <kbd>[</kbd> (move to the bottom) / <kbd>]</kbd> (move to the top).
-* Delete can be achieved either by <kbd>Delete</kbd>, or by clicking the Delete plugin at the `lb` corner of the selecting `Node`(s).
-* Group/Ungroup can be achieved either by <kbd>Command</kbd>+<kbd>G</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>, or by clicking the `Group`/`Ungroup` plugins at the `rt` corner of the selecting `Node`(s).
-
-> * `Group` plugin will pop up when multiple `Node`s are selected.
-> * `Ungroup` plugin will pop up when a `Group` is selected.
-
-* Undo/Redo can be achieved either by <kbd>Command</kbd>+<kbd>Z</kbd> / <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>, or by clicking the `Undo`/`Redo` plugins at the `top` edge of the drawboard 🎨.
-
-> Notice that they will and only will appear when Undo/Redo is available!
+| Shortcut     | Behaviour    |
+| ------------ | ------------ |
+| <kbd>Command</kbd>+<kbd>A</kbd> | Select all `Node`s |
+| <kbd>Command</kbd>+<kbd>C</kbd> | Copy |
+| <kbd>Command</kbd>+<kbd>V</kbd> | Paste |
+| <kbd>Command</kbd>+<kbd>[</kbd> | Move one layer backward |
+| <kbd>Command</kbd>+<kbd>]</kbd> | Move one layer forward |
+| <kbd>[</kbd> | Move to the bottom |
+| <kbd>]</kbd> | Move to the top |
+| <kbd>Delete</kbd> | Delete selecting `Node`(s) |
+| <kbd>Command</kbd>+<kbd>G</kbd> | Group |
+| <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> | Ungroup |
+| <kbd>Command</kbd>+<kbd>Z</kbd> | Undo |
+| <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> | Redo |
 
 # Operations
 
