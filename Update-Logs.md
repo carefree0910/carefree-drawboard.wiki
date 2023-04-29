@@ -4,6 +4,16 @@
 
 * Some nice `CircularProgress` are introduced at `pending` status & `working` status ([6899641](https://github.com/carefree0910/carefree-drawboard/commit/68996415503d5d34273731e162c3696287b825bd)).
 * Internal plugins (e.g., `sync`) can now bypass the [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) and be executed immediately ([5f60042](https://github.com/carefree0910/carefree-drawboard/commit/5f6004267d9e293d8b7ec54a670f9772f2ad77c8)).
+* Introduced `ElapsedTimes` system ([ceab3d4](https://github.com/carefree0910/carefree-drawboard/commit/ceab3d4ac45e866df17571821e60e043b7b15779)).
+* Supported `tooltip` for plugins ([ae5d114](https://github.com/carefree0910/carefree-drawboard/commit/ae5d114ff055cce9a04fd17286932b1e6c72b0ff)).
+* Upgraded general styles ([c544865](https://github.com/carefree0910/carefree-drawboard/commit/c5448653ec40c1f9b5bae1a12eef89c1677ba469), [a6e6f38](https://github.com/carefree0910/carefree-drawboard/commit/a6e6f381eae7bff3484ea1ec616e97cafa7c8b0b)).
+* Fixed known issue: interactions on the drawboard 🎨 will be interrupted if the mouse slipped pass any plugin ([be1b433](https://github.com/carefree0910/carefree-drawboard/commit/be1b43389e5db24b1ade3d973c45b24a3d944d30)).
+* Supported specifying more settings via backend (i.e., `Python`) ([c4853b2](https://github.com/carefree0910/carefree-drawboard/commit/c4853b2505e821dbede0c28b693ab4b485448af2)).
+* Some meta data will now be injected to the `PNG` images processed by the drawboard 🎨 ([cec4195](https://github.com/carefree0910/carefree-drawboard/commit/cec419518d87a83e02bb60fc9c1a8fa6dff20737), [5cfb178](https://github.com/carefree0910/carefree-drawboard/commit/5cfb178025c55083b8d83e577015f043610fba90)).
+* Introduced authentication system (now will only check for `userId`).
+* Introduced loading page ([2029161](https://github.com/carefree0910/carefree-drawboard/commit/2029161053b937f10f2e67f0d08f887898d19a03)).
+* Supported deleting projects ([56edbe5](https://github.com/carefree0910/carefree-drawboard/commit/56edbe53f595ce5708d01b6ae8df3ab657f1920a)).
+* Introduced [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save).
 
 # 2023-04-23
 
