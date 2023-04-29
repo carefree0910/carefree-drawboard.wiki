@@ -56,6 +56,7 @@
         * [Properties](https://github.com/carefree0910/carefree-drawboard/wiki/Production#user-management#properties)
             * [`userId`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#user-management#userid)
             * [`canAlwaysSubmit`](https://github.com/carefree0910/carefree-drawboard/wiki/Production#user-management#canalwayssubmit)
+    * [Loading Page](https://github.com/carefree0910/carefree-drawboard/wiki/Production#loading-page)
 * [Terminology](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology)
     * [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)
         * [`SingleNode`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#singlenode)
