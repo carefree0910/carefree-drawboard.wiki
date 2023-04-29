@@ -34,11 +34,12 @@ If you want to put it into production, you can:
 
 `carefree-drawboard` 🎨 supports project management, which makes it easy to save/load/share/rename your projects. The default implementations are again based on the local file system, so in order to put it into production, you may need to replace it with a database based one.
 
-Here are the endpoints that you need to consider:
+Here are the endpoints that you need to consider (we omit the `userId` parameter here for simplicity):
 
 1. `/save_project`, to save the given project to your database. Every project in `carefree-drawboard` 🎨 is guaranteed to be JSON-serializable and the fields are rather static, so you can either use Relational Database or Document Database (or other kinds of database you like) to store it.
 2. `/get_project/{uid}`, to get a project based on the given `uid`.
 3. `/all_projects`, to get all available projects. Notice that only meta information of each project will be returned here to reduce the response size.
+4. (`DELETE`) `/projects/{uid}`, to delete the project based on the given `uid`.
 
 > The input/output schema of each endpoint is defined in the `Python` file with `pydantic`.
 
