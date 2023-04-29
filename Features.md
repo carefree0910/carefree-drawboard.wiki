@@ -105,6 +105,23 @@ When it comes to multiple users, the queueing system will become more complicate
 
 [Demo Video](https://user-images.githubusercontent.com/15677328/234005484-0aaded9f-77d4-4dbf-9ace-803216bedc8f.mp4)
 
+# Auto Save
+
+`carefree-drawboard` 🎨 will:
+* create a project called `Auto Save` when the drawboard 🎨 is **FIRST** entered.
+* auto save the current project periodically (currently every 1 minute) to the `Auto Save` project.
+* duplicate `Auto Save` project when it is loaded, to make sure the `Auto Save` project remains unchanged until the next auto-save-period.
+* prevent users from deleting the `Auto Save` project.
+
+With the above machanism, the `Auto Save` project will always exist, be pretty new, and never be manually modified. This means the `Auto Save` project is a relatively high quality backup for us to recover from unexpected crashes.
+
+> Despite the above machanism, we still recommend you to manually download the projects if they are truly important to you.
+
+`carefree-drawboard` 🎨 will also:
+* load the latest (i.e., has the largest `updateTime`) project everytime the drawboard 🎨 is entered (it could be the `Auto Save` project, but it could also be a manually saved project).
+
+So users can resume their work from the last time they left.
+
 # `meta`
 
 `meta` is an important design in `carefree-drawboard` 🎨. It not only contains the necessary parameters to construct every `Node`, but also records where did every `Node` 'comes from'.
