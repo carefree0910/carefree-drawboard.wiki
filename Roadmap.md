@@ -92,7 +92,7 @@
 - [ ] Support saving current project periodically.
 - [x] Add versioning to projects.
 
-> This is not directly implemented, but the auto save system might be a better alternative.
+> This is not directly implemented, but the [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save) might be a better alternative.
 
 - [ ] Support direct copy-paste images to the drawboard 🎨.
 - [ ] Add some low-level methods that can directly control the `Node`s on the drawboard 🎨.
