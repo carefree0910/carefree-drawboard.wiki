@@ -24,6 +24,7 @@
     * [Queueing System](https://github.com/carefree0910/carefree-drawboard/wiki/Features#queueing-system)
         * [Single User](https://github.com/carefree0910/carefree-drawboard/wiki/Features#single-user)
         * [Multiple Users](https://github.com/carefree0910/carefree-drawboard/wiki/Features#multiple-users)
+    * [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save)
     * [`meta`](https://github.com/carefree0910/carefree-drawboard/wiki/Features#meta)
         * [`elapsedTimes`](https://github.com/carefree0910/carefree-drawboard/wiki/Features#elapsedtimes)
     * [⚡️Lightning Fast](https://github.com/carefree0910/carefree-drawboard/wiki/Features#%EF%B8%8Flightning-fast)
