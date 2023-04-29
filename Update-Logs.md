@@ -14,6 +14,7 @@
 * Introduced loading page ([2029161](https://github.com/carefree0910/carefree-drawboard/commit/2029161053b937f10f2e67f0d08f887898d19a03)).
 * Supported deleting projects ([56edbe5](https://github.com/carefree0910/carefree-drawboard/commit/56edbe53f595ce5708d01b6ae8df3ab657f1920a)).
 * Introduced [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save).
+* Supported guarding the loading page until target resources are loaded (See [Loading Page](https://github.com/carefree0910/carefree-drawboard/wiki/Production#loading-page) for more details).
 
 # 2023-04-23
 
