@@ -105,3 +105,15 @@ if we assume the tasks consume same amount of time.
 > See [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details.
 
 In this case, setting `canAlwaysSubmit` to `true` will not affect the user experience too much, but it will indeed apply much more potential pressure to the server because the WebSocket will have to send hundreds of messages around if hundreds of tasks are submitted.
+
+# Loading Page
+
+`carefree-drawboard` 🎨 provides a loading page, and you can customize the fade out timing if you want. By default, we will fade out the loading page when all icons of react plugins have loaded. If you want to wait for other resources to load, here's a brief guide:
+
+* The loading page will fade out when the [`isReady`](https://github.com/carefree0910/carefree-drawboard/blob/b405bab0557dcb8f37d012b6a9ad6ea9b99af22b/cfdraw/.web/src/hooks/useSetup.ts#L70) flag of `setupStore` (locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts)) returns `true`.
+* if you want to wait for other resources to load, you can:
+    * add a field to `ISetupStore`, `SetupStore` & `makeObservable`.
+    * set this field to `true` only when the resources are loaded.
+    * modify the `isReady` property, and make it return `true` only when this field is `true`.
+
+You may refer the [`useCheckIconLoaded`](https://github.com/carefree0910/carefree-drawboard/blob/b405bab0557dcb8f37d012b6a9ad6ea9b99af22b/cfdraw/.web/src/hooks/useSetup.ts#L291) to see how we wait for all icons to load.
