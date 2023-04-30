@@ -18,6 +18,7 @@
 * Supported icon loading animation ([1a16b2d](https://github.com/carefree0910/carefree-drawboard/commit/1a16b2d1861b836663868cc8f3727244219f2f7d)).
 * Supported specifying `numRows` ([815409f](https://github.com/carefree0910/carefree-drawboard/commit/815409f84a7012cb667202cbae3ee5a5490a0577)).
 > So we can make some fields (typically, the `ITextField`) larger, which may provide better user experience.
+* Supported `IBooleanField` & `ISelectField` ([2cd8c95](https://github.com/carefree0910/carefree-drawboard/commit/2cd8c95ea1afb0d2148c49cd9ff25b97ff9b7603), [0c28ff3](https://github.com/carefree0910/carefree-drawboard/commit/0c28ff34ec5235576e40056d16a0c91637132b53)).
 
 # 2023-04-23
 
