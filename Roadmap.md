@@ -66,7 +66,7 @@
     * I think a special `ISelectField` should be able to achieve this goal.
 
 - [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
-- [ ] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField`.
+- [x] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField` ([2cd8c95](https://github.com/carefree0910/carefree-drawboard/commit/2cd8c95ea1afb0d2148c49cd9ff25b97ff9b7603), [0c28ff3](https://github.com/carefree0910/carefree-drawboard/commit/0c28ff34ec5235576e40056d16a0c91637132b53)).
 
 > `ISelectField` should be already usable, but I haven't tested it yet.
 
