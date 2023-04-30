@@ -16,6 +16,8 @@
 * Introduced [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save).
 * Supported guarding the loading page until target resources are loaded (See [Loading Page](https://github.com/carefree0910/carefree-drawboard/wiki/Production#loading-page) for more details).
 * Supported icon loading animation ([1a16b2d](https://github.com/carefree0910/carefree-drawboard/commit/1a16b2d1861b836663868cc8f3727244219f2f7d)).
+* Supported specifying `numRows` ([815409f](https://github.com/carefree0910/carefree-drawboard/commit/815409f84a7012cb667202cbae3ee5a5490a0577)).
+> So we can make some fields (typically, the `ITextField`) larger, which may provide better user experience.
 
 # 2023-04-23
 
