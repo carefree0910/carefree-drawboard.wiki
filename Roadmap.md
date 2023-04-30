@@ -100,6 +100,10 @@
 
 # Demos
 
+- [ ] Add demo for [carefree-creator](https://github.com/carefree0910/carefree-creator).
+
+> Seems natural, no?
+
 - [ ] Add demo for [SAM](https://github.com/facebookresearch/segment-anything).
 
 > * This may need a special type of component to generate images interactively.
