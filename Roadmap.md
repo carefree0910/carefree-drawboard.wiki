@@ -32,7 +32,7 @@
 
 > So users can know what each plugin does better (a single icon might not be enough). 🤣
 
-- [ ] Support `PluginGroup` (which is also a plugin), so we can manage plugins better.
+- [x] Support `PluginGroup` (which is also a plugin), so we can manage plugins better ([605eabd](https://github.com/carefree0910/carefree-drawboard/commit/605eabd41fda1b4715af2ce83870246009e20a86)).
 
 > A common use case is putting all your customized plugins into one `PluginGroup`, so users can enable/disable them in one click/one line of code.
 
@@ -87,9 +87,9 @@
 - [x] Add a switch which can show/hide all plugins ([516b0f3](https://github.com/carefree0910/carefree-drawboard/commit/516b0f3e937042f8e3754adaddc5a31a105d6a6d)).
 - [x] Support deleting projects ([56edbe5](https://github.com/carefree0910/carefree-drawboard/commit/56edbe53f595ce5708d01b6ae8df3ab657f1920a)).
 - [ ] Support saving/loading UI settings.
-- [ ] Support Union of `nodeConstraints`.
+- [x] Support Union of `nodeConstraints` ([ecaf5fd](https://github.com/carefree0910/carefree-drawboard/commit/ecaf5fdf2e754e79c9f62bb620a2f5a006edebb2)).
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
-- [ ] Support saving current project periodically.
+- [x] Support saving current project periodically (see [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save) for more details).
 - [x] Add versioning to projects.
 
 > This is not directly implemented, but the [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save) might be a better alternative.
