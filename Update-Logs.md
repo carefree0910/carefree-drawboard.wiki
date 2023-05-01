@@ -1,5 +1,10 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-05-07
+
+* Supported `PluginGroup` (which is also a plugin), so we can manage plugins better ([605eabd](https://github.com/carefree0910/carefree-drawboard/commit/605eabd41fda1b4715af2ce83870246009e20a86)).
+* Introduced `nodeConstraintRules` system ([ecaf5fd](https://github.com/carefree0910/carefree-drawboard/commit/ecaf5fdf2e754e79c9f62bb620a2f5a006edebb2)).
+
 # 2023-04-30
 
 * Some nice `CircularProgress` are introduced at `pending` status & `working` status ([6899641](https://github.com/carefree0910/carefree-drawboard/commit/68996415503d5d34273731e162c3696287b825bd)).
