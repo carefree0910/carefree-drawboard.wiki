@@ -88,7 +88,7 @@
 - [x] Support deleting projects ([56edbe5](https://github.com/carefree0910/carefree-drawboard/commit/56edbe53f595ce5708d01b6ae8df3ab657f1920a)).
 - [ ] Support saving/loading UI settings.
 - [x] Support Union of `nodeConstraints` ([ecaf5fd](https://github.com/carefree0910/carefree-drawboard/commit/ecaf5fdf2e754e79c9f62bb620a2f5a006edebb2)).
-- [ ] Support socket-based constraints (i.e., send socket message to the backend to see if we should show the plugin or not).
+- [x] Support socket-based constraints (i.e., send socket message to the backend to see if we should show the plugin or not) ([8dd450b](https://github.com/carefree0910/carefree-drawboard/commit/8dd450bb31a9359532101a993ffd35dd839ae0c2)).
 
 > This serves as a universal fallback.
 
