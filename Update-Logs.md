@@ -4,7 +4,7 @@
 
 * Supported `PluginGroup` (which is also a plugin), so we can manage plugins better ([605eabd](https://github.com/carefree0910/carefree-drawboard/commit/605eabd41fda1b4715af2ce83870246009e20a86)).
 * Introduced `nodeConstraintRules` system ([ecaf5fd](https://github.com/carefree0910/carefree-drawboard/commit/ecaf5fdf2e754e79c9f62bb620a2f5a006edebb2)).
-* Supported socket-based constraints (i.e., send socket message to the backend to see if we should show the plugin or not) ([8dd450b](https://github.com/carefree0910/carefree-drawboard/commit/8dd450bb31a9359532101a993ffd35dd839ae0c2))
+* Supported socket-based constraints (i.e., send socket message to the backend to see if we should show the plugin or not) ([8dd450b](https://github.com/carefree0910/carefree-drawboard/commit/8dd450bb31a9359532101a993ffd35dd839ae0c2)).
 > This serves as a universal fallback.
 * Replaced some events with mobx store, which improves the performance/maintainability quite a lot.
 * Implemented `cfdraw build` CLI, which can be used to build the frontend assets.
