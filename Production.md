@@ -2,6 +2,18 @@
 
 > Good news is `carefree-drawboard` 🎨 already abstracted the core interfaces into a single folder - `cfdraw/app/endpoints`, and each logic is implemented in a single file, so your modifications can be organized easily.
 
+# Guidelines
+
+The **minimum** modifications you need to make are:
+1. Add your production url to the `allowedOrigins` or the `allowedOriginRegexList` locates at `cfdraw/.web/src/hooks/useAuth.ts`.
+
+The suggested modifications are:
+1. The [`upload`](#upload) logic.
+2. The [`project`](#project) logic.
+
+The extra modifications you may need to make are:
+1. The [User Management](#user-management) logic.
+
 # `upload`
 
 > Source codes: [`cfdraw/app/endpoints/upload.py`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/upload.py).
@@ -74,6 +86,17 @@ Unfortunately, as the comment says, I'm not familiar with production stuffs of `
 
 After that, you may need to further adjust the endpoints mentioned above to make them work with your user system.
 
+## `useAuth`
+
+`carefree-drawboard` 🎨 suggests using `<iframe>` for quick production, so it implements an `useAuth` hook natively. You don't actually need to know about the details behind it, but you do need to add your origin to either the `allowedOrigins` or the `allowedOriginRegexList` locates at `cfdraw/.web/src/hooks/useAuth.ts`. They currently look like:
+
+```ts
+const allowedOrigins = ["http://127.0.0.1:5123", "http://localhost:5123"];
+const allowedOriginRegexList = [/^http:\/\/localhost(:\d+)?$/, /^https:\/\/.*nolibox\.com$/];
+```
+
+> In most cases we recommend using `allowedOriginRegexList` because it's more flexible.
+
 ## Properties
 
 ### `userId`
@@ -84,7 +107,7 @@ In `carefree-drawboard` 🎨, each user should have a unique `userId`, which is 
 * Manage uploaded images.
 * Assign a unique `UserRequestQueue` to each user (see [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details).
 
-If you want to use your own `userId`, you may use an `iframe` which points to `carefree-drawboard` 🎨, and then use `postMessage` to send the `userId` to the `iframe`.
+If you want to use your own `userId`, you may use an `<iframe>` which points to `carefree-drawboard` 🎨, and then use `postMessage` to send the `userId` to the `<iframe>`.
 
 We provided an example of the above process: the [`postPseduoUserId`](https://github.com/carefree0910/carefree-drawboard/blob/19bfaf89cb9c9b284a0633b674888f01fb5ac3bf/cfdraw/.web/src/hooks/useSetup.ts#L38) function, which locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts).
 
@@ -116,4 +139,4 @@ In this case, setting `canAlwaysSubmit` to `true` will not affect the user exper
     * set this field to `true` only when the resources are loaded.
     * modify the `isReady` property, and make it return `true` only when this field is `true`.
 
-You may refer the [`useCheckIconLoaded`](https://github.com/carefree0910/carefree-drawboard/blob/b405bab0557dcb8f37d012b6a9ad6ea9b99af22b/cfdraw/.web/src/hooks/useSetup.ts#L291) to see how we wait for all icons to load.
+You may refer the [`useCheckIconLoaded`](https://github.com/carefree0910/carefree-drawboard/blob/b405bab0557dcb8f37d012b6a9ad6ea9b99af22b/cfdraw/.web/src/hooks/useSetup.ts#L291) to see how we wait for all initial icons to load.
