@@ -8,6 +8,12 @@
 > This serves as a universal fallback.
 * Replaced some events with mobx store, which improves the performance/maintainability quite a lot.
 * Implemented `cfdraw build` CLI, which can be used to build the frontend assets.
+* Supported `extra_responses`.
+> So we can deliver some extra data to the frontend.
+* Implemented `send_exception`.
+> So we can send exceptions to the frontend more easily.
+* Optimized the positioning system ([a6e8501](https://github.com/carefree0910/carefree-drawboard/commit/a6e85019af330bc8df4e004f69e49c0267b1f41a) and some commits around it).
+
 
 # 2023-04-30
 
