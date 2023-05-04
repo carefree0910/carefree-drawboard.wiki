@@ -111,24 +111,6 @@ If you want to use your own `userId`, you may use an `<iframe>` which points to 
 
 We provided an example of the above process: the [`postPseduoUserId`](https://github.com/carefree0910/carefree-drawboard/blob/19bfaf89cb9c9b284a0633b674888f01fb5ac3bf/cfdraw/.web/src/hooks/useSetup.ts#L38) function, which locates at [`cfdraw/.web/src/hooks/useSetup.ts`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/.web/src/hooks/useSetup.ts).
 
-### `canAlwaysSubmit`
-
-By default, each task behind a plugin can only be submitted once, and the plugin will be disabled until the task is finished. However, if you want to debug or want to allow the user to submit multiple times, you can set this property to `true`.
-
-It's worth mentioning that thanks to the great [queueing mechanism](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) of `carefree-drawboard` 🎨, even if a user submitted hundreds of tasks at the same time, the server will still manage to queue the tasks properly and will not affect other users' experience. In other words, the experience of user `B` when:
-
-* `A` submitted 100 tasks + `B` submitted 1 task
-
-will be the same as:
-
-* `A` submitted 1 task + `B` submitted 1 task
-
-if we assume the tasks consume same amount of time.
-
-> See [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) for more details.
-
-In this case, setting `canAlwaysSubmit` to `true` will not affect the user experience too much, but it will indeed apply much more potential pressure to the server because the WebSocket will have to send hundreds of messages around if hundreds of tasks are submitted.
-
 # Loading Page
 
 `carefree-drawboard` 🎨 provides a loading page, and you can customize the fade out timing if you want. By default, we will fade out the loading page when all icons of react plugins have loaded. If you want to wait for other resources to load, here's a brief guide:
