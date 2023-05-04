@@ -112,13 +112,13 @@
 
 > * This may need a special type of component to generate images interactively.
 > 
-> * It is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) by submitting a segment task to the backend everytime by hand. Just not that fancy.
+> * It is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#pythonfieldsplugin) by submitting a segment task to the backend everytime by hand. Just not that fancy.
 
 - [ ] Add demo for GPT-ish models.
 
 > * This may need a special type of component to stream the outputs of LLMs.
 >
-> * Again, it is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin). Just not that fancy.
+> * Again, it is possible to implement the demo with [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#pythonfieldsplugin). Just not that fancy.
 
 # Wiki
 

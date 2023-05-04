@@ -52,7 +52,7 @@ In order to achieve the principles, `carefree-drawboard` 🎨 designs a universa
 * The [websocket](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/app/endpoints/websocket.py) source codes and the [`SyncSocketPlugin`](https://github.com/carefree0910/carefree-drawboard/blob/dev/cfdraw/plugins/sync.py) source codes. You can also see [Sync](#Sync) for a brief introduction of the underlying mechanism.
 * The plugins are designed to use `ISocketMessage` to communicate between frontend and backend through an everlasting WebSocket connection, so once your backend can return such (JSON) data structure to the frontend it should be all fine.
     * [Here](https://github.com/carefree0910/carefree-drawboard/blob/ceab3d4ac45e866df17571821e60e043b7b15779/cfdraw/schema/plugins.py#L261)'s the `Python` source codes and [Here](https://github.com/carefree0910/carefree-drawboard/blob/ceab3d4ac45e866df17571821e60e043b7b15779/cfdraw/.web/src/schema/_python.ts#L127)'s the `React` source codes of the schema definition of the `ISocketMessage`.
-    * [Here](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) introduces the important `PythonFieldsPlugin`, which we find it powerful and flexible enough for most use cases. It might be a good choice to migrate it first.
+    * [Here](https://github.com/carefree0910/carefree-drawboard/wiki/Details#pythonfieldsplugin) introduces the important `PythonFieldsPlugin`, which we find it powerful and flexible enough for most use cases. It might be a good choice to migrate it first.
     * [Here](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue) explains how `carefree-drawboard` 🎨 implements its queueing system, but maybe a simple FIFO queue is already adequate.
 
 # Sync

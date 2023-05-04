@@ -182,7 +182,7 @@ To illustrate the most basic usage of `meta`, our internal `Meta` plugin (locate
 
 ## `elapsedTimes`
 
-If you are using the [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/PythonFieldsPlugin) or its derivatives, you will find an `elapsedTimes` field in the `meta` data of the result `Node`s:
+If you are using the [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#pythonfieldsplugin) or its derivatives, you will find an `elapsedTimes` field in the `meta` data of the result `Node`s:
 
 ```json
 {
