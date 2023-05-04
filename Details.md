@@ -36,9 +36,9 @@ As we can see, there are only two methods that we need to implement for each plu
 * `w`, `h`: the width and height of the expanded panel.
 > If we need to specify the button's wh, we can use `iconW` and `iconH`.
 * `nodeConstraint`: control whether this plugin will be displayed. By specifying `NodeConstraints.IMAGE`, it means that this plugin will only occur when an `ImageNode` is selected.
-> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
+> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](#plugin-positioning) for more details.
 * `pivot`, `follow`: positioning settings of this plugin.
-> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
+> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](#plugin-positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
 > See [`IFieldsPluginInfo`](#IFieldsPluginInfo) for more details.
 
@@ -200,3 +200,64 @@ As you can see, even if a `UserRequestQueue` holds hundreds of tasks, only the f
 > * Yes, this is the round-robin scheduling.
 >
 > * You may also check [this section](https://github.com/carefree0910/carefree-drawboard/wiki/Features#queueing-system) for some demo videos.
+
+# Plugin Positioning
+
+The positioning of the plugins in `carefree-drawboard` 🎨 is relatively simple. We only need to keep three things in mind:
+
+1. Should the plugin always be displayed, or should the plugin be displayed if and only if certain [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)(s) are selected?
+2. Should the plugin 'follow' the selected [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node)(s), or should it stick at the edge of the drawboard 🎨?
+3. Which [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) should we place our plugin?
+
+These three things correspond to three settings in the `IPluginSettings`: `nodeConstraint`/`nodeConstraintRules`/`nodeConstraintValidator`, `follow` & `pivot`.
+
+Let's show three examples below!
+
+---
+
+```python
+dict(
+    nodeConstraint=NodeConstraints.IMAGE,
+    follow=True,
+    pivot=PivotType.RT,
+)
+```
+
+* The plugin will be displayed if and only if the `ImageNode` is selected.
+* The plugin will follow the right top corner of (the bounding box of) the `ImageNode`.
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/231755350-0e805ea4-2977-43ce-9332-6e0cb5528f93.mp4)
+
+---
+
+```python
+dict(
+    nodeConstraint=NodeConstraints.NONE,
+    follow=False,
+    pivot=PivotType.RT,
+)
+```
+
+* The plugin will always be displayed.
+* The plugin will be placed at the right top corner of the entire drawboard 🎨.
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/231756113-8f812860-c7af-44da-9afd-17b5f469f7f6.mp4)
+
+---
+
+```python
+dict(
+    nodeConstraintRules=NodeConstraintRules(
+        exactly=[NodeConstraints.IMAGE, NodeConstraints.PATH]
+    )
+    follow=True,
+    pivot=PivotType.RT,
+)
+```
+
+* The plugin will be displayed if and only if (exactly) an `ImageNode` & a `PathNode` are selected.
+* The plugin will follow the right top corner of (the bounding box of) the selected `Node`s.
+
+[Demo Video](https://user-images.githubusercontent.com/15677328/235454904-65a383e8-ef7c-46f8-9e94-fb576b762222.mp4)
+
+---

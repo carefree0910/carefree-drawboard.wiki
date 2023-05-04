@@ -215,7 +215,7 @@ With the help of `elapsedTimes`, we can analyze the performance of the plugin, t
 
 We used pure css property (`transform`) to control the positions of every plugin, so plugin positionings are very fast!
 
-> See [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
+> See [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Details#plugin-positioning) for more details.
 
 ## Text Editor
 

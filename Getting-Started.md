@@ -103,9 +103,9 @@ def settings(self) -> IPluginSettings:
 > If we need to specify the button's wh, we can use `iconW` and `iconH`.
 * `tooltip`: the tooltip of the plugin, see below for more explanations.
 * `nodeConstraint`: control whether this plugin will be displayed. By specifying `NodeConstraints.IMAGE`, it means that this plugin will only occur when an `ImageNode` is selected.
-> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
+> See [`Node`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#node) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#plugin-positioning) for more details.
 * `pivot`, `follow`: positioning settings of this plugin.
-> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Plugin-Positioning) for more details.
+> See [`Pivot`](https://github.com/carefree0910/carefree-drawboard/wiki/Terminology#pivot) and [`Plugin Positioning`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#plugin-positioning) for more details.
 * `pluginInfo`: specify some behaviors of the expanded panel.
 > See [`IFieldsPluginInfo`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#ifieldsplugininfo) for more details.
 
