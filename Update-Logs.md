@@ -15,6 +15,7 @@
 * Optimized the positioning system ([a6e8501](https://github.com/carefree0910/carefree-drawboard/commit/a6e85019af330bc8df4e004f69e49c0267b1f41a) and some commits around it).
 * Supported `i18n` stuffs at backend side ([e3c8ce4](https://github.com/carefree0910/carefree-drawboard/commit/e3c8ce42bddaf6020fc5cd0d76cfaf070b712a00)).
 > So we can specify the `label`, `tooltip`, and (almost) any other messages in an internationalized way at backend side (e.g., `Python`).
+* Implemented a (simple) `ChatPlugin` ([`cbe5911`](https://github.com/carefree0910/carefree-drawboard/commit/cbe5911478c4aff5cd95b2e92c91f34d3566cb56)).
 
 # 2023-04-30
 
