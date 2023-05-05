@@ -15,7 +15,7 @@ export interface IPythonQAPlugin extends IPythonPlugin {
 ```
 
 2. Complete the types in the `cfdraw/.web/src/schema/plugins.ts` file:
-* In `allAvailablePythonPlugins`, add the name of the new component `{name}`. Generally speaking, the `{name}` should be related to the data interface defined in step 1, and it is better to have it start with `_python.` (e.g., `_python.QA`).
+* In `allPythonPlugins`, add the name of the new component `{name}`. Generally speaking, the `{name}` should be related to the data interface defined in step 1, and it is better to have it start with `_python.` (e.g., `_python.QA`).
 * In `IPluginProps`, add a key-value pair, where the key is the `{name}` defined above, and the value is the data interface defined in step 1. Here's an example:
 
 ```ts
@@ -26,7 +26,7 @@ export interface IPluginProps {
 }
 ```
 
-1. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
+3. Create a new file (`{file}`) in `cfdraw/.web/src/plugins/_python` to write the component. Once done, register it with the `factory`:
 
 ```ts
 import { observer } from "mobx-react-lite";
@@ -53,7 +53,7 @@ export * from "./_python/{file}";
 
 5. Goto `cfdraw/schema/plugins.py` and:
 * Add an enumeration item in the `PluginType` at the beginning of the file, the value of the enumeration item should be the same as the `{name}` defined in step 2.
-* Define an interface that inherits from `IPluginInfo` at the end of the file (better with a short comment) to align with the fields added in step 1. Here's an example:
+* Define an interface that inherits from `IPluginInfo` at the end of the file (better with a short comment) to align with the fields added in step 1, and add it to `__all__`. Here's an example:
 
 ```python
 class IQAPluginInfo(IPluginInfo):
@@ -94,7 +94,7 @@ class HelloQAPlugin(ISocketPlugin):
 Sometimes we want more control on the drawboard 🎨, and that's where (internal) `React` plugins come to rescue. Here's a brief introduction on how you can build your own `React` plugin:
 
 1. Define types. In `cfdraw/.web/src/schema/plugins.ts`:
-* In `allAvailablePlugins`, add the name of the new component `{name}`.
+* In `allReactPlugins`, add the name of the new component `{name}`.
 * In `IPluginProps`, add the data interface corresponding to the new component. The data interface must `extends IPlugin`, and only fields in `pluginInfo` are allowed to be added.
 
 > Generally speaking, internal plugins in `React` do not need additional data interfaces because these plugins usually do one specific thing. Therefore, it may be more reasonable to manage data directly using things like store.
