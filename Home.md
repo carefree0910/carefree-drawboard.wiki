@@ -76,6 +76,7 @@
             * [Supported `IFieldDefinition`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#supported-ifielddefinition)
         * [`INodeData`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#inodedata)
     * [`RequestQueue`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#requestqueue)
+    * [Plugin Positioning](https://github.com/carefree0910/carefree-drawboard/wiki/Details#plugin-positioning)
 * [Customizations](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations) (🚨Requires writing `React` codes!)
     * [Create plugins for `Python`](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations#create-plugins-for-python)
     * [Create plugins in `React`](https://github.com/carefree0910/carefree-drawboard/wiki/Customizations#create-plugins-in-react)
