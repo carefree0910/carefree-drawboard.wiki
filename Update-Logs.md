@@ -16,6 +16,11 @@
 * Supported `i18n` stuffs at backend side ([e3c8ce4](https://github.com/carefree0910/carefree-drawboard/commit/e3c8ce42bddaf6020fc5cd0d76cfaf070b712a00)).
 > So we can specify the `label`, `tooltip`, and (almost) any other messages in an internationalized way at backend side (e.g., `Python`).
 * Implemented a (simple) `ChatPlugin` ([`cbe5911`](https://github.com/carefree0910/carefree-drawboard/commit/cbe5911478c4aff5cd95b2e92c91f34d3566cb56)).
+* Unified `useOnMessage` ([f2dd7cf](https://github.com/carefree0910/carefree-drawboard/commit/f2dd7cfe16380827beba03a92576cdb8043dc1ce)), so now implementing new plugins will be much easier and much less error-prone.
+* Implemented the [`carefree-creator`](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/carefree_creator) example.
+> And therefore launched the first public available, production ready, AI magics powered drawboard 🎨 (click [here](https://drawboard-demo.nolibox.com/) to try it out).
+* Supported adding blank canvas.
+> Which is essential for techniques such as `outpainting`.
 
 # 2023-04-30
 
