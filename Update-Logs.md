@@ -21,6 +21,7 @@
 > And therefore launched the first public available, production ready, AI magics powered drawboard 🎨 (click [here](https://drawboard-demo.nolibox.com/) to try it out).
 * Supported adding blank canvas.
 > Which is essential for techniques such as `outpainting`.
+* Implemented `ISelectLocalField` ([102a887](https://github.com/carefree0910/carefree-drawboard/commit/102a887daafba4c8b6632821acc35794146df44e)).
 
 # 2023-04-30
 
