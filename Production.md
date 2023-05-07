@@ -5,7 +5,7 @@
 # Guidelines
 
 The **minimum** modifications you need to make are:
-1. Add your production url to the `allowedOrigins` or the `allowedOriginRegexList` locates at `cfdraw/.web/src/hooks/useAuth.ts`.
+1. Setup the [Environment Variables](#environment-variables).
 
 The suggested modifications are:
 1. The [`upload`](#upload) logic.
@@ -13,6 +13,16 @@ The suggested modifications are:
 
 The extra modifications you may need to make are:
 1. The [User Management](#user-management) logic.
+
+# Environment Variables
+
+* **[required]** `CFDRAW_API_URL`: The url of your backend server.
+    * To make things easier, we suggest using the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode. In this case, this will also be the url of the frontend server!
+* **[required]** `CFDRAW_ALLOWED_ORIGINS`: You should specify The actual product url as this value, there are mainly two cases:
+    * If you are hosting `carefree-drawboard` 🎨 directly, you can set it to the `CFDRAW_API_URL`.
+    * If you are using `carefree-drawboard` 🎨 in an `<iframe>` or something like that, you should set it to the url of the page that contains the `<iframe>` (because in this case you should `postMessage` to `carefree-drawboard` 🎨 with your page, see [`useAuth`](#useauth) for more details).
+* **[optional]** `CFDRAW_UPLOAD_ROOT`: The root directory of the uploaded stuffs (images, projects, ...).
+    * If you customized the upload logics, you can safely ignore this.
 
 # `upload`
 
@@ -57,7 +67,7 @@ Here are the endpoints that you need to consider (we omit the `userId` parameter
 
 # Hosting
 
-Currently `carefree-drawboard` 🎨 is using `uvicorn.run` to start the backend server no matter what, which might no be sufficient for production. Here's the corresponding code:
+Currently `carefree-drawboard` 🎨 is using `uvicorn.run` to start the backend server no matter what, which might not be sufficient for production. Here's the corresponding code:
 
 ```python
 # cfdraw/utils/exec.py
@@ -88,14 +98,11 @@ After that, you may need to further adjust the endpoints mentioned above to make
 
 ## `useAuth`
 
-`carefree-drawboard` 🎨 suggests using `<iframe>` for quick production, so it implements an `useAuth` hook natively. You don't actually need to know about the details behind it, but you do need to add your origin to either the `allowedOrigins` or the `allowedOriginRegexList` locates at `cfdraw/.web/src/hooks/useAuth.ts`. They currently look like:
+`carefree-drawboard` 🎨 suggests using `<iframe>` for quick production, so it implements a `useAuth` hook natively. You don't actually need to know about the details behind it, what you need to do are only:
+1. Modify the `CFDRAW_ALLOWED_ORIGINS` environment variable to your page's URL (this page should contain the `<iframe>`).
+2. Use `postMessage` to post `{ userId }` to `carefree-drawboard` 🎨 (see [`userId`](#userid) for more details).
 
-```ts
-const allowedOrigins = ["http://127.0.0.1:5123", "http://localhost:5123"];
-const allowedOriginRegexList = [/^http:\/\/localhost(:\d+)?$/, /^https:\/\/.*nolibox\.com$/];
-```
-
-> In most cases we recommend using `allowedOriginRegexList` because it's more flexible.
+And `carefree-drawboard` 🎨 will recognize the `userId` and handle the rest for you.
 
 ## Properties
 
