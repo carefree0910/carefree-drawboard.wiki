@@ -131,7 +131,7 @@
 
 # Wiki
 
-- [ ] Introduce the design of the `Floating` & `Render` component.
+- [x] Introduce the design of the `Floating` & `Render` component (the [Plugins](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#plugins) section and the [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details) section).
 - [ ] Introduce the design of the `Styles` system (will be added to the [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy) page).
 - [ ] Introduce how to define the fine-grained styles in `FieldsPlugin` with the help of the `props` field in `definition`.
 - [ ] Introduce the design of the `Settings` system (e.g., `pluginInfo` is only used in each plugin) (will be added to the [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy) page).
