@@ -27,7 +27,7 @@ We'll dive into the details of these principles in the following sections.
 
 # Plugins
 
-> To see how plugins actually work, see [Extensibility](#Details).
+> To see the design details of our plugins, see [Design Details](#design-details).
 
 In order to achieve the principles, `carefree-drawboard` 🎨 designs a universal plugin paradigm which balanced functionality and flexibility. Specifically, our plugins will:
 
