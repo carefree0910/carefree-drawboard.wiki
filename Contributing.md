@@ -12,6 +12,13 @@ cd carefree-drawboard
 pip install -e .
 ```
 
+# Prerequisites
+
+Well, in fact the followings are not actually 'prerequisites', but knowing them will help you understand the system better and improve your contribution experience:
+
+1. The [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details) of the plugins.
+2. The overall [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy).
+
 # `Python` Developers
 
 `carefree-drawboard` 🎨 abstracted out a powerful plugin paradigm that allows you to craft plugins in a declarative way. So, if you are a `Python` developer, the fastest way to contribute is to write specific plugins in a single file `app.py` (e.g., some fancy `StableDiffusion` plugins, see [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/caption_and_diffusion), [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_controlnet) and [this](https://github.com/carefree0910/carefree-drawboard/tree/dev/examples/stable_diffusion_inpainting)).
