@@ -5,6 +5,7 @@
 * Implemented `ISelectLocalField` ([102a887](https://github.com/carefree0910/carefree-drawboard/commit/102a887daafba4c8b6632821acc35794146df44e)).
 * Extracted some common settings to the env (see [Environment Variables](https://github.com/carefree0910/carefree-drawboard/wiki/Production#environment-variables) for more details).
 * Wrote [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details) of the plugin system.
+* Supported `requirements` & `notification` ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
 
 # 2023-05-07
 
