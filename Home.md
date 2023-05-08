@@ -66,6 +66,8 @@
 * [Design Philosophy](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy)
     * [Plugins](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#plugins)
     * [Extensibility](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#extensibility)
+        * [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details)
+        * [References](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#references)
     * [Sync](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#sync)
 * [Details](https://github.com/carefree0910/carefree-drawboard/wiki/Details)
     * [`PythonFieldsPlugin`](https://github.com/carefree0910/carefree-drawboard/wiki/Details#pythonfieldsplugin)
