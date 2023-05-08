@@ -1,6 +1,6 @@
 A `Middleware` is basically an instance that will do something beforehand and postprocess the results afterwards. In `carefree-drawboard` 🎨, we need `Middleware` because:
 
-* We want to define a powerful interface that can handle most of the applications.
+* We want to define a powerful interface (i.e., [`ISocketMessage`](https://github.com/carefree0910/carefree-drawboard/blob/54c9821b13f25b124e465cbc2acd83c5bd1e607e/cfdraw/schema/plugins.py#L328)) that can handle most of the applications.
 * We want to make it convenient to use the framework and let users to do as less things as possible.
 
 And `Middleware` is designed to be the bridge between these two targets. Here's the interface:
