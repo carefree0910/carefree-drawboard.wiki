@@ -2,10 +2,6 @@
 
 # Features
 
-- [ ] Make backend hosting more reasonable (see [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production#hosting) for context).
-
-> Unfortunately I'm not familiar with this so although I'll try to learn it by myself ASAP but maybe leave it to the community is a better choice. 🤣
-
 - [x] Introduce `requirements`, `notification` for plugins ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
 
 > So when users are using plugins, python dependencies will be installed automatically, and notifications (introductions, hardware requirements, etc.) will be printed.
@@ -100,6 +96,12 @@
 - [x] Support socket-based constraints (i.e., send socket message to the backend to see if we should show the plugin or not) ([8dd450b](https://github.com/carefree0910/carefree-drawboard/commit/8dd450bb31a9359532101a993ffd35dd839ae0c2)).
 
 > This serves as a universal fallback.
+
+- [ ] Make backend hosting more reasonable (see [Production](https://github.com/carefree0910/carefree-drawboard/wiki/Production#hosting) for context).
+
+> Unfortunately I'm not familiar with this so although I'll try to learn it by myself ASAP but maybe leave it to the community is a better choice. 🤣
+>
+> But maybe using `uvicorn` is enough? 🤔
 
 - [ ] Add show/hide controller on each field in a `FieldsPlugin`.
 - [x] Support saving current project periodically (see [Auto Save](https://github.com/carefree0910/carefree-drawboard/wiki/Features#auto-save) for more details).
