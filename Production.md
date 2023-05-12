@@ -5,21 +5,25 @@
 # Guidelines
 
 The **minimum** modifications you need to make are:
-1. Setup the [Environment Variables](#environment-variables).
+1. Nothing, congrats!
 
 The suggested modifications are:
 1. The [`upload`](#upload) logic.
 2. The [`project`](#project) logic.
 
 The extra modifications you may need to make are:
-1. The [User Management](#user-management) logic.
+1. The [Environment Variables](#environment-variables).
+2. The [User Management](#user-management) logic.
 
 # Environment Variables
 
-* **[required]** `CFDRAW_API_URL`: The url of your backend server.
-    * To make things easier, we suggest using the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode. In this case, this will also be the url of the frontend server!
-* **[required]** `CFDRAW_ALLOWED_ORIGINS`: You should specify The actual product url as this value, there are mainly two cases:
+* **[optional]** `CFDRAW_API_URL`: The url of your backend server.
+    * To make things easier, we suggest using the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode. In this case, this will also be the url of the frontend server. And since we will use current `origin` as the default value, you can safely ignore this.
+    * This is only useful when you split frontend and backend into two servers.
+* **[optional]** `CFDRAW_ALLOWED_ORIGINS`: You should specify The actual product url as this value, there are mainly two cases:
     * If you are hosting `carefree-drawboard` 🎨 directly, you can set it to the `CFDRAW_API_URL`.
+        * And since we will use current `origin` as the default value, you can safely ignore this.
+        * But for safety concerns, you should still set it to the actual product url. In this case, we will **NOT** use current `origin` anymore, so it can serve as a simple security layer.
     * If you are using `carefree-drawboard` 🎨 in an `<iframe>` or something like that, you should set it to the url of the page that contains the `<iframe>` (because in this case you should `postMessage` to `carefree-drawboard` 🎨 with your page, see [`useAuth`](#useauth) for more details).
 * **[optional]** `CFDRAW_UPLOAD_ROOT`: The root directory of the uploaded stuffs (images, projects, ...).
     * If you customized the upload logics, you can safely ignore this.
