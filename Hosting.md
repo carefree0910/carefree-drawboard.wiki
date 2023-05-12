@@ -3,11 +3,10 @@
 # tl;dr
 
 ```bash
-export CFDRAW_API_URL=https://your-url.com
 cfdraw run --unified
 ```
 
-And you can visit `https://your-url.com` to see your app.
+And you can visit `https://your-url.com`, which you binded to the backend server, to see your app.
 
 
 # Stages
@@ -59,21 +58,20 @@ Again, after a bunch of urls are printed, you will be able to visit your app pub
 
 ### `--unified`
 
-In order to make hosting more convenient, `carefree-drawboard` 🎨 also introduced `AssetsEndpoint`, which can send the frontend assets to the web browser, to the `FastAPI` backend server. By doing so, we can now prepare only one public URL and bind it to the `FastAPI` server and everything will be OK:
+In order to make hosting more convenient, `carefree-drawboard` 🎨 also introduced `AssetsEndpoint`, which can send the frontend assets to the web browser with the `FastAPI` backend server. By doing so, we can now prepare only one public URL and bind it to the `FastAPI` server and everything will be OK:
 
-1. bind your url to `8123` (the default backend port) port of your server.
+1. bind your url (e.g., `https://your-url.com`) to `8123` (the default backend port) port of your server.
 2. launch your server with the following commands:
 
 ```bash
-export CFDRAW_API_URL=https://your-url.com
 cfdraw run --unified
 ```
 
 And you can visit `https://your-url.com` to see your app.
 
-> **Beware that there are drawbacks**: in a production environment, it's generally recommended to serve static assets using a dedicated web server like Nginx or a Content Delivery Network (CDN) for better performance and scalability. That's why we still provide the `--prod` mode, which separate frontend and backend completely.
-> 
-> However, the `--unified` mode is still a good choice for small projects or quick demos, so you can choose the mode that suits you best.
+> * We don't need to specify `CFDRAW_API_URL` here because `carefree-drawboard` 🎨 will use the current url as the backend url by default.
+> * **Beware that there are drawbacks**: in a production environment, it's generally recommended to serve static assets using a dedicated web server like Nginx or a Content Delivery Network (CDN) for better performance and scalability. That's why we still provide the `--prod` mode, which separate frontend and backend completely.
+>     * However, the `--unified` mode is still a good choice for small projects or quick demos, so you can choose the mode that suits you best.
 
 # Supplementary
 
@@ -131,6 +129,5 @@ from pyngrok import ngrok
 
 url = ngrok.connect(8123, bind_tls=True).public_url
 print(f"You app will be running at: {url}")
-os.environ["CFDRAW_API_URL"] = url
 os.system("cfdraw run --unified")
 ```
