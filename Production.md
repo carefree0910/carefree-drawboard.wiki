@@ -5,7 +5,7 @@
 # Guidelines
 
 The **minimum** modifications you need to make are:
-1. Nothing, congrats!
+1. Nothing, congrats (if you use the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode)!
 
 The suggested modifications are:
 1. The [`upload`](#upload) logic.
