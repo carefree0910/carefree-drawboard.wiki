@@ -6,6 +6,7 @@
 * Extracted some common settings to the env (see [Environment Variables](https://github.com/carefree0910/carefree-drawboard/wiki/Production#environment-variables) for more details).
 * Wrote [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details) of the plugin system.
 * Supported `requirements` & `notification` ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
+* Improved accessibility, now the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode can let you deploy `carefree-drawboard` 🎨 to your own server with **zero** modifications.
 
 # 2023-05-07
 
