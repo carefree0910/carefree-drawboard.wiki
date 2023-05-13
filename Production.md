@@ -1,3 +1,10 @@
+# tl;dr
+
+* If you just want a quick deploy, use the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode and you are all set.
+* If you want it more production ready, you should at least modify the [`upload`](#upload) logic.
+
+# Introduction
+
 `carefree-drawboard` 🎨 is not designed to be production ready out of the box, because Infinite Drawboard is so powerful that it contains many business logics which may vary from project to project. Currently we implement these logics based on local file system to make it easy for quick start and development, but in order to put it into production, you'll need to implement some core interfaces and replace the default implementations with your own. This page is to guide you through the process.
 
 > Good news is `carefree-drawboard` 🎨 already abstracted the core interfaces into a single folder - `cfdraw/app/endpoints`, and each logic is implemented in a single file, so your modifications can be organized easily.
