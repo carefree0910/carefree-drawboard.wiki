@@ -7,6 +7,9 @@
 * Wrote [Design Details](https://github.com/carefree0910/carefree-drawboard/wiki/Design-Philosophy#design-details) of the plugin system.
 * Supported `requirements` & `notification` ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
 * Improved accessibility, now the [`--unified`](https://github.com/carefree0910/carefree-drawboard/wiki/Hosting#--unified) mode can let you deploy `carefree-drawboard` 🎨 to your own server with **zero** modifications.
+* Improved user experience by hiding plugins when users:
+    * clicked on the drawboard 🎨.
+    * pressed the `Esc` key.
 
 # 2023-05-07
 
