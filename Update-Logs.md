@@ -1,5 +1,10 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-05-21
+
+* Improved accessibility, now we can use runtime environment variables, so deployment will be much easier.
+> Beware that these variables shoud **NOT** contain any sensitive information, since they will be exposed to the frontend!
+
 # 2023-05-14
 
 * Implemented `ISelectLocalField` ([102a887](https://github.com/carefree0910/carefree-drawboard/commit/102a887daafba4c8b6632821acc35794146df44e)).
