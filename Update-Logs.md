@@ -4,6 +4,7 @@
 
 * Improved accessibility, now we can use runtime environment variables, so deployment will be much easier.
 > Beware that these variables shoud **NOT** contain any sensitive information, since they will be exposed to the frontend!
+* Supported `IListField` ([392c027](https://github.com/carefree0910/carefree-drawboard/commit/392c027c342d167ee507820be68dbdd6ab79ddad)).
 
 # 2023-05-14
 
