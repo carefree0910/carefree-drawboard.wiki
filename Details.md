@@ -122,8 +122,7 @@ async def process(self, data):
 * `INumberField`
 * `ISelectField`
 * `IBooleanField`
-
-> More Fields may be supported in the future, see [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap#features).
+* `IListField`
 
 ## `INodeData`
 
