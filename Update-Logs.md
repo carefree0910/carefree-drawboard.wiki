@@ -5,6 +5,8 @@
 * Improved accessibility, now we can use runtime environment variables, so deployment will be much easier.
 > Beware that these variables shoud **NOT** contain any sensitive information, since they will be exposed to the frontend!
 * Supported `IListField` ([392c027](https://github.com/carefree0910/carefree-drawboard/commit/392c027c342d167ee507820be68dbdd6ab79ddad)).
+* Supported editing text color in `TextEditor` ([010d7e5](https://github.com/carefree0910/carefree-drawboard/commit/010d7e539f72f23d4f1e259fe430936583946e9e)).
+* Supported 'input & search' in `SelectField` ([6d6073d](https://github.com/carefree0910/carefree-drawboard/commit/6d6073d744b6607a622cf362b9d4232fbce78330)).
 
 # 2023-05-14
 
