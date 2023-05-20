@@ -7,6 +7,8 @@
 * Supported `IListField` ([392c027](https://github.com/carefree0910/carefree-drawboard/commit/392c027c342d167ee507820be68dbdd6ab79ddad)).
 * Supported editing text color in `TextEditor` ([010d7e5](https://github.com/carefree0910/carefree-drawboard/commit/010d7e539f72f23d4f1e259fe430936583946e9e)).
 * Supported 'input & search' in `SelectField` ([6d6073d](https://github.com/carefree0910/carefree-drawboard/commit/6d6073d744b6607a622cf362b9d4232fbce78330)).
+* Fixed project management system with `FileLock` ([97ca37d](https://github.com/carefree0910/carefree-drawboard/commit/97ca37da737f7e04a34d4d722e9b74e667f19dc7) and some following commits).
+* Supported `I18N` in `ISelectField` ([607fef4](https://github.com/carefree0910/carefree-drawboard/commit/607fef4837c04cafac62f56f6fa6c1c5f5e3a232)).
 
 # 2023-05-14
 
