@@ -1,14 +1,23 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-05-28
+
+* Supported adding `frame` ([056e006](https://github.com/carefree0910/carefree-drawboard/commit/056e0066f8aafa9910997667b57c112d6f0fa4a8)).
+
 # 2023-05-21
 
 * Improved accessibility, now we can use runtime environment variables, so deployment will be much easier.
 > Beware that these variables shoud **NOT** contain any sensitive information, since they will be exposed to the frontend!
 * Supported `IListField` ([392c027](https://github.com/carefree0910/carefree-drawboard/commit/392c027c342d167ee507820be68dbdd6ab79ddad)).
 * Supported editing text color in `TextEditor` ([010d7e5](https://github.com/carefree0910/carefree-drawboard/commit/010d7e539f72f23d4f1e259fe430936583946e9e)).
+* Supported editing the text align in the `TextEditor` ([6e3e7b0](https://github.com/carefree0910/carefree-drawboard/commit/6e3e7b03a2977577ed589d7895bbf381d4145c3d)).
 * Supported 'input & search' in `SelectField` ([6d6073d](https://github.com/carefree0910/carefree-drawboard/commit/6d6073d744b6607a622cf362b9d4232fbce78330)).
 * Fixed project management system with `FileLock` ([97ca37d](https://github.com/carefree0910/carefree-drawboard/commit/97ca37da737f7e04a34d4d722e9b74e667f19dc7) and some following commits).
 * Supported `I18N` in `ISelectField` ([607fef4](https://github.com/carefree0910/carefree-drawboard/commit/607fef4837c04cafac62f56f6fa6c1c5f5e3a232)).
+* Implemented `PythonMarkdownPlugin` ([d33e097](https://github.com/carefree0910/carefree-drawboard/commit/d33e0976bb3d2779e076f7692972515a152ae2dd)).
+> As the name indicates, it can show a piece of markdown sent from the backend.
+* Implemented `ShortcutsPlugin` ([5fef73b](https://github.com/carefree0910/carefree-drawboard/commit/5fef73ba501407aa1bc1e68a60a0706aeb5336bf)).
+> Now there will be a bolb at the `lb` (left bottom) corner of the drawboard. After you click it, you can see most of the shortcuts.
 
 # 2023-05-14
 
