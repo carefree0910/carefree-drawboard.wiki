@@ -2,6 +2,8 @@
 
 # Keyboard Shortcuts
 
+> These shortcuts can also be seen at the `ShortcutsPlugin`, which locates at the `lb` (left bottom) corner of the drawboard.
+
 | Shortcut     | Behaviour    |
 | ------------ | ------------ |
 | <kbd>Command</kbd>+<kbd>A</kbd> | Select all `Node`s |
