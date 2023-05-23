@@ -3,6 +3,9 @@
 # 2023-05-28
 
 * Supported adding `frame` ([056e006](https://github.com/carefree0910/carefree-drawboard/commit/056e0066f8aafa9910997667b57c112d6f0fa4a8)).
+* Supported `keepOpen` ([8272f26](https://github.com/carefree0910/carefree-drawboard/commit/8272f2601652064c9e8023b54b9384583907170f)), which can let certain plugins stay expanded even if we click on the drawboard 🎨.
+* Bundled some icons to boost loading speed.
+* Enhanced styles of `CFSelect` & `CFTextarea`, to make them more consistent with other components.
 
 # 2023-05-21
 
