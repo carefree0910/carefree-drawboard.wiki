@@ -119,8 +119,12 @@ async def process(self, data):
 ### Supported `IFieldDefinition`
 
 * `ITextField`
+* `ImageField`
+* `IColorField`
 * `INumberField`
 * `ISelectField`
+* `I18NSelectField`
+* `ISelectLocalField`
 * `IBooleanField`
 * `IListField`
 
