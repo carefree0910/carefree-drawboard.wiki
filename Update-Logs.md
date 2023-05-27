@@ -6,6 +6,12 @@
 * Supported `keepOpen` ([8272f26](https://github.com/carefree0910/carefree-drawboard/commit/8272f2601652064c9e8023b54b9384583907170f)), which can let certain plugins stay expanded even if we click on the drawboard 🎨.
 * Bundled some icons to boost loading speed.
 * Enhanced styles of `CFSelect` & `CFTextarea`, to make them more consistent with other components.
+* Allowed to load the page after timeout ([d01041b](https://github.com/carefree0910/carefree-drawboard/commit/d01041b19316b898ca40b678150b6efdd52cfe97)).
+* Unified `CFFormLabel` ((d2a8f8d)[https://github.com/carefree0910/carefree-drawboard/commit/d2a8f8d2b1129bfabd06c6d1921c572ef8ae857e]).
+* Supported `ImageField` ((8555c33)[https://github.com/carefree0910/carefree-drawboard/commit/8555c330414896a25a096f4ed64cecc067cb9d70], (75a5c11)[https://github.com/carefree0910/carefree-drawboard/commit/75a5c110f89b30ae4314ba2af99ce4cb746f3659]).
+* Implemented `I18NSelectField` ((ddde4d8)[https://github.com/carefree0910/carefree-drawboard/commit/ddde4d8a4f855e425c25675c5f02423996492455]).
+* Implemented `BasicEditorPlugin` ((1cae642)[https://github.com/carefree0910/carefree-drawboard/commit/1cae64278900abd0eccf98cc06bb9fc2f99be65f]).
+> Now we can adjust `x`, `y`, `w`, `h` of the selected `Node` elegantly.
 
 # 2023-05-21
 
@@ -20,7 +26,7 @@
 * Implemented `PythonMarkdownPlugin` ([d33e097](https://github.com/carefree0910/carefree-drawboard/commit/d33e0976bb3d2779e076f7692972515a152ae2dd)).
 > As the name indicates, it can show a piece of markdown sent from the backend.
 * Implemented `ShortcutsPlugin` ([5fef73b](https://github.com/carefree0910/carefree-drawboard/commit/5fef73ba501407aa1bc1e68a60a0706aeb5336bf)).
-> Now there will be a bolb at the `lb` (left bottom) corner of the drawboard. After you click it, you can see most of the shortcuts.
+> Now there will be a bulb at the `lb` (left bottom) corner of the drawboard. After you click it, you can see most of the shortcuts.
 
 # 2023-05-14
 
