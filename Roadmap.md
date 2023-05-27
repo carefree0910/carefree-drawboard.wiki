@@ -68,7 +68,7 @@
 - [x] Add an endpoint and an internal method which can locate local files. This is helpful when we need to load local data, models, etc.
 
     * I think a special `ISelectField` should be able to achieve this goal.
-    * This is indeed achieved by a special `ISelectField` - `ISelectLocalField` ([102a887](https://github.com/carefree0910/carefree-drawboard/commit/102a887daafba4c8b6632821acc35794146df44e)). No internal methods required now, just define an `ISelectLocalField` and it will update the `values` in real time based on your file system and send the user-selected `value` to you!
+    * This is indeed achieved by a special `ISelectField` - `ISelectLocalField` ([102a887](https://github.com/carefree0910/carefree-drawboard/commit/102a887daafba4c8b6632821acc35794146df44e)). No internal methods required now, just define an `ISelectLocalField` and it will update the `options` in real time based on your file system and send the user-selected `value` to you!
 
 - [ ] Made the positioning of the `follow` plugins more reasonable when the 'followed' `Node` is very small.
 - [x] Support more `IFieldDefinition`, e.g., `IBooleanField`, `ISelectField` ([2cd8c95](https://github.com/carefree0910/carefree-drawboard/commit/2cd8c95ea1afb0d2148c49cd9ff25b97ff9b7603), [0c28ff3](https://github.com/carefree0910/carefree-drawboard/commit/0c28ff34ec5235576e40056d16a0c91637132b53)) & `IListField` ([392c027](https://github.com/carefree0910/carefree-drawboard/commit/392c027c342d167ee507820be68dbdd6ab79ddad)).
