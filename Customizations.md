@@ -115,7 +115,7 @@ drawboardPluginFactory.registerPython({name}, false)(observer(MyPlugin));
 Also, `export` the corresponding component in `cfdraw/.web/src/plugins/index.tsx`:
 
 ```ts
-export * from "./{file}";
+export * from "./_react/{file}";
 ```
 
 > If not `export`ed, the `register` logic will not be triggered.
