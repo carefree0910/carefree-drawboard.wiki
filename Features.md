@@ -135,16 +135,14 @@ Typical meta looks like:
   "type": "python.fields",
   "data": {
     "identifier": "blur",
-    "parameters": {
-      "size": 3
-    },
     "response": {
       "type": "image",
       "value": {
         "w": 512,
         "h": 512,
         "url": "http://localhost:8123/.images/23570666906718eeb8c1fa2da20275de.png"
-      }
+      },
+      "index": 0
     },
     "elapsedTimes": {
       "createTime": 1682397542.9439876,
