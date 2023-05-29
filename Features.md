@@ -145,9 +145,6 @@ Typical meta looks like:
       "index": 0
     },
     "elapsedTimes": {
-      "createTime": 1682397542.9439876,
-      "startTime": 1682397542.9439876,
-      "endTime": 1682397543.0616572,
       "pending": 0,
       "executing": 0.11766958236694336,
       "total": 0.11766958236694336
@@ -160,9 +157,7 @@ Typical meta looks like:
         "url": "http://localhost:8123/.images/9da5f2d8137b42a943213c99dd1a1411.png",
         "isDrag": false,
         "alias": "upload.233880267",
-        "elapsedTimes": {
-          "endTime": 1682397540616
-        }
+        "elapsedTimes": {}
       }
     },
     "alias": "python.fields.blur.-363986496"
