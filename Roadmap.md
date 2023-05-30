@@ -2,9 +2,13 @@
 
 # Features
 
-- [x] Introduce `requirements`, `notification` for plugins ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
+- [x] Introduce `notification` for plugins ([b295e03](https://github.com/carefree0910/carefree-drawboard/commit/b295e03a69083279899294379da02dbacec190c8)).
 
-> So when users are using plugins, python dependencies will be installed automatically, and notifications (introductions, hardware requirements, etc.) will be printed.
+> So when users are using plugins, notifications (introductions, hardware requirements, etc.) will be printed.
+
+- [x] Supported specifying `requirements.txt` ([3cd9b39](https://github.com/carefree0910/carefree-drawboard/commit/3cd9b3912016ab5f8cadee12296de655989127e3)).
+
+> Previously we support specifying `requirements` in plugins, which is not good because we may `import` the requirements before the plugin is loaded, which will cause import errors. Now with `requirements.txt`, we can install the requirements at the `cli` stage, hence solving the problem.
 
 - [x] Support Hosting ([767422c](https://github.com/carefree0910/carefree-drawboard/commit/767422c4475e6fff4d23085af2acb928a11315ad), [4e9a0c6](https://github.com/carefree0910/carefree-drawboard/commit/4e9a0c6b8641a28bec0eef3b14a8f978b1cffe0e), [00135fc](https://github.com/carefree0910/carefree-drawboard/commit/00135fccf555fdfa6e832015f587fdabee7a8432)).
 
