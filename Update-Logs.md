@@ -1,5 +1,13 @@
 > If something in [Roadmap](https://github.com/carefree0910/carefree-drawboard/wiki/Roadmap) is finished, or I fixed some bugs/implemented some new features/wrote some Wiki, I'll put them here.
 
+# 2023-06-04
+
+* Simplified `MetaPlugin` ([8710160](https://github.com/carefree0910/carefree-drawboard/commit/8710160eaa6e7cf284558db981826136a625f9b2)).
+* Optimized rendering of `Floating` ([2b25baa](https://github.com/carefree0910/carefree-drawboard/commit/2b25baa5d828a42b17c0170edac15c87f37060e1)).
+> This is a significant and important optimization, which makes sure that the rendering stay smooth even tens of plugins are used.
+* Supported `no_offload` ([8cb2fc8](https://github.com/carefree0910/carefree-drawboard/commit/8cb2fc8d66b8aaf44c0ca451a83eb4afdce20a7e)).
+* Supported specifying `requirements.txt` ([3cd9b39](https://github.com/carefree0910/carefree-drawboard/commit/3cd9b3912016ab5f8cadee12296de655989127e3)).
+
 # 2023-05-28
 
 * Supported adding `frame` ([056e006](https://github.com/carefree0910/carefree-drawboard/commit/056e0066f8aafa9910997667b57c112d6f0fa4a8)).
